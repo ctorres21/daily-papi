@@ -1,13 +1,12 @@
 {
   "date": "2026-12-17",
   "issue": 1,
-  "weather_note": "",
   "lead": {
     "kicker": "Markets & Money",
-    "t": "The Fed raises rates again, and markets are feeling it",
-    "s": "At its last meeting of the year, the Federal Reserve voted 12-0 for a quarter-point hike, putting the federal funds rate at 4 to 4.25 percent. Chair Kevin Warsh called it removing \"a second dose of accommodation,\" and the new dot plot points to two more hikes in 2027. Higher rates have hit expensive tech stocks hardest this month.",
-    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-    "src": "Federal Reserve"
+    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+    "s": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
+    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
     {
@@ -15,16 +14,16 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Dow and Nasdaq slip into the red for 2026",
-          "s": "A hot wholesale inflation report outweighed strong Oracle earnings on Tuesday. Nvidia hit a new low for the year, the Nasdaq and Dow both turned negative year to date, and gold bounced back to about $3,742 an ounce.",
-          "u": "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026",
-          "src": "Schaeffer's via Finviz"
+          "t": "S&P 500 gains 3% as tech rally accelerates: Live updates",
+          "s": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
+          "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "src": "US Top News and Analysis"
         },
         {
-          "t": "The S&P 500 is in a correction, but fund managers aren't panicking",
-          "s": "The index sits roughly 10 percent below its October record. Bank of America's December survey found big investors still aren't bearish, and one Fed official called the slide partly a healthy rethink of what AI is really worth.",
-          "u": "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver",
-          "src": "TheStreet Pro"
+          "t": "How is Russia punching above its economic weight?",
+          "s": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+          "u": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+          "src": "NPR Topics: Economy"
         }
       ]
     },
@@ -33,16 +32,22 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "AI is knocking down famous math problems, one after another",
-          "s": "In the first week of December alone, AI systems were credited with a counterexample settling the invariant subspace problem and a disproof of the smooth Poincaré conjecture in four dimensions. Mathematicians are still checking the work, but the pace has the field stunned.",
-          "u": "https://quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
-          "src": "Quanta Magazine"
+          "t": "Open models had a moment this year: Here's what you need to know about them.",
+          "s": "Experts explain why open models don’t work quite like open source software.",
+          "u": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+          "src": "AI - Ars Technica"
         },
         {
-          "t": "A busy launch week collides with a rough week for AI stocks",
-          "s": "OpenAI, Google and Anthropic all rolled out new products last week, even as higher interest rates dragged down AI-related shares. The gap between the technology's momentum and investors' nerves keeps growing.",
-          "u": "https://anicca.co.uk/blog/2026-12-14-ai-in-marketing-management/",
-          "src": "Anicca Digital"
+          "t": "You can use Claude to dictate text in other apps and websites now",
+          "s": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "src": "AI | The Verge"
+        },
+        {
+          "t": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The…",
+          "u": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "src": "MIT Technology Review"
         }
       ]
     },
@@ -51,16 +56,22 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "An economy of contrasts: exports boom while the home front lags",
-          "s": "BBVA's year-end outlook says farming, mining, energy and finance are booming, while manufacturing, retail and construction struggle. Private credit is expected to grow only slowly, staying around 14 percent of GDP through 2027.",
-          "u": "https://www.bbvaresearch.com/en/publicaciones/argentina-economic-outlook-december-2026/",
-          "src": "BBVA Research"
+          "t": "Bessent calls Milei ‘center’ part in helping US control ‘hemisphere’",
+          "s": "The US Treasury Secretary praised the Argentine president, saying he is not just an ally of Donald Trump, but of Washington La entrada Bessent calls Milei ‘center’ part in helping US control ‘hemisphere’ se publicó primero en…",
+          "u": "https://buenosairesherald.com/politics/bessent-calls-milei-center-part-in-helping-us-control-hemisphere",
+          "src": "Buenos Aires Herald"
         },
         {
-          "t": "Recession worries complicate Milei's road to re-election",
-          "s": "Italy's Il Foglio reports Argentina has entered a recession heading into an election year, though monthly activity did pick up 1.1 percent in September.",
-          "u": "https://www.ilfoglio.it/en/world/2026/12/10/news/largentina-entra-in-recessione-e-si-complica-la-rielezione-di-milei--416169",
-          "src": "Il Foglio"
+          "t": "Argentine lawmaker rips British flag into pieces during congressional debate",
+          "s": "Aldo Leiva, a member of the opposition Unión por la Patria caucus and former war veteran, tears up a British Union Jack flag during congressional debate. Leer más",
+          "u": "https://www.batimes.com.ar/news/world/argentine-lawmaker-rips-british-flag-into-pieces-during-congressional-debate.phtml",
+          "src": "Buenos Aires Times"
+        },
+        {
+          "t": "Argentina's economy shrinks 1.6% in Q3, confirming a technical recession",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc19henBnZkZWYlBlNUJYYnZTb1lvOHNCcHFkMWx5SS1BRE9VdzNjNDUwOFU5dHNXQTlnUktMeG16NGpZQ3ZuNDFRTEdyMFg4bEdMRVhRMDl2MkxwSC0zMzUtaW1GY3pwSm9PbHpYVDEybEdHUnZoeWdZREEtSjJTdk52Si1pcVpQVUVYdjRFcTRXbjQ?oc=5",
+          "src": "MLQ.ai"
         }
       ]
     },
@@ -69,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "GTA VI sweeps The Game Awards, but Zelda steals one",
-          "s": "Grand Theft Auto VI took Game of the Year and eight trophies in total. The only award it lost was Best Art Direction, which went to the Switch 2 remake of The Legend of Zelda: Ocarina of Time.",
-          "u": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees",
-          "src": "NPR"
+          "t": "Feature: Delays, Angry Customers, & Frustrated Devs - What Exactly Is Happening With Premium Edition Games?",
+          "s": "\"Experiences like these risk undermining confidence in independent publishers\". Earlier this year, as you may recall, Time Extension wrote an article on Red Art Games , following up on a report from the French gaming newsletter…",
+          "u": "https://www.timeextension.com/features/delays-angry-customers-and-frustrated-devs-what-exactly-is-happening-with-premium-edition-games",
+          "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Three more Super Nintendo classics land on Switch Online",
-          "s": "Nintendo added a December batch of SNES games for Switch Online members, timed with its holiday sale.",
-          "u": "https://9to5toys.com/2026/12/15/december-classics-nintendo-new-snes-games/",
-          "src": "9to5Toys"
+          "t": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+          "s": "Tilled to the bone. Nippon Ichi's Village in the Shade has been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC. Announced during a livestream , 'Invasive…",
+          "u": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+          "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Retro Recap: GoldenEye, Conker and a Commodore phone",
-          "s": "Time Extension's weekly roundup of classic-gaming news, including a new retro department at a UK game shop.",
-          "u": "https://www.timeextension.com/features/retro-recap-commodore-cex-and-conker-all-the-classic-gaming-news-from-the-past-week",
-          "src": "Time Extension"
+          "t": "Nintendo Switch 2 Gets a Limited-Time Holiday Bundle Available Until December 19",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM01TcjlLQW0xQXhUVXpVZjVkcE9leGlDMWlsSEk4M1ZOOHZQMVloV2JUaG1RYkNfQ1ZiTXFGLS1iODNRTDJzbWhxaEg2cWJmX3ZXclNLc0Q1TW1YZVZlc1hfM0ctQ2xIVC1oQnF5RUJfY25YMDRtS1ZsbU4xaWE2WWRMNzE?oc=5",
+          "src": "Comic Book Resources"
         }
       ]
     },
@@ -93,48 +104,58 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Zverev ends the year at No. 1, but Alcaraz takes Turin",
-          "s": "Alexander Zverev finished 2026 as world No. 1 even after losing the ATP Finals title match in Turin to Carlos Alcaraz in straight sets. Both then headed to Bologna to play for their countries in the Davis Cup.",
-          "u": "https://www.businessday.co.za/sport/2026-11-27-alcaraz-puts-country-before-celebrations/",
-          "src": "BusinessDay"
+          "t": "Bax / Delage vs Loof / Samrej · Quarterfinal · ATP Challenger Nonthaburi 4, Thailand",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTdTTGJreW80dkNnYTY5N0s3VjNXRGg3VlpGX0xFSEtLMk9yRk9hZGRMS1h1TUFUTVFJdnVYUVZrN2NETmZGVTF0SU5nX1ExUEFTVTdpV2JVNnZScFlNUW5GNlUySVd0Z2tubERSRkstRTg2RE1kMXNhbXBnTlAtRDVaX0ZMVU0wZkVVV2tRWkZnbC1mX19vdkZyTG14WmpLbXc?oc=5",
+          "src": "Tennis.com"
         },
         {
-          "t": "Sinner aims to come back at a late-December exhibition",
-          "s": "Jannik Sinner, out injured, plans to return at the Six Kings Slam exhibition in Saudi Arabia at the end of December, a tune-up before the Australian Open.",
-          "u": "https://www.foxsports.com/tennis/atp/news",
-          "src": "AP via Fox Sports"
+          "t": "American Tristan Boyer Finds a Sense of Belonging in Argentina’s Club Tennis Culture",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUFnNDNXWUZnZENEbmREcWNyazI0eUtMaHJ2bDJVc3ROdHFPTkc5bE5HR0ZlOFV2NjVFdlpmVnQ2UEVHNUx3R1lRVDVpU3psa3hCRUtsdjZrQmRwa1pBQWE4OXJsZU9OdVFOc3VLUEpoTzExY1RVeC1IdHVyVzMtYURTNGhfcENUWVh4NEZBTGlDa3hsT1FidWUyVHpCWlpxdEhWa1VyRjh5M0dNcmVMcGY2b2VwN3c?oc=5",
+          "src": "World Tennis Magazine"
+        },
+        {
+          "t": "Andrey Rublev has noticed big change in tennis in past 5 years",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcmZGZm1sNXk0Ni1uai15Wll0bjRUSW81Zm1FM1NpejdNbTR0S05NM0VRVG12Vmw5WEZUaDd6SFRyal8xMTF4NE9hTjhackRmT2FwOThRYWVnQm82UUR6MTgxQ21hNWktcHZJRlBNUzFoVE93YUJ3SEpnNGV1MURMZGFnWEpyY0hpTWJyRzBqeXJYdl9IeGJyak9YX2hIdzlPdU5HVUxwLWlEU1Vt?oc=5",
+          "src": "Tennishead"
         }
       ]
     }
   ],
   "podcasts": [
     {
-      "show": "Odd Lots",
-      "by": "Bloomberg",
-      "why": "Two markets reporters go deep on one weird corner of finance per episode. Great on the Fed.",
-      "u": "https://www.bloomberg.com/oddlots"
-    },
-    {
       "show": "Planet Money",
       "by": "NPR",
+      "ep": "The rise of gift guides and the shop slop industrial complex",
       "why": "Economics told as stories, in about 25 minutes.",
-      "u": "https://www.npr.org/podcasts/510289/planet-money"
+      "u": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop"
+    },
+    {
+      "show": "The Indicator",
+      "by": "NPR",
+      "ep": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "why": "A 10-minute daily shot of economics news.",
+      "u": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote"
     },
     {
       "show": "Hard Fork",
       "by": "The New York Times",
-      "why": "A weekly, very listenable rundown of the biggest AI and tech news.",
+      "ep": "The Chips at the Center of Everything",
+      "why": "A weekly rundown of the biggest AI and tech news.",
       "u": "https://www.nytimes.com/column/hard-fork"
     },
     {
-      "show": "Retronauts",
-      "by": "Retronauts",
-      "why": "Long, loving conversations about classic games and the people who made them.",
-      "u": "https://retronauts.com/"
+      "show": "Freakonomics Radio",
+      "by": "Freakonomics",
+      "ep": "Is Screen Time as Poisonous as We Think? (Update)",
+      "why": "The hidden side of everything, from an economist's angle.",
+      "u": "https://freakonomics.com"
     }
   ],
   "trivia": {
-    "q": "In 1983, the Fed chair famous for crushing inflation with very high interest rates was who?",
+    "q": "Which Fed chair is famous for crushing inflation with very high interest rates around 1980?",
     "o": [
       "Alan Greenspan",
       "Paul Volcker",
@@ -142,7 +163,7 @@
       "Ben Bernanke"
     ],
     "a": 1,
-    "x": "Paul Volcker led the Fed from 1979 to 1987. The federal funds rate peaked near 20% in 1981 under him."
+    "x": "Paul Volcker led the Fed from 1979 to 1987; the federal funds rate peaked near 20% in 1981."
   },
-  "fact": "The first Legend of Zelda launched in Japan on February 21, 1986, which makes 2026 the series' 40th anniversary year."
+  "fact": "The word 'algorithm' comes from the name of al-Khwarizmi, a 9th-century mathematician in Baghdad."
 }
