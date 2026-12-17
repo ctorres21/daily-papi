@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Papi</title>
+<meta name="claude:search" content="A personal daily newspaper page with headlines on markets, economics, AI, Argentina and video games, each linking to the original article, plus podcast picks. It ends with a puzzle section: a five-letter word guessing game, a make-24 number puzzle, a mental math sprint, a daily riddle and a trivia question. It looks like a classic broadsheet front page with a light blue and gold accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#111111,#ecebe6);--mute:light-dark(#555,#a9aab0);--rule:light-dark(#111,#ecebe6);--hair:light-dark(#d8d8d8,#34373d);--sky:light-dark(#2f7fc1,#7cb6e6);--band:light-dark(#74acdf,#1b3550);--gold:#f6b40e;--card:light-dark(#fff,#1a1d22);--h:"Playfair Display",Georgia,serif;--b:"Source Serif 4",Georgia,serif;--u:Inter,system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--b);overflow-x:clip}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.lbl{font:700 13px/1.3 var(--u);color:var(--sky)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.mast{padding:22px 0 0;text-align:center}
+.mast .top a{text-decoration:none}.mast .top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:500 13px/1.4 var(--u);color:var(--mute);padding-bottom:10px}
+.mast h1{font:900 clamp(44px,10vw,104px)/1 var(--h);margin:6px 0 4px;letter-spacing:-.01em;display:flex;align-items:center;justify-content:center;gap:.18em}
+.sun{width:.62em;height:.62em;flex:none}
+.mast .tag{font:italic 700 clamp(15px,2.2vw,19px)/1.4 var(--h);color:var(--mute);margin-bottom:12px}
+.dl{border-top:3px double var(--rule);border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 2px;font:700 13px/1.4 var(--u)}
+.stale{display:none;background:var(--gold);color:#111;font:600 14px/1.4 var(--u);padding:8px 12px;margin-top:10px;border-radius:4px;text-align:left}
+</style>
+<header class="mast wrap">
+  <div class="top"><a href="game/" style="font-weight:700;color:var(--sky)">▶ Play Papi: Breath of the Aires</a><span id="loc">Made by Cori for Papi</span></div>
+  <h1><svg class="sun" viewBox="0 0 100 100" aria-hidden="true"><g fill="#f6b40e"><circle cx="50" cy="50" r="22"/><g id="rays"></g></g></svg>The Daily Papi</h1>
+  <div class="tag">Markets, machines, math &amp; games. Fresh every morning.</div>
+  <div class="dl"><span id="dow"></span><span id="dt"></span><span id="iss"></span></div>
+  <div class="stale" id="stale">Today's edition is still on the press. Here's the latest one.</div>
+</header>
+
+<style>
+.lead{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px;padding:22px 0 24px;border-bottom:1px solid var(--rule)}
+.lead h2{font:900 clamp(30px,4.6vw,50px)/1.06 var(--h);margin:6px 0 12px}
+.lead h2 a{text-decoration:none}.lead h2 a:hover{text-decoration:underline}
+.lead p{font-size:19px;margin:0 0 10px;max-width:62ch}
+.src{font:500 13px/1.4 var(--u);color:var(--mute)}
+.side{border-left:1px solid var(--hair);padding-left:24px}
+.side h3{font:700 22px/1.2 var(--h);margin:0 0 10px}
+.fact{font-size:17px;margin:0}
+@media(max-width:760px){.lead{grid-template-columns:1fr}.side{border-left:0;padding-left:0;border-top:1px solid var(--hair);padding-top:16px}}
+</style>
+<main class="wrap">
+  <section class="lead" id="lead">
+    <article><div class="lbl" id="lk"></div><h2 id="lt">Loading today's paper…</h2><p id="ls"></p><div class="src" id="lsrc"></div></article>
+    <aside class="side"><div class="lbl">Did you know</div><h3>Today's fact</h3><p class="fact" id="fact"></p></aside>
+  </section>
+
+<style>
+.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0;padding:8px 0 26px}
+.sec{padding:16px 20px 8px;border-right:1px solid var(--hair)}
+.sec:last-child{border-right:0}
+.sec h3{font:900 20px/1.2 var(--h);margin:0 0 6px;padding-bottom:6px;border-bottom:2px solid var(--rule)}
+.it{padding:10px 0 12px;border-bottom:1px solid var(--hair)}
+.it:last-child{border-bottom:0}
+.it h4{font:700 19px/1.22 var(--h);margin:0 0 6px}
+.it h4 a{text-decoration:none}.it h4 a:hover{text-decoration:underline}
+.it p{font-size:16px;margin:0 0 6px}
+@media(max-width:600px){.sec{border-right:0;padding-inline:0}}
+</style>
+  <section class="secs" id="secs" aria-label="Today's stories"></section>
+
+<style>
+.pods{border-top:3px double var(--rule);padding:18px 0 28px}
+.pods h3,.pz h2{font:900 26px/1.2 var(--h);margin:0 0 12px}
+.plist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.pod{display:block;text-decoration:none;border:1px solid var(--hair);border-radius:6px;padding:14px 16px;background:var(--card)}
+.pod:hover{border-color:var(--sky)}
+.pod b{font:700 18px/1.25 var(--h);display:block}
+.pod span{font:500 13px/1.4 var(--u);color:var(--sky)}
+.pod p{margin:6px 0 0;font-size:15px}
+</style>
+  <section class="pods" aria-label="Podcasts">
+    <h3>In your headphones</h3>
+    <div class="plist" id="pods"></div>
+  </section>
+</main>
+
+<style>
+.pz{background:var(--band);padding:30px 0 40px}
+.pz h2{color:light-dark(#0f2740,#fff)}
+.pz .sub{font:500 15px/1.4 var(--u);color:light-dark(#0f2740,#d6e6f5);margin:-6px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:16px;align-items:start}
+.card{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 2px 0 rgba(0,0,0,.12)}
+.card h3{font:900 22px/1.2 var(--h);margin:0 0 4px}
+.card .how{font:500 14px/1.45 var(--u);color:var(--mute);margin:0 0 12px}
+.btn{background:var(--ink);color:var(--bg);border:0;border-radius:6px;padding:10px 16px;min-height:44px;font:700 15px var(--u);cursor:pointer}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.msg{font:600 15px/1.45 var(--u);min-height:1.5em;margin-top:10px}
+input.f{border:2px solid var(--hair);background:var(--bg);border-radius:6px;padding:10px 12px;min-height:44px;font:16px var(--u);flex:1 1 140px}
+</style>
+<section class="pz" aria-label="Puzzles">
+ <div class="wrap">
+  <h2>The Puzzle Page</h2>
+  <div class="sub">New puzzles every day. Your progress saves in this browser.</div>
+  <div class="grid">
+
+<style>
+.board{display:grid;gap:6px;margin:0 auto 12px;max-width:300px}
+.brow{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.tile{aspect-ratio:1;border:2px solid var(--hair);display:grid;place-items:center;font:700 24px var(--u);text-transform:uppercase;border-radius:4px}
+.tile.f{border-color:var(--mute)}
+.g{background:#3f9b5c;border-color:#3f9b5c;color:#fff}.y{background:#d9a80b;border-color:#d9a80b;color:#fff}.x{background:#7b7f86;border-color:#7b7f86;color:#fff}
+.kb{display:grid;gap:5px}
+.kr{display:flex;gap:5px;justify-content:center}
+.kr button{flex:1 1 0;min-width:0;max-width:44px;height:48px;border:0;border-radius:5px;background:light-dark(#e3e6ea,#3a3e46);font:700 14px var(--u);cursor:pointer;padding:0}
+.kr button.w{max-width:66px;flex-grow:1.6;font-size:12px}
+.kr button.g,.kr button.y,.kr button.x{color:#fff}
+</style>
+   <div class="card" id="wcard">
+     <h3>Papidle</h3>
+     <p class="how">Guess today's five-letter word in six tries. Green: right letter, right spot. Gold: in the word, wrong spot. Words come from money, math, tech, games and Buenos Aires.</p>
+     <div class="board" id="board"></div>
+     <div class="kb" id="kb"></div>
+     <div class="msg" id="wmsg" aria-live="polite"></div>
+   </div>
+
+<style>
+.nums{display:flex;gap:10px;margin-bottom:12px}
+.num{width:58px;height:58px;border-radius:8px;background:var(--gold);color:#111;display:grid;place-items:center;font:900 28px var(--h)}
+.timer{font:700 40px/1 var(--h);margin:4px 0 10px}
+.prob{font:900 34px/1.2 var(--h);margin:6px 0 10px}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;border:2px solid var(--hair);background:var(--bg);border-radius:6px;padding:10px 12px;min-height:44px;cursor:pointer;font:600 15px var(--u)}
+.opts button.ok{border-color:#3f9b5c;background:light-dark(#e6f4ea,#1d3a26)}
+.opts button.no{border-color:#c0392b;background:light-dark(#fbe9e7,#3e1f1c)}
+.ans{display:none;font-size:16px;margin-top:10px;padding:10px 12px;border-left:4px solid var(--gold);background:light-dark(#fff8e1,#2a2618)}
+</style>
+   <div class="card">
+     <h3>Make 24</h3>
+     <p class="how">Use all four numbers once each, with + − × ÷ and parentheses, to make exactly 24. Type * for × and / for ÷.</p>
+     <div class="nums" id="nums"></div>
+     <form class="row" id="f24"><input class="f" id="e24" autocomplete="off" placeholder="e.g. (8-4)*6/1" aria-label="Your expression"><button class="btn">Check</button></form>
+     <div class="row" style="margin-top:8px"><button class="btn alt" id="r24" type="button">Show a solution</button></div>
+     <div class="msg" id="m24" aria-live="polite"></div>
+   </div>
+
+   <div class="card">
+     <h3>Mental Math Sprint</h3>
+     <p class="how">How many can you solve in 60 seconds? No calculators, Papi.</p>
+     <div class="timer" id="st">60</div>
+     <div class="prob" id="sp">Ready?</div>
+     <form class="row" id="sf"><input class="f" id="si" inputmode="numeric" autocomplete="off" aria-label="Your answer" disabled><button class="btn" id="sb" type="button">Start</button></form>
+     <div class="msg" id="sm" aria-live="polite"></div>
+   </div>
+
+   <div class="card">
+     <h3>Daily Riddle</h3>
+     <p class="how">Think it over with your coffee, then check.</p>
+     <p id="rq" style="font-size:19px;margin:0 0 12px"></p>
+     <button class="btn alt" id="rb" type="button">Show answer</button>
+     <div class="ans" id="ra"></div>
+   </div>
+
+   <div class="card">
+     <h3>Today's Trivia</h3>
+     <p class="how">One question from the news of the day.</p>
+     <p id="tq" style="font-size:19px;margin:0 0 12px"></p>
+     <div class="opts" id="to"></div>
+     <div class="ans" id="tx"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{border-top:3px double var(--rule);margin-top:0;padding:18px 0 34px;font:500 14px/1.5 var(--u);color:var(--mute)}
+</style>
+<footer class="wrap">The Daily Papi · Made by Cori. Updated automatically every morning; every story links to the original reporting.</footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+const safeUrl=u=>typeof u==='string'&&u.startsWith('https://')?u:null;
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* sun rays */
+{let g='';for(let i=0;i<16;i++){const a=i*Math.PI/8,w=i%2?6:9,l=i%2?38:46;g+=`<polygon points="${50+Math.cos(a-.08)*26},${50+Math.sin(a-.08)*26} ${50+Math.cos(a)*l},${50+Math.sin(a)*l} ${50+Math.cos(a+.08)*26},${50+Math.sin(a+.08)*26}"/>`}$('rays').innerHTML=g}
+
+/* dates */
+const now=new Date();
+const today=`${now.getFullYear()}-${String(now.getMonth()+1).padStart(2,'0')}-${String(now.getDate()).padStart(2,'0')}`;
+const dayNum=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/864e5);
+const fmt=d=>{const [y,m,da]=d.split('-').map(Number);return new Date(y,m-1,da)};
+function setDate(d){const x=fmt(d);$('dow').textContent=x.toLocaleDateString('en-US',{weekday:'long'});$('dt').textContent=x.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'})}
+setDate(today);
+
+/* ---------- edition ---------- */
+function link(text,u){const s=safeUrl(u);if(!s)return document.createTextNode(text);const a=el('a',null,text);a.href=s;a.target='_blank';a.rel='noopener';return a}
+function render(E){
+ setDate(E.date);$('iss').textContent='No. '+(E.issue||1);
+ if(E.date!==today)$('stale').style.display='block';
+ const L=E.lead;$('lk').textContent=L.kicker||'Top story';$('lt').textContent='';$('lt').append(link(L.t,L.u));$('ls').textContent=L.s;$('lsrc').textContent=L.src?'Source: '+L.src:'';
+ $('fact').textContent=E.fact||'';
+ const S=$('secs');S.textContent='';
+ (E.sections||[]).forEach(sec=>{const box=el('div','sec');box.append(el('h3',null,sec.name));
+  sec.items.forEach(it=>{const a=el('article','it');const h=el('h4');h.append(link(it.t,it.u));a.append(h,el('p',null,it.s),el('div','src',it.src||''));box.append(a)});S.append(box)});
+ const P=$('pods');P.textContent='';
+ (E.podcasts||[]).forEach(p=>{const u=safeUrl(p.u);const a=el(u?'a':'div','pod');if(u){a.href=u;a.target='_blank';a.rel='noopener'}a.append(el('b',null,p.show),el('span',null,p.ep?p.by+' · '+p.ep:p.by),el('p',null,p.why));P.append(a)});
+ trivia(E.trivia,E.date);
+}
+fetch('edition.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(render).catch(()=>{$('lt').textContent="Today's paper couldn't load. Try refreshing in a minute."});
+
+/* ---------- seeded picks ---------- */
+const pick=(arr,salt=0)=>arr[((dayNum+salt)%arr.length+arr.length)%arr.length];
+
+/* ---------- Papidle ---------- */
+const WORDS=["MONEY","STOCK","YIELD","PIXEL","TANGO","ROBOT","PRIME","HEDGE","QUEST","STEAK","RATIO","CHART","PESOS","TOKEN","SWORD","ASSET","CURVE","RALLY","PLAZA","MODEL","BONDS","INDEX","LEVEL","PROOF","TRADE","CHIPS","ALPHA","VALUE","GRAPH","TAXES","BEARS","CLOUD","ANGLE","SHARE","GAMER","QUOTA","CYCLE","BULLS","PRICE","RATES"];
+const answer=pick(WORDS,7);
+let W=store.get('papidle',{});if(W.day!==today)W={day:today,g:[],done:0};
+const board=$('board');
+function score(g){const r=Array(5).fill('x'),a=answer.split(''),used=Array(5).fill(0);
+ for(let i=0;i<5;i++)if(g[i]===a[i]){r[i]='g';used[i]=1}
+ for(let i=0;i<5;i++)if(r[i]!=='g'){const j=a.findIndex((c,k)=>c===g[i]&&!used[k]);if(j>=0){r[i]='y';used[j]=1}}
+ return r}
+let cur='';
+function drawBoard(){board.textContent='';const keyState={};
+ for(let r=0;r<6;r++){const row=el('div','brow');const g=W.g[r],sc=g?score(g):null;
+  for(let c=0;c<5;c++){const ch=g?g[c]:(r===W.g.length?cur[c]||'':'');const t=el('div','tile'+(sc?' '+sc[c]:ch?' f':''),ch);row.append(t);
+   if(sc){const k=g[c],s=sc[c],p=keyState[k];if(s==='g'||(s==='y'&&p!=='g')||(!p))keyState[k]=s}}
+  board.append(row)}
+ document.querySelectorAll('#kb button[data-k]').forEach(b=>{const s=keyState[b.dataset.k];b.className=(b.classList.contains('w')?'w ':'')+(s||'')});
+}
+function buildKb(){const rows=["QWERTYUIOP","ASDFGHJKL","⏎ZXCVBNM⌫"];const kb=$('kb');
+ rows.forEach(r=>{const d=el('div','kr');[...r].forEach(k=>{const b=el('button',null,k==='⏎'?'ENTER':k==='⌫'?'⌫':k);b.type='button';b.dataset.k=k;if(k==='⏎'||k==='⌫'){b.classList.add('w');b.setAttribute('aria-label',k==='⏎'?'Enter':'Delete')}b.addEventListener('click',()=>key(k));d.append(b)});kb.append(d)})}
+function key(k){if(W.done)return;
+ if(k==='⌫'){cur=cur.slice(0,-1)}
+ else if(k==='⏎'){if(cur.length<5){$('wmsg').textContent='Five letters, Papi.';return}
+  W.g.push(cur);cur='';if(W.g[W.g.length-1]===answer){W.done=1;$('wmsg').textContent=['Genius!','Brilliant!','Excellent!','Nice work!','Good!','Phew!'][W.g.length-1]}
+  else if(W.g.length>=6){W.done=1;$('wmsg').textContent='Today\'s word was '+answer+'. New one tomorrow.'}else $('wmsg').textContent='';store.set('papidle',W)}
+ else if(/^[A-Z]$/.test(k)&&cur.length<5)cur+=k;
+ drawBoard()}
+buildKb();drawBoard();
+if(W.done)$('wmsg').textContent=W.g[W.g.length-1]===answer?'Solved! Come back tomorrow.':'Today\'s word was '+answer+'.';
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea')||e.metaKey||e.ctrlKey||e.altKey)return;
+ const r=$('wcard').getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+ if(e.key==='Enter'){if(e.target.closest('button'))return;key('⏎')}else if(e.key==='Backspace')key('⌫');else if(/^[a-z]$/i.test(e.key))key(e.key.toUpperCase())});
+
+/* ---------- Make 24 ---------- */
+const SETS=[[[1,2,3,4],"1×2×3×4"],[[3,4,5,6],"6×(5−4+3)"],[[1,3,4,6],"6÷(1−3÷4)"],[[2,4,6,8],"8×6÷(4−2)"],[[4,5,6,7],"4×(7+5−6)"],[[3,3,8,8],"8÷(3−8÷3)"],[[2,3,8,9],"(9−3)×8÷2"],[[1,1,4,6],"6×4×1×1"],[[4,7,8,8],"(7−8÷8)×4"],[[1,2,7,7],"(7×7−1)÷2"],[[4,4,10,10],"(10×10−4)÷4"],[[1,5,5,5],"5×(5−1÷5)"],[[6,6,6,6],"6+6+6+6"],[[3,3,7,7],"(3+3÷7)×7"],[[1,4,5,6],"4÷(1−5÷6)"],[[2,3,5,12],"12÷(3−5÷2)"]];
+const [N,SOL]=pick(SETS,3);
+$('nums').innerHTML=N.map(n=>`<div class="num">${n}</div>`).join('');
+function evaluate(s){const t=s.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').match(/\d+|[-+*/()]/g);if(!t||t.join('')!==s.replace(/\s/g,'').replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-'))throw 'bad';
+ let i=0;const peek=()=>t[i],take=()=>t[i++];
+ const prim=()=>{const x=take();if(x==='('){const v=expr();if(take()!==')')throw 'paren';return v}if(x==='-')return -prim();if(/^\d+$/.test(x))return +x;throw 'tok'};
+ const term=()=>{let v=prim();while(peek()==='*'||peek()==='/'){const o=take(),r=prim();v=o==='*'?v*r:v/r}return v};
+ const expr=()=>{let v=term();while(peek()==='+'||peek()==='-'){const o=take(),r=term();v=o==='+'?v+r:v-r}return v};
+ const v=expr();if(i!==t.length)throw 'extra';return v}
+$('f24').addEventListener('submit',e=>{e.preventDefault();const s=$('e24').value.trim();const m=$('m24');
+ const used=(s.match(/\d+/g)||[]).map(Number).sort((a,b)=>a-b).join(),need=[...N].sort((a,b)=>a-b).join();
+ if(used!==need){m.textContent='Use each of '+N.join(', ')+' exactly once.';return}
+ try{const v=evaluate(s);if(Math.abs(v-24)<1e-9){m.textContent='24! Beautiful.';store.set('m24',today)}else m.textContent='That makes '+(Math.round(v*1000)/1000)+'. Keep going.'}catch(x){m.textContent='Hmm, check the parentheses and symbols.'}});
+$('r24').addEventListener('click',()=>{$('m24').textContent='One way: '+SOL});
+if(store.get('m24')===today)$('m24').textContent='Solved today. ✓';
+
+/* ---------- Sprint ---------- */
+let sp=null;const best=()=>store.get('sprintBest',0);
+$('sm').textContent=best()?'Best score: '+best():'';
+function newProb(){const t=Math.floor(Math.random()*4);let a,b,q,ans;
+ if(t===0){a=10+Math.floor(Math.random()*90);b=10+Math.floor(Math.random()*90);q=`${a} + ${b}`;ans=a+b}
+ else if(t===1){a=30+Math.floor(Math.random()*70);b=Math.floor(Math.random()*a);q=`${a} − ${b}`;ans=a-b}
+ else if(t===2){a=2+Math.floor(Math.random()*11);b=2+Math.floor(Math.random()*11);q=`${a} × ${b}`;ans=a*b}
+ else{b=2+Math.floor(Math.random()*11);ans=2+Math.floor(Math.random()*11);a=b*ans;q=`${a} ÷ ${b}`}
+ sp.ans=ans;$('sp').textContent=q;$('si').value=''}
+$('sb').addEventListener('click',()=>{if(sp)return;sp={n:0,end:Date.now()+60000};$('si').disabled=false;$('si').focus();$('sb').disabled=true;$('sm').textContent='';newProb();
+ sp.iv=setInterval(()=>{const left=Math.max(0,Math.ceil((sp.end-Date.now())/1000));$('st').textContent=left;
+  if(left<=0){clearInterval(sp.iv);const n=sp.n;sp=null;$('si').disabled=true;$('sb').disabled=false;$('sb').textContent='Play again';$('sp').textContent=n+' solved!';
+   if(n>best()){store.set('sprintBest',n);$('sm').textContent='New personal best!'}else $('sm').textContent='Best score: '+best()}},200)});
+$('si').addEventListener('input',()=>{if(sp&&+$('si').value===sp.ans&&$('si').value!==''){sp.n++;newProb()}});
+$('sf').addEventListener('submit',e=>e.preventDefault());
+
+/* ---------- Riddle ---------- */
+const RID=[["A bat and a ball cost $1.10 together. The bat costs $1.00 more than the ball. How much is the ball?","5 cents. (Not 10! Then the bat would be $1.10 and the total $1.20.)"],
+["If 5 machines make 5 widgets in 5 minutes, how long do 100 machines take to make 100 widgets?","5 minutes. Each machine makes one widget in 5 minutes."],
+["A patch of lily pads doubles in size every day. It covers the whole lake on day 48. On what day was it half covered?","Day 47."],
+["A stock falls 50%, then rises 50%. Where does it end up?","Down 25%. $100 → $50 → $75."],
+["What is 1 + 2 + 3 + … + 100?","5050. Pair them up: 1+100, 2+99… that's 50 pairs of 101. Gauss supposedly did this as a schoolboy."],
+["Three boxes are labeled Apples, Oranges and Mixed. Every label is wrong. You may take one fruit from one box. Which box do you pick from to fix all three labels?","The box labeled Mixed. It must hold only one kind, so that fruit tells you what it is, and the other two labels fall into place."],
+["On a game show you pick 1 of 3 doors. The host, who knows where the car is, opens another door showing a goat. Should you switch?","Switch. Staying wins 1/3 of the time; switching wins 2/3. (The Monty Hall problem.)"],
+["You drive somewhere at 60 mph and come back the same way at 30 mph. What's your average speed?","40 mph, not 45. The slow trip takes twice as long, so it counts double."],
+["How many squares of any size are on a chessboard?","204. That's 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1."],
+["What is the angle between the hands of a clock at 3:15?","7.5 degrees. The hour hand has moved a quarter of the way from 3 to 4."],
+["How many people do you need in a room for a better-than-even chance that two share a birthday?","23. (The birthday paradox.)"],
+["At 7% growth a year, roughly how long until your money doubles?","About 10 years. The Rule of 70 (or 72) says divide 70 by the growth rate."],
+["How many times can you subtract 10 from 100?","Once. After that you're subtracting from 90."],
+["What comes next: 1, 1, 2, 3, 5, 8, 13, …?","21. Each number is the sum of the two before it (Fibonacci)."],
+["A father is 4 times as old as his son. In 20 years he'll be twice as old. How old are they now?","The son is 10 and the father is 40. In 20 years: 30 and 60."],
+["Which is bigger: 2 to the power of 10, or 10 cubed?","2¹⁰ = 1,024, which just beats 10³ = 1,000. That's why a kilobyte is sometimes 1,024 bytes."]];
+const [RQ,RA]=pick(RID,11);$('rq').textContent=RQ;$('ra').textContent=RA;
+$('rb').addEventListener('click',()=>{$('ra').style.display='block';$('rb').style.display='none'});
+
+/* ---------- Trivia ---------- */
+function trivia(T,d){if(!T){$('tq').textContent='No trivia today.';return}
+ $('tq').textContent=T.q;const box=$('to');box.textContent='';const saved=store.get('trivia',{});
+ const show=(pickI)=>{[...box.children].forEach((b,i)=>{b.disabled=true;if(i===T.a)b.classList.add('ok');else if(i===pickI)b.classList.add('no')});$('tx').textContent=(pickI===T.a?'Correct! ':'Not quite. ')+(T.x||'');$('tx').style.display='block'};
+ T.o.forEach((o,i)=>{const b=el('button',null,o);b.type='button';b.addEventListener('click',()=>{store.set('trivia',{d,i});show(i)});box.append(b)});
+ if(saved.d===d)show(saved.i)}
+}
+</script>
+</body>
+</html>
