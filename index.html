@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papi: Breath of the Aires</title>
+<meta name="claude:search" content="A small retro top-down adventure game in a pixel-art style, played in the browser with arrow keys or on-screen buttons. The hero explores Brooklyn, El Palomar and Buenos Aires, solves math shrines, collects jars of dulce de leche, plays a tennis mini-game and spots silly characters. It looks like a handheld game console with a celeste and gold color scheme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#74acdf,#0d2236);--ink:light-dark(#14202e,#eef3f8);--shell:light-dark(#f6f3ec,#1c2a3a);--shell2:light-dark(#e3ddd0,#13202d);--gold:#f6b40e;--bezel:#141a24;--px:"Press Start 2P",monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{max-width:780px;margin:0 auto;padding:22px 16px 10px;display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{font:400 clamp(20px,4.6vw,32px)/1.25 var(--px);margin:0;color:light-dark(#fff,#fff);text-shadow:3px 3px 0 light-dark(#2f6aa3,#000)}
+h1 small{display:block;font-size:.45em;margin-top:10px;color:light-dark(#14202e,#f6b40e);text-shadow:none}
+.from{font-weight:600;font-size:15px}
+</style>
+<header>
+  <h1>PAPI<small>Breath of the Aires</small></h1>
+  <div class="from">A little game from Cori</div>
+</header>
+
+<style>
+.console{max-width:780px;margin:0 auto 18px;padding:16px;background:var(--shell);border-radius:22px 22px 60px 22px;box-shadow:0 10px 0 var(--shell2),0 18px 40px rgba(0,0,0,.25);margin-inline:max(16px,calc(50% - 374px))}
+.hud{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font:13px/1.6 var(--px);padding:4px 4px 12px}
+.hud .hearts{color:#e23b3b;letter-spacing:2px}
+.hud .up{color:#1f9d55}.hud .dn{color:#d23a3a}
+.screen{position:relative;background:var(--bezel);border-radius:12px;padding:10px}
+canvas{display:block;width:100%;aspect-ratio:4/3;image-rendering:pixelated;border-radius:4px;background:#000}
+.ov{position:absolute;inset:10px;display:none;border-radius:4px}
+.ov.on{display:flex}
+.goal{font:13px/1.7 var(--px);padding:12px 4px 4px;min-height:3.6em}
+.goal b{color:light-dark(#b07800,#f6b40e);font-weight:400}
+</style>
+<div class="console" id="console">
+  <div class="hud" id="hud" aria-live="polite"></div>
+  <div class="screen" id="screen">
+    <canvas id="cv" aria-label="Game screen"></canvas>
+
+<style>
+#title{flex-direction:column;align-items:center;justify-content:center;gap:14px;background:linear-gradient(#74acdf 0 72%,#f6b40e 72% 74%,#3b2a1e 74%);text-align:center;padding:16px}
+#title .big{font:400 clamp(30px,9vw,64px)/1 var(--px);color:#fff;text-shadow:4px 4px 0 #1d4f80}
+#title .sub{font:400 clamp(11px,2.4vw,15px)/1.4 var(--px);color:#14202e}
+#title .sun{width:56px;height:56px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 6px rgba(246,180,14,.35)}
+.pbtn{font:13px/1 var(--px);background:var(--gold);color:#14202e;border:0;border-bottom:4px solid #a87700;padding:14px 18px;border-radius:8px;min-height:44px}
+.pbtn.alt{background:#fff;border-bottom-color:#9aa}
+#title .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+#title .keys{font:12px/1.6 var(--px);color:#f6e7c8;margin-top:4px}
+</style>
+    <div class="ov on" id="title">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="big">PAPI</div>
+      <div class="sub">Breath of the Aires</div>
+      <div class="row" id="trow"></div>
+      <div class="keys">Arrows / WASD to move · Space to talk</div>
+    </div>
+
+<style>
+#dlg{align-items:flex-end;pointer-events:none}
+#dlg .box{pointer-events:auto;margin:8px;width:100%;background:#fdf8ee;color:#14202e;border:4px solid #14202e;box-shadow:0 0 0 3px #fdf8ee;border-radius:6px;padding:12px 14px 14px;font:13px/1.8 var(--px);cursor:pointer;position:relative}
+#dn{display:inline-block;background:#14202e;color:var(--gold);padding:4px 8px;margin:-26px 0 6px;border-radius:4px}
+#dn:empty{display:none}
+#dlg .more{position:absolute;right:10px;bottom:4px;animation:bob .6s infinite alternate}
+@keyframes bob{to{transform:translateY(3px)}}
+</style>
+    <div class="ov" id="dlg"><div class="box" id="dbox"><div id="dn"></div><div id="dt"></div><span class="more">▼</span></div></div>
+
+<style>
+#pz{background:rgba(10,16,28,.92);color:#eaf6ff;flex-direction:column;justify-content:center;padding:14px;gap:12px;font:13px/1.8 var(--px)}
+#pz .tag{color:#5ad1e6}
+#po{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#po button{background:#1d3550;border:2px solid #5ad1e6;border-radius:6px;padding:10px;min-height:44px;font:13px/1.4 var(--px);text-align:left;color:#eaf6ff}
+#po button:hover{background:#27486b}
+#pf{min-height:1.8em;color:#ffb4a8}
+.shake{animation:shk .3s}
+@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+</style>
+    <div class="ov" id="pz"><div class="tag" id="pt"></div><div id="pq"></div><div id="po"></div><div id="pf"></div></div>
+
+<style>
+#ban{align-items:flex-start;justify-content:center;pointer-events:none}
+#ban div{margin-top:12%;font:400 clamp(16px,4vw,26px)/1.3 var(--px);color:#fff;background:rgba(20,32,46,.8);padding:12px 20px;border-radius:6px;text-align:center;transition:opacity .6s}
+#fade{background:#000;opacity:0;transition:opacity .25s;pointer-events:none;display:flex}
+#end{background:#14202e;color:#fdf8ee;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:12px;padding:18px;overflow:auto}
+#end h2{font:400 clamp(16px,4vw,24px)/1.4 var(--px);color:var(--gold);margin:0}
+#end p{font-size:16px;max-width:46ch;margin:0}
+#end .st{font:12px/1.8 var(--px);color:#9fc7ea}
+</style>
+    <div class="ov" id="ban"><div id="bant"></div></div>
+    <div class="ov" id="fade"></div>
+    <div class="ov" id="end">
+      <h2>Te quiero, Papi</h2>
+      <p id="msg">You conquered Brooklyn, Palomar and Buenos Aires. And you were right all along: the world is full of idiots. Lucky for you, none of them are in this family :) Here's to your new chapter in Buenos Aires. Te quiero mucho!</p>
+      <p><b>— Cori</b></p>
+      <div class="st" id="est"></div>
+      <button class="pbtn" id="keep">Keep exploring</button>
+    </div>
+  </div>
+  <div class="goal" id="goal"></div>
+
+<style>
+.pad{display:flex;justify-content:space-between;align-items:center;padding:14px 10px 4px;gap:16px;user-select:none;-webkit-user-select:none;touch-action:none}
+.dpad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(3,52px)}
+.dpad button{background:#232b38;border:0;color:#cfd8e3;font-size:18px}
+.dpad [data-d=up]{grid-area:1/2;border-radius:8px 8px 0 0}.dpad [data-d=down]{grid-area:3/2;border-radius:0 0 8px 8px}
+.dpad [data-d=left]{grid-area:2/1;border-radius:8px 0 0 8px}.dpad [data-d=right]{grid-area:2/3;border-radius:0 8px 8px 0}
+.dpad i{grid-area:2/2;background:#232b38}
+.abtn{width:76px;height:76px;border-radius:50%;background:var(--gold);border:0;border-bottom:5px solid #a87700;font:20px var(--px);color:#14202e}
+.abtn:active,.dpad button:active{transform:translateY(2px)}
+.brand{font:12px/1.5 var(--px);opacity:.55;text-align:center}
+</style>
+  <div class="pad">
+    <div class="dpad" id="dpad">
+      <button data-d="up" aria-label="Up">▲</button><button data-d="left" aria-label="Left">◀</button><i></i><button data-d="right" aria-label="Right">▶</button><button data-d="down" aria-label="Down">▼</button>
+    </div>
+    <div class="brand">DULCE<br>BOY</div>
+    <button class="abtn" id="abtn" aria-label="Action">A</button>
+  </div>
+</div>
+
+<style>
+footer{max-width:780px;margin:0 auto;padding:4px 16px 30px;font-size:14px;color:light-dark(#14202e,#cfe0f0)}
+</style>
+<footer>Draft build v0.1: your progress saves in this browser.</footer>
+
+<script>
+{
+const TS=16,W=20,H=15,SC=3;
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+cv.width=W*TS*SC;cv.height=H*TS*SC;
+const $=id=>document.getElementById(id);
+
+/* ---------- looks ---------- */
+const LOOK={
+ papi:{h:'#2b2b2b',g:'#a9a9a9',s:'#e3b08a',c:'#74acdf',p:'#f4f1ea',k:'#3a3a3a',grey:1},
+ mami:{h:'#3b2418',s:'#e8b896',c:'#e07a5f',p:'#3d405b',k:'#2a2a2a',long:1},
+ sari:{h:'#5a3520',s:'#e8b896',c:'#8a6cc4',p:'#2f3e5c',k:'#2a2a2a',long:1},
+ cori:{h:'#4a2c1a',s:'#e8b896',c:'#f6b40e',p:'#2f3e5c',k:'#2a2a2a',long:1},
+ pro:{h:'#1e1e1e',s:'#c98e65',c:'#ffffff',p:'#ffffff',k:'#ffffff'},
+ i1:{h:'#2b2b2b',s:'#e0a87e',c:'#2e7d4f',p:'#3a3a55',k:'#222'},
+ i2:{h:'#d9b04a',s:'#f0c4a0',c:'#ff6f3c',p:'#555',k:'#222'},
+ i3:{h:'#6b4226',s:'#d69b74',c:'#c0392b',p:'#2d2d2d',k:'#222'},
+ i4:{h:'#111',s:'#b98262',c:'#3c6e91',p:'#444',k:'#222'},
+ i5:{h:'#7a5230',s:'#f2c7a5',c:'#f2e14c',p:'#6a6a6a',k:'#222'},
+ i6:{h:'#e8d07a',s:'#ef7a5c',c:'#ff9ecf',p:'#7fc8f8',k:'#222'}
+};
+const SHORT=["...hhhhhh...","..hhhhhhhh..","..hssssssh..","..sesssses..","..ssssssss..","...ssssss...","....ssss....","..cccccccc..",".cccccccccc.",".sccccccccs.",".sccccccccs.","..cccccccc..","..pppppppp..","..ppp..ppp..","..ppp..ppp..","..kkk..kkk.."];
+const LONGH=["...hhhhhh...","..hhhhhhhh..",".hhsssssshh.",".hsessssesh.",".hssssssssh.",".hhsssssshh.",".hh.ssss.hh."];
+function tpl(look,dir){
+ let t=SHORT.slice();
+ if(look.long)for(let i=0;i<7;i++)t[i]=LONGH[i];
+ if(look.grey){t[1]="..hghhhhgh..";t[2]=dir==='up'?"..ghhhhhhg..":"..gssssssg.."}
+ if(dir==='up'){
+  if(look.long){for(let i=2;i<7;i++)t[i]=".hhhhhhhhhh.";}
+  else{t[2]=t[3]=t[4]="..hhhhhhhh..";t[5]="...hhhhhh...";}
+ }
+ return t;
+}
+function person(px,py,look,dir,bob){
+ ctx.fillStyle='rgba(0,0,0,.22)';ctx.fillRect(px+3,py+14,10,2);
+ const t=tpl(look,dir),y0=py-1-(bob?1:0);
+ for(let r=0;r<16;r++)for(let c=0;c<12;c++){
+  const ch=t[r][c];if(ch==='.')continue;
+  ctx.fillStyle=ch==='e'?'#1b1f2a':look[ch];
+  ctx.fillRect(px+2+c,y0+r,1,1);
+ }
+}
+
+/* ---------- maps ---------- */
+const MAPS={
+ bk:{name:'BROOKLYN, NY',base:'#',start:[6,8],
+  rows:["####################","####################","###B######S#########","...................A",".T....T......T....T.","====================","--------------------","====================","....................",".T..T........T...T..","....T...TT..........","..T......TT....T....","....................","~~~~~~~~~~~~~~~~~~~~","MMMMMMMMMMMMMMMMMMMM"],
+  portals:{A:['pa',1,4]},labels:[{x:3,y:1,t:"CAPUTO'S",aw:1},{x:18,y:3,t:'JFK ✈'}],
+  cars:[[10,6]],
+  jars:[{x:8,y:4,f:"The word 'algorithm' comes from al-Khwarizmi, a 9th-century mathematician in Baghdad."},{x:15,y:10,f:"Jacob Bernoulli discovered the number e (about 2.718) in 1683 while working on a compound interest problem."}],
+  npcs:[
+   {x:5,y:3,id:'mami',name:'Mami',look:'mami',kind:'fam'},
+   {x:12,y:6,name:'Double-Park Dave',look:'i1',kind:'idiot',t:"I'm double-parked with the hazards on. Relax, I'll only be like 45 minutes."},
+   {x:6,y:10,name:'Crypto Kevin',look:'i2',kind:'idiot',t:"I put my whole 401(k) into a coin with a frog on it. My financial advisor? A guy in a comment section."}
+  ]},
+ pa:{name:'EL PALOMAR',base:'h',start:[1,4],
+  rows:["hhhhhhhhhhhhhhhhhhhh","hhhhhhhhhhhhhhhhhhhh","hhhhhhShhhhhhhhhhhhh","....................","Q..T.........T.....R","....................","...CCCCCCCCCCCC.....","...CCCCCCCCCCCC..T..","...CCCCCCCCCCCC.....","...NNNNNNNNNNNN.....","...CCCCCCCCCCCC.....","...CCCCCCCCCCCC.....","...CCCCCCCCCCCC..T..",".T................T.","TTTTTTTTTTTTTTTTTTTT"],
+  portals:{Q:['bk',18,3],R:['ba',1,3]},labels:[{x:1,y:3,t:'JFK ✈'},{x:18,y:3,t:'TREN'}],
+  cars:[],
+  jars:[{x:17,y:10,f:"Argentina's currencies since 1881: the peso moneda nacional, peso ley, peso argentino, austral, and today's peso."},{x:7,y:13,f:"Alan Turing's 1950 paper on AI opens with the question: 'Can machines think?'"}],
+  npcs:[
+   {x:2,y:8,id:'sari',name:'Sari',look:'sari',kind:'fam'},
+   {x:16,y:9,id:'pro',name:'Club Pro',look:'pro',kind:'pro'},
+   {x:10,y:4,name:'Ketchup Kid',look:'i3',kind:'idiot',t:"One bife de chorizo, please. Well done. Extra well done. And bring the ketchup!"},
+   {x:1,y:11,name:'Calculator Carl',look:'i4',kind:'idiot',t:"Why learn math? My phone has a calculator. ...It's dead, but still."}
+  ]},
+ ba:{name:'BUENOS AIRES',base:'#',start:[1,3],
+  rows:["####################","####################","####F########S######","Q...................",".J..,,,,,,,,,,,,..J.","....,,,,,,o,,,,,....","....,,,,,,O,,,,,....","....,,,,,,O,,,,,....","....,,,,,,G,,,,,....",".J..,,,,,,,,,,,,..J.","....,,,,,,,,,,,,....","====================","--------------------","====================",".J..........J......."],
+  portals:{Q:['pa',18,4]},labels:[{x:4,y:1,t:'PARRILLA',aw:2},{x:1,y:3,t:'PALOMAR'}],
+  cars:[[14,12]],
+  jars:[{x:5,y:14,f:"Gresham's law: bad money drives out good."},{x:17,y:14,f:"The word 'robot' comes from R.U.R., a 1920 play by the Czech writer Karel Čapek."}],
+  npcs:[
+   {x:11,y:9,id:'cori',name:'Cori',look:'cori',kind:'fam'},
+   {x:6,y:6,name:'Airport Andy',look:'i5',kind:'idiot',t:"I changed ALL my dollars at the airport! Great rate, right? Right??"},
+   {x:16,y:10,name:'Sunburn Steve',look:'i6',kind:'idiot',t:"It's December! Why would anybody need sunscreen in December?"}
+  ]}
+};
+const SHRINES={
+ bk:{i:0,name:'Shrine of Compound Interest',qs:[
+  {q:'You put $1,000 in an account paying 10% a year, compounded yearly. How much after 2 years?',o:['$1,200','$1,210','$1,100','$1,221'],a:1},
+  {q:'Rule of 72: at 8% a year, about how many years until your money doubles?',o:['6','8','9','12'],a:2}]},
+ pa:{i:1,name:'Shrine of the Baseline',qs:[
+  {q:'A doubles court is 78 ft long and 36 ft wide. About how long is the diagonal?',o:['72 ft','86 ft','98 ft','114 ft'],a:1},
+  {q:'Papi wins 60% of his points. Chance he wins two points in a row?',o:['120%','60%','36%','30%'],a:2}]},
+ ba:{i:2,name:'Shrine of the Derivative',qs:[
+  {q:'The $PAPI price is p(t) = t² + 3t. How fast is it rising at t = 2?',o:['4','5','7','10'],a:2},
+  {q:'Prices rise 25% one year, then 20% the next. Total rise?',o:['45%','50%','5%','30%'],a:1}]}
+};
+const SOLID='#hTJ~MNBSFGOo';
+
+/* ---------- state ---------- */
+const def=()=>({m:'bk',x:6,y:8,dir:'down',hearts:3,maxH:3,jars:[],idiots:[],orbs:[0,0,0],bread:0,tennis:0,ended:0,stock:100,seen:{bk:1},started:0});
+let S=def(),mode='title',held=null,move=null,fx=[],noise=0,prevStock=100,time=0;
+const save=()=>{try{localStorage.setItem('papi-quest-v1',JSON.stringify(S))}catch(e){}};
+const load=()=>{try{const d=JSON.parse(localStorage.getItem('papi-quest-v1'));return d&&d.m?d:null}catch(e){return null}};
+const M=()=>MAPS[S.m];
+const tile=(x,y)=>{const r=M().rows[y];return r?r[x]||'#':'#'};
+
+/* ---------- audio ---------- */
+let ac=null;
+function beep(f,d=.08,type='square',v=.05){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;g.gain.value=v;g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+d)}catch(e){}}
+const jingle=()=>[523,659,784,1047].forEach((f,i)=>setTimeout(()=>beep(f,.12),i*90));
+
+/* ---------- drawing ---------- */
+const TH={
+ bk:{g:'#a3abb0',g2:'#959da2',wall:'#8a4b3a',wall2:'#5e3127',win:'#f5d27a',roof:'#4a2a22',tree:'#3f8f4a'},
+ pa:{g:'#86b86d',g2:'#78a960',wall:'#f0e4c8',wall2:'#cdb98f',win:'#5b7fa3',roof:'#c0533a',tree:'#2f7d3a'},
+ ba:{g:'#8fbf6a',g2:'#82b25f',wall:'#e8d6b6',wall2:'#bfa57c',win:'#3d5368',roof:'#6f7f8e',tree:'#2f7d3a'}
+};
+const R=(c,x,y,w,h)=>{ctx.fillStyle=c;ctx.fillRect(x,y,w,h)};
+function building(ch,x,y,tx,ty,th){
+ const top=ty===0||!'#hBSF'.includes(tile(tx,ty-1));
+ R(th.wall,x,y,16,16);
+ if(ch==='h'&&top){R(th.roof,x,y,16,16);for(let i=0;i<4;i++)R('rgba(0,0,0,.15)',x,y+3+i*4,16,1);return}
+ if(top)R(th.roof,x,y,16,3);
+ R(th.wall2,x+2,y+5,5,7);R(th.wall2,x+9,y+5,5,7);
+ const lit=(tx*3+ty*5)%4!==0;
+ R(lit?th.win:'#2c3440',x+3,y+6,3,5);R(lit?th.win:'#2c3440',x+10,y+6,3,5);
+ R('rgba(0,0,0,.12)',x,y+15,16,1);
+}
+function drawTile(ch,tx,ty){
+ const x=tx*TS,y=ty*TS,th=TH[S.m],base=M().base;
+ const ground=()=>{R(th.g,x,y,16,16);if((tx*7+ty*3)%5===0)R(th.g2,x+5,y+9,2,2);if((tx*5+ty*11)%7===0)R(th.g2,x+11,y+3,2,1)};
+ const pave=()=>{R('#d9d2c2',x,y,16,16);R('#c7bfac',x,y+15,16,1);R('#c7bfac',x+15,y,1,16);if((tx+ty)%2)R('#d0c8b6',x+1,y+1,14,14)};
+ switch(ch){
+  case '.':ground();break;
+  case ',':pave();break;
+  case '=':R('#3b3f45',x,y,16,16);break;
+  case '-':R('#3b3f45',x,y,16,16);R('#f2c94c',x+3,y+7,10,2);break;
+  case '#':case 'h':building(ch,x,y,tx,ty,th);break;
+  case 'T':case 'J':{ground();R('#6b4226',x+7,y+9,2,6);const c=ch==='J'?'#9b6bd6':th.tree;ctx.fillStyle=c;ctx.beginPath();ctx.arc(x+8,y+7,6.5,0,7);ctx.fill();ctx.fillStyle=ch==='J'?'#b994ea':'rgba(255,255,255,.18)';ctx.fillRect(x+4,y+3,3,2);if(ch==='J'){R('#b994ea',x+10,y+8,2,2);R('#b994ea',x+5,y+15,2,1)}break}
+  case '~':{R('#2e6fa3',x,y,16,16);const o=Math.floor(time*4+tx)%16;R('#5b95c4',x+(o%12),y+5+(ty%2)*5,4,1);break}
+  case 'M':{R('#2e6fa3',x,y,16,16);const hs=[10,6,13,8,11,5,14,9,7,12];const h=hs[tx%10];R('#56677a',x+1,y+16-h,7,h);R('#46576a',x+9,y+16-hs[(tx+3)%10]+2,6,hs[(tx+3)%10]-2);for(let i=0;i<h-3;i+=3)R('#f5d27a',x+3,y+16-h+2+i,1,1);break}
+  case 'C':case 'N':{R('#c8643c',x,y,16,16);const isC=c=>'CN'.includes(c);
+   if(!isC(tile(tx-1,ty)))R('#fff',x,y,1,16);if(!isC(tile(tx+1,ty)))R('#fff',x+15,y,1,16);
+   if(!isC(tile(tx,ty-1)))R('#fff',x,y,16,1);if(!isC(tile(tx,ty+1)))R('#fff',x,y+15,16,1);
+   if(ch==='N'){R('#2a2a2a',x,y+6,16,5);for(let i=0;i<16;i+=2)R('#555',x+i,y+7,1,3);R('#fff',x,y+5,16,1)}break}
+  case 'B':case 'S':case 'F':{building(base,x,y,tx,ty,th);
+   if(ch==='B'){R('#5a3a22',x+4,y+4,8,12);R('#f5d27a',x+6,y+6,4,4);R('#d9a441',x+10,y+10,1,1)}
+   if(ch==='F'){R('#7a1f1f',x+4,y+4,8,12);R('#f5d27a',x+6,y+6,4,3);const s=(time*10)%8;R('rgba(255,255,255,.5)',x+12,y-2-s,2,2)}
+   if(ch==='S'){const done=S.orbs[SHRINES[S.m].i];R('#2d3442',x+1,y+1,14,15);R('#3f4a5d',x+2,y+2,12,3);const g=.6+.4*Math.sin(time*3);ctx.globalAlpha=done?1:g;R(done?'#f6b40e':'#5ad1e6',x+4,y+5,8,11);ctx.globalAlpha=1;R('#2d3442',x+7,y+7,2,6)}
+   break}
+  case 'O':case 'o':case 'G':{pave();
+   if(ch==='o'){ctx.fillStyle='#f4f1ea';ctx.beginPath();ctx.moveTo(x+8,y+2);ctx.lineTo(x+11,y+16);ctx.lineTo(x+5,y+16);ctx.fill();R('#d6d0c4',x+9,y+8,2,8)}
+   if(ch==='O'){R('#f4f1ea',x+5,y,6,16);R('#d6d0c4',x+9,y,2,16)}
+   if(ch==='G'){R('#e9e4d8',x+2,y,12,16);R('#d0c8b8',x+11,y,3,16);const open=S.orbs.every(Boolean);const g=.5+.5*Math.sin(time*4);R('#2a2a2a',x+5,y+6,6,10);ctx.globalAlpha=open?g:.5;R('#f6b40e',x+6,y+7,4,9);ctx.globalAlpha=1}
+   break}
+  case 'A':case 'Q':case 'R':{ground();R('#6b4226',x+7,y+7,2,9);R('#b07a45',x+2,y+2,12,6);R('#8a5a2e',x+2,y+7,12,1);ctx.fillStyle='#fff';ctx.font='5px "Press Start 2P"';ctx.textAlign='center';ctx.fillText(ch==='R'?'→':ch==='A'?'→':'←',x+8,y+7);break}
+  default:ground();
+ }
+}
+function label(l){
+ const x=l.x*TS+8,y=l.y*TS+12;
+ if(l.aw){for(let i=-1;i<=1;i++){for(let s=0;s<4;s++)R(s%2?'#fff':(l.aw===2?'#2c6e49':'#c0392b'),(l.x+i)*TS+s*4,(l.y+1)*TS-2,4,4)}}
+ ctx.font='5px "Press Start 2P"';ctx.textAlign='center';
+ const w=ctx.measureText(l.t).width+6;const cx=Math.min(Math.max(x,w/2+1),W*TS-w/2-1);
+ R('rgba(20,32,46,.85)',cx-w/2,y-8,w,10);ctx.fillStyle='#fdf8ee';ctx.fillText(l.t,cx,y);
+}
+function jar(x,y){const b=Math.round(Math.sin(time*4+x)*1);x*=TS;y*=TS;y+=b;
+ R('rgba(0,0,0,.2)',x+4,y+14-b,8,2);R('#f4f1ea',x+4,y+3,8,3);R('#d8d0c0',x+4,y+5,8,1);R('#a0622d',x+4,y+6,8,8);R('#fff3d6',x+5,y+8,6,3);R('rgba(255,255,255,.5)',x+5,y+6,1,6)}
+function car(tx,ty){const x=tx*TS,y=ty*TS;R('rgba(0,0,0,.25)',x+2,y+13,28,3);R('#c0392b',x+1,y+5,30,8);R('#a93226',x+8,y+1,15,5);R('#bde0f5',x+10,y+2,5,3);R('#bde0f5',x+17,y+2,5,3);R('#111',x+5,y+11,5,4);R('#111',x+22,y+11,5,4);const on=Math.floor(time*3)%2;R(on?'#ffb300':'#7a5a00',x+1,y+6,2,2);R(on?'#ffb300':'#7a5a00',x+29,y+6,2,2)}
+
+function facing(){const d={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]}[S.dir];return[S.x+d[0],S.y+d[1]]}
+const npcAt=(x,y)=>M().npcs.find(n=>n.x===x&&n.y===y);
+const carAt=(x,y)=>M().cars.some(c=>c[1]===y&&(c[0]===x||c[0]+1===x));
+const jarAt=(x,y)=>M().jars.findIndex((j,i)=>j.x===x&&j.y===y&&!S.jars.includes(S.m+i));
+
+function render(){
+ ctx.setTransform(SC,0,0,SC,0,0);ctx.imageSmoothingEnabled=false;
+ if(mode==='tennis')return renderTennis();
+ const m=M();
+ for(let y=0;y<H;y++)for(let x=0;x<W;x++)drawTile(m.rows[y][x],x,y);
+ m.jars.forEach((j,i)=>{if(!S.jars.includes(S.m+i))jar(j.x,j.y)});
+ m.cars.forEach(c=>car(c[0],c[1]));
+ let px=S.x*TS,py=S.y*TS;
+ if(move){const k=move.t;px=(move.fx+(S.x-move.fx)*k)*TS;py=(move.fy+(S.y-move.fy)*k)*TS}
+ const ents=m.npcs.map(n=>({y:n.y*TS,f:()=>person(n.x*TS,n.y*TS,LOOK[n.look],'down',n.kind==='idiot'&&Math.floor(time*2+n.x)%2)}));
+ ents.push({y:py,f:()=>person(px,py,LOOK.papi,S.dir,move&&move.t<.5)});
+ ents.sort((a,b)=>a.y-b.y).forEach(e=>e.f());
+ m.labels.forEach(label);
+ if(mode==='play'&&!move){const [fx_,fy]=facing();if(canInteract(fx_,fy)){const bx=fx_*TS+8,by=fy*TS-4+Math.sin(time*6);R('#14202e',bx-5,by-7,10,9);ctx.fillStyle='#f6b40e';ctx.font='6px "Press Start 2P"';ctx.textAlign='center';ctx.fillText('A',bx,by)}}
+ fx.forEach(f=>{ctx.globalAlpha=Math.min(1,f.life);ctx.font='6px "Press Start 2P"';ctx.textAlign='center';ctx.fillStyle='#14202e';ctx.fillText(f.t,f.x+1,f.y+1);ctx.fillStyle=f.c||'#f6b40e';ctx.fillText(f.t,f.x,f.y);ctx.globalAlpha=1});
+}
+function canInteract(x,y){if(npcAt(x,y))return true;return 'BSFG'.includes(tile(x,y))}
+
+/* ---------- hud ---------- */
+const GOALS=()=>{
+ if(!S.bread)return'Grab a loaf of <b>lard bread</b> at Caputo\'s, top left. Mami is right outside.';
+ if(!S.orbs[0])return'Find the <b>Brooklyn shrine</b> (the glowing door up top).';
+ if(!S.seen.pa)return'Head to <b>JFK</b> on the east side. Next stop: El Palomar.';
+ if(!S.orbs[1])return'Solve the <b>Palomar shrine</b>. The Club Pro wants a rematch too.';
+ if(!S.orbs[2])return'Take the <b>tren</b> east into the city and find the shrine.';
+ if(!S.ended)return'Open the <b>Great Shrine</b> under the Obelisco.';
+ return'Keep exploring: find every <b>jar</b> and spot every <b>idiot</b>.';
+};
+function hud(){
+ const v=S.stock+noise,ch=(v/100-1)*100,up=ch>=0;
+ $('hud').innerHTML=`<span class="hearts" aria-label="${S.hearts} of ${S.maxH} hearts">${'♥'.repeat(S.hearts)}<span style="opacity:.25">${'♥'.repeat(Math.max(0,S.maxH-S.hearts))}</span></span><span>Orbs ${S.orbs.filter(Boolean).length}/3</span><span>Dulce ${S.jars.length}/6</span><span>Idiots ${S.idiots.length}/6</span><span>$PAPI ${v.toFixed(2)} <span class="${up?'up':'dn'}">${up?'▲':'▼'}${Math.abs(ch).toFixed(1)}%</span></span>`;
+ $('goal').innerHTML=mode==='tennis'?'Use <b>◀ ▶</b> to return the ball. First to win the game.':GOALS();
+}
+function gain(n,t,c){S.stock+=n;const [x,y]=[S.x*TS+8,S.y*TS];fx.push({x,y,t,life:1.4,c});hud();save()}
+
+/* ---------- dialog ---------- */
+let queue=[],dcb=null,full='',shown=0;
+function say(lines,cb){mode='dialog';queue=lines.slice();dcb=cb||null;next()}
+function next(){
+ if(!queue.length){$('dlg').classList.remove('on');mode='play';hud();if(dcb){const f=dcb;dcb=null;f()}return}
+ const l=queue.shift();$('dn').textContent=l.n||'';full=l.t;shown=0;$('dt').textContent='';$('dlg').classList.add('on');beep(330,.04);
+}
+function advance(){if(shown<full.length){shown=full.length;$('dt').textContent=full}else next()}
+$('dbox').addEventListener('click',advance);
+
+/* ---------- interactions ---------- */
+function talk(n){
+ const id=S.m+n.x+'-'+n.y;
+ if(n.kind==='idiot'){
+  const isNew=!S.idiots.includes(id);
+  say([{n:n.name,t:n.t},{n:'Papi',t:'What do I always say?'},{n:'Papi',t:'THE WORLD IS FULL OF IDIOTS.'}],()=>{
+   if(isNew){S.idiots.push(id);beep(196,.15,'sawtooth');gain(3,'+1 IDIOT','#ff8a7a');
+    if(S.idiots.length===6)say([{n:'',t:'All 6 idiots spotted! Your idiot detector is fully upgraded. $PAPI is soaring.'}],()=>gain(15,'+$15'))}
+  });return}
+ if(n.id==='mami')return say(S.bread?[{n:'Mami',t:'Papi, the airport is on the east side. Buenos Aires is waiting!'},{n:'Mami',t:'And don\'t talk to every stranger. You know what you always say about them.'}]:[{n:'Mami',t:'Papi! Remember when we lived right upstairs from Caputo\'s? The whole apartment smelled like lard bread.'},{n:'Mami',t:'Go get us a loaf before they run out. Then go find that shrine.'}]);
+ if(n.id==='sari')return say([{n:'Sari',t:'Papi! Welcome back to Palomar!'},{n:'Sari',t:S.tennis?'You beat the Club Pro?! I\'m telling everyone.':'The Club Pro has been talking trash about your backhand. Go show him.'}]);
+ if(n.id==='cori'){const k=S.orbs.filter(Boolean).length;return say(k<3?[{n:'Cori',t:'Papi! The Great Shrine under the Obelisco only opens with all 3 Spirit Orbs.'},{n:'Cori',t:`You have ${k} of 3. You can do this. It\'s basically math homework.`}]:[{n:'Cori',t:'You did it! All three orbs. Go on, open the Great Shrine. We\'ll wait.'}])}
+ if(n.id==='pro')return say(S.tennis?[{n:'Club Pro',t:'Okay, okay. You still have it, viejo.'}]:[{n:'Club Pro',t:'Che, viejo! You think you can still play?'},{n:'Club Pro',t:'One game. First to win it. Use ◀ ▶ to move.'}],S.tennis?null:startTennis);
+}
+function useTile(ch){
+ if(ch==='B'){const first=!S.bread;S.bread=1;S.hearts=S.maxH;beep(660,.1);return say(first?[{n:'Baker',t:"Over a hundred years in this oven. What'll it be?"},{n:'Papi',t:'One lard bread. The big one.'},{n:'',t:'You got LARD BREAD! Hearts fully restored.'}]:[{n:'Baker',t:'Another loaf? Hearts restored. Say hi to the family.'}],()=>{if(first)gain(5,'+LARD BREAD');else hud()})}
+ if(ch==='F'){S.hearts=S.maxH;return say([{n:'Parrillero',t:'Bife de chorizo, jugoso, and panqueques with dulce de leche for dessert.'},{n:'',t:'Hearts fully restored!'}],()=>{gain(2,'+STEAK')})}
+ if(ch==='S')return shrine();
+ if(ch==='G'){const k=S.orbs.filter(Boolean).length;if(k<3)return say([{n:'',t:`The Great Shrine is sealed. It needs 3 Spirit Orbs. You have ${k}.`}]);return finale()}
+}
+function interact(){const [x,y]=facing();const n=npcAt(x,y);if(n)return talk(n);const ch=tile(x,y);if('BSFG'.includes(ch))useTile(ch)}
+
+/* ---------- shrine ---------- */
+let pzS=null,pzQ=0;
+function shrine(){const sh=SHRINES[S.m];if(S.orbs[sh.i])return say([{n:'',t:'This shrine is solved. The orb hums happily.'}]);
+ say([{n:'',t:`${sh.name}. Answer both trials to earn a Spirit Orb.`}],()=>{pzS=sh;pzQ=0;ask()})}
+function ask(){mode='puzzle';const q=pzS.qs[pzQ];$('pt').textContent=`${pzS.name} · Trial ${pzQ+1}/2`;$('pq').textContent=q.q;$('pf').textContent='';
+ $('po').innerHTML=q.o.map((o,i)=>`<button data-i="${i}">${i+1}. ${o}</button>`).join('');$('pz').classList.add('on');$('po').querySelector('button').focus()}
+function answer(i){const q=pzS.qs[pzQ];
+ if(i===q.a){jingle();pzQ++;if(pzQ<2)return ask();$('pz').classList.remove('on');S.orbs[pzS.i]=1;mode='play';say([{n:'',t:'SPIRIT ORB GET! Papi still has it.'}],()=>gain(12,'+ORB'))}
+ else{beep(110,.25,'sawtooth');S.hearts--;hud();save();$('pz').classList.remove('shake');void $('pz').offsetWidth;$('pz').classList.add('shake');
+  if(S.hearts<=0){$('pz').classList.remove('on');return faint()}
+  $('pf').textContent='Not quite. -1 heart. Try again.'}}
+$('po').addEventListener('click',e=>{const b=e.target.closest('button');if(b)answer(+b.dataset.i)});
+function faint(){say([{n:'Papi',t:'Ay... siesta time.'}],()=>{S.hearts=S.maxH;[S.x,S.y]=M().start;save();hud()})}
+
+/* ---------- travel ---------- */
+function travel(to,x,y){mode='fade';$('fade').style.opacity=1;beep(440,.1,'triangle');
+ setTimeout(()=>{S.m=to;S.x=x;S.y=y;const first=!S.seen[to];S.seen[to]=1;save();$('fade').style.opacity=0;mode='play';banner(M().name);hud();
+  if(first&&to==='pa')setTimeout(()=>say([{n:'',t:'El Palomar. Papi\'s old stomping grounds.'}]),700);
+  if(first&&to==='ba')setTimeout(()=>say([{n:'',t:'Buenos Aires. The Obelisco looks taller than you remember.'}]),700);
+ },300)}
+function banner(t){$('bant').textContent=t;$('ban').classList.add('on');$('bant').style.opacity=1;clearTimeout(banner.t);banner.t=setTimeout(()=>{$('bant').style.opacity=0;setTimeout(()=>$('ban').classList.remove('on'),600)},1600)}
+
+/* ---------- movement ---------- */
+function tryMove(d){
+ S.dir=d;const [nx,ny]=facing();
+ if(nx<0||ny<0||nx>=W||ny>=H)return;
+ const ch=tile(nx,ny);
+ if(SOLID.includes(ch)||npcAt(nx,ny)||carAt(nx,ny)){if('BSFG'.includes(ch)&&!bumped){bumped=1;useTile(ch)}return}
+ move={fx:S.x,fy:S.y,t:0};S.x=nx;S.y=ny;
+}
+let bumped=0;
+function arrive(){
+ const ji=jarAt(S.x,S.y);
+ if(ji>=0){S.jars.push(S.m+ji);jingle();const f=M().jars[ji].f;say([{n:'',t:'You found a jar of DULCE DE LECHE! A bit of wisdom is stuck to the lid:'},{n:'Jar of Wisdom',t:f}],()=>{gain(4,'+DULCE');if(S.jars.length===6)say([{n:'',t:'All 6 jars found! Papi is now the world\'s leading dulce de leche economist.'}],()=>gain(15,'+$15'))})}
+ const ch=tile(S.x,S.y),p=M().portals[ch];if(p)travel(...p);
+ save();
+}
+
+/* ---------- tennis ---------- */
+let T=null;const PTS=['0','15','30','40'];
+function startTennis(){T={px:160,ox:160,bx:160,by:120,vx:0,vy:0,ps:0,os:0,wait:1.2,dir:1,msg:'Ready...'};mode='tennis';hud()}
+function tennisStep(dt){
+ const L=46,Rr=274;
+ if(held==='left')T.px-=160*dt;if(held==='right')T.px+=160*dt;T.px=Math.max(L,Math.min(Rr,T.px));
+ const tgt=T.vy<0?T.bx:160,sp=78*dt;T.ox+=Math.max(-sp,Math.min(sp,tgt-T.ox));
+ if(T.wait>0){T.wait-=dt;if(T.wait<=0){T.bx=160;T.by=120;T.vx=(Math.random()-.5)*70;T.vy=T.dir*95;T.msg=''}return}
+ T.bx+=T.vx*dt;T.by+=T.vy*dt;
+ if(T.bx<L){T.bx=L;T.vx=Math.abs(T.vx)}if(T.bx>Rr){T.bx=Rr;T.vx=-Math.abs(T.vx)}
+ if(T.vy>0&&T.by>=200&&T.by<=214&&Math.abs(T.bx-T.px)<18){T.vy=-Math.min(235,T.vy*1.08);T.vx=(T.bx-T.px)*7;T.by=200;beep(520,.05)}
+ if(T.vy<0&&T.by<=38&&T.by>=24&&Math.abs(T.bx-T.ox)<15){T.vy=Math.min(235,-T.vy*1.05);T.vx=(T.bx-T.ox)*6+(Math.random()-.5)*60;T.by=38;beep(392,.05)}
+ if(T.by>248)point(0);if(T.by<-8)point(1);
+}
+function point(papi){
+ if(papi)T.ps++;else T.os++;T.vx=T.vy=0;T.bx=160;T.by=120;T.dir=papi?-1:1;
+ beep(papi?784:147,.2,papi?'square':'sawtooth');
+ if(T.ps>=4||T.os>=4){const won=T.ps>=4;T=null;mode='play';
+  if(won){S.tennis=1;S.maxH=4;S.hearts=4;say([{n:'Club Pro',t:'¡No puede ser! Game, Papi.'},{n:'',t:'You got the SPIRIT RACKET! Max hearts +1.'}],()=>gain(10,'+GAME'))}
+  else say([{n:'Club Pro',t:'Ha! Come back when you\'ve warmed up, viejo. Talk to me anytime for a rematch.'}]);
+  return}
+ T.msg=papi?'Point, Papi!':'Point, Pro.';T.wait=1.1;
+}
+function renderTennis(){
+ R('#c8643c',0,0,320,240);R('#b85934',0,0,40,240);R('#b85934',280,0,40,240);
+ ctx.strokeStyle='#fff';ctx.lineWidth=1;ctx.strokeRect(40.5,16.5,239,207);
+ R('#fff',40,72,240,1);R('#fff',40,168,240,1);R('#fff',160,72,1,96);
+ R('#2a2a2a',36,117,248,6);for(let i=36;i<284;i+=3)R('#555',i,118,1,4);R('#fff',36,116,248,1);
+ person(Math.round(T.ox-8),12,LOOK.pro,'down');person(Math.round(T.px-8),196,LOOK.papi,'up');
+ R('#4a2a1a',Math.round(T.px)+5,202,2,6);R('#4a2a1a',Math.round(T.ox)-7,22,2,6);
+ if(T.wait<=0){R('rgba(0,0,0,.25)',Math.round(T.bx)-1,Math.round(T.by)+3,4,2);R('#d7f23a',Math.round(T.bx)-1,Math.round(T.by)-1,4,4)}
+ const sc=s=>s>=3&&T&&T.ps>=3&&T.os>=3?'40':PTS[Math.min(3,s)];
+ R('rgba(20,32,46,.85)',4,4,96,22);ctx.font='6px "Press Start 2P"';ctx.textAlign='left';ctx.fillStyle='#fdf8ee';ctx.fillText('PAPI '+sc(T.ps),9,13);ctx.fillText('PRO  '+sc(T.os),9,22);
+ if(T.msg){ctx.textAlign='center';ctx.font='8px "Press Start 2P"';ctx.fillStyle='#14202e';ctx.fillText(T.msg,161,141);ctx.fillStyle='#fff';ctx.fillText(T.msg,160,140)}
+}
+
+/* ---------- finale ---------- */
+function finale(){say([{n:'',t:'The three Spirit Orbs rise... the Great Shrine opens.'}],()=>{S.ended=1;save();jingle();mode='end';
+ $('est').textContent=`Dulce ${S.jars.length}/6 · Idiots ${S.idiots.length}/6 · $PAPI ${(S.stock+noise).toFixed(2)}`;$('end').classList.add('on');$('keep').focus()})}
+$('keep').addEventListener('click',()=>{$('end').classList.remove('on');mode='play';hud()});
+
+/* ---------- input ---------- */
+const KEY={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',w:'up',s:'down',a:'left',d:'right',W:'up',S:'down',A:'left',D:'right'};
+function press(){
+ if(mode==='title')return;
+ if(mode==='dialog')return advance();
+ if(mode==='play'&&!move)interact();
+}
+addEventListener('keydown',e=>{
+ if(e.target.closest&&e.target.closest('button')&&(e.key===' '||e.key==='Enter')&&mode!=='dialog'&&mode!=='play')return;
+ if(KEY[e.key]){held=KEY[e.key];e.preventDefault()}
+ if([' ','Enter','z','Z','x','X'].includes(e.key)){e.preventDefault();if(!e.repeat)press()}
+ if(mode==='puzzle'&&/^[1-4]$/.test(e.key))answer(+e.key-1);
+});
+addEventListener('keyup',e=>{if(KEY[e.key]===held)held=null;if(KEY[e.key])bumped=0});
+$('dpad').querySelectorAll('button').forEach(b=>{
+ b.addEventListener('pointerdown',e=>{e.preventDefault();held=b.dataset.d;bumped=0;b.setPointerCapture?.(e.pointerId)});
+ ['pointerup','pointercancel','pointerleave'].forEach(t=>b.addEventListener(t,()=>{if(held===b.dataset.d)held=null}));
+});
+$('abtn').addEventListener('pointerdown',e=>{e.preventDefault();press()});
+$('abtn').addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter')e.stopPropagation()});
+
+/* ---------- loop ---------- */
+let last=performance.now(),tick=0;
+function loop(now){
+ const dt=Math.min(.05,(now-last)/1000);last=now;time+=dt;
+ if(mode==='play'){
+  if(move){move.t+=dt/.14;if(move.t>=1){move=null;arrive()}}
+  if(!move&&mode==='play'&&held)tryMove(held);
+ }
+ if(mode==='tennis'&&T)tennisStep(dt);
+ if(mode==='dialog'&&shown<full.length){shown=Math.min(full.length,shown+dt*70);$('dt').textContent=full.slice(0,Math.floor(shown))}
+ fx.forEach(f=>{f.life-=dt;f.y-=dt*14});fx=fx.filter(f=>f.life>0);
+ tick+=dt;if(tick>1){tick=0;noise=Math.max(-4,Math.min(4,noise+(Math.random()-.5)*.8));if(mode!=='title')hud()}
+ render();requestAnimationFrame(loop);
+}
+
+/* ---------- title / boot ---------- */
+function begin(fresh){
+ if(fresh)S=def();
+ $('title').classList.remove('on');mode='play';hud();banner(M().name);
+ if(!S.started){S.started=1;save();say([{n:'',t:'Brooklyn, New York.'},{n:'Mami',t:'Papi! Get up! The world is out there.'},{n:'Papi',t:'The world is full of idiots.'},{n:'Mami',t:'Yes, yes. Go anyway. Start with some lard bread from downstairs.'}])}
+}
+function start(d){
+ const saved=d&&d.m?d:load();
+ if(saved)S=Object.assign(def(),saved);
+ $('trow').innerHTML=S.started?'<button class="pbtn" id="cont">Continue</button><button class="pbtn alt" id="newg">New game</button>':'<button class="pbtn" id="newg">Press start</button>';
+ $('newg').addEventListener('click',()=>{beep(660,.1);begin(true)});
+ $('cont')?.addEventListener('click',()=>{beep(660,.1);begin(false)});
+ window.claude?.hot?.snapshot?.(()=>S);
+ hud();requestAnimationFrame(loop);
+}
+const hot=window.claude?.hot;
+hot?.ready?hot.ready(start):start(hot?.data??{});
+}
+</script>
+</body>
+</html>

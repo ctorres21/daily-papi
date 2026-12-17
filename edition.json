@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-17",
+  "issue": 1,
+  "weather_note": "",
+  "lead": {
+    "kicker": "Markets & Money",
+    "t": "The Fed raises rates again, and markets are feeling it",
+    "s": "At its last meeting of the year, the Federal Reserve voted 12-0 for a quarter-point hike, putting the federal funds rate at 4 to 4.25 percent. Chair Kevin Warsh called it removing \"a second dose of accommodation,\" and the new dot plot points to two more hikes in 2027. Higher rates have hit expensive tech stocks hardest this month.",
+    "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "src": "Federal Reserve"
+  },
+  "sections": [
+    {
+      "id": "markets",
+      "name": "Markets & Money",
+      "items": [
+        {
+          "t": "Dow and Nasdaq slip into the red for 2026",
+          "s": "A hot wholesale inflation report outweighed strong Oracle earnings on Tuesday. Nvidia hit a new low for the year, the Nasdaq and Dow both turned negative year to date, and gold bounced back to about $3,742 an ounce.",
+          "u": "https://finviz.com/news/433929/stocks-stumble-again-as-dow-nasdaq-turn-red-for-2026",
+          "src": "Schaeffer's via Finviz"
+        },
+        {
+          "t": "The S&P 500 is in a correction, but fund managers aren't panicking",
+          "s": "The index sits roughly 10 percent below its October record. Bank of America's December survey found big investors still aren't bearish, and one Fed official called the slide partly a healthy rethink of what AI is really worth.",
+          "u": "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver",
+          "src": "TheStreet Pro"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI & Tech",
+      "items": [
+        {
+          "t": "AI is knocking down famous math problems, one after another",
+          "s": "In the first week of December alone, AI systems were credited with a counterexample settling the invariant subspace problem and a disproof of the smooth Poincaré conjecture in four dimensions. Mathematicians are still checking the work, but the pace has the field stunned.",
+          "u": "https://quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
+          "src": "Quanta Magazine"
+        },
+        {
+          "t": "A busy launch week collides with a rough week for AI stocks",
+          "s": "OpenAI, Google and Anthropic all rolled out new products last week, even as higher interest rates dragged down AI-related shares. The gap between the technology's momentum and investors' nerves keeps growing.",
+          "u": "https://anicca.co.uk/blog/2026-12-14-ai-in-marketing-management/",
+          "src": "Anicca Digital"
+        }
+      ]
+    },
+    {
+      "id": "argentina",
+      "name": "Argentina",
+      "items": [
+        {
+          "t": "An economy of contrasts: exports boom while the home front lags",
+          "s": "BBVA's year-end outlook says farming, mining, energy and finance are booming, while manufacturing, retail and construction struggle. Private credit is expected to grow only slowly, staying around 14 percent of GDP through 2027.",
+          "u": "https://www.bbvaresearch.com/en/publicaciones/argentina-economic-outlook-december-2026/",
+          "src": "BBVA Research"
+        },
+        {
+          "t": "Recession worries complicate Milei's road to re-election",
+          "s": "Italy's Il Foglio reports Argentina has entered a recession heading into an election year, though monthly activity did pick up 1.1 percent in September.",
+          "u": "https://www.ilfoglio.it/en/world/2026/12/10/news/largentina-entra-in-recessione-e-si-complica-la-rielezione-di-milei--416169",
+          "src": "Il Foglio"
+        }
+      ]
+    },
+    {
+      "id": "games",
+      "name": "Video Games",
+      "items": [
+        {
+          "t": "GTA VI sweeps The Game Awards, but Zelda steals one",
+          "s": "Grand Theft Auto VI took Game of the Year and eight trophies in total. The only award it lost was Best Art Direction, which went to the Switch 2 remake of The Legend of Zelda: Ocarina of Time.",
+          "u": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees",
+          "src": "NPR"
+        },
+        {
+          "t": "Three more Super Nintendo classics land on Switch Online",
+          "s": "Nintendo added a December batch of SNES games for Switch Online members, timed with its holiday sale.",
+          "u": "https://9to5toys.com/2026/12/15/december-classics-nintendo-new-snes-games/",
+          "src": "9to5Toys"
+        },
+        {
+          "t": "Retro Recap: GoldenEye, Conker and a Commodore phone",
+          "s": "Time Extension's weekly roundup of classic-gaming news, including a new retro department at a UK game shop.",
+          "u": "https://www.timeextension.com/features/retro-recap-commodore-cex-and-conker-all-the-classic-gaming-news-from-the-past-week",
+          "src": "Time Extension"
+        }
+      ]
+    },
+    {
+      "id": "tennis",
+      "name": "Tennis",
+      "items": [
+        {
+          "t": "Zverev ends the year at No. 1, but Alcaraz takes Turin",
+          "s": "Alexander Zverev finished 2026 as world No. 1 even after losing the ATP Finals title match in Turin to Carlos Alcaraz in straight sets. Both then headed to Bologna to play for their countries in the Davis Cup.",
+          "u": "https://www.businessday.co.za/sport/2026-11-27-alcaraz-puts-country-before-celebrations/",
+          "src": "BusinessDay"
+        },
+        {
+          "t": "Sinner aims to come back at a late-December exhibition",
+          "s": "Jannik Sinner, out injured, plans to return at the Six Kings Slam exhibition in Saudi Arabia at the end of December, a tune-up before the Australian Open.",
+          "u": "https://www.foxsports.com/tennis/atp/news",
+          "src": "AP via Fox Sports"
+        }
+      ]
+    }
+  ],
+  "podcasts": [
+    {
+      "show": "Odd Lots",
+      "by": "Bloomberg",
+      "why": "Two markets reporters go deep on one weird corner of finance per episode. Great on the Fed.",
+      "u": "https://www.bloomberg.com/oddlots"
+    },
+    {
+      "show": "Planet Money",
+      "by": "NPR",
+      "why": "Economics told as stories, in about 25 minutes.",
+      "u": "https://www.npr.org/podcasts/510289/planet-money"
+    },
+    {
+      "show": "Hard Fork",
+      "by": "The New York Times",
+      "why": "A weekly, very listenable rundown of the biggest AI and tech news.",
+      "u": "https://www.nytimes.com/column/hard-fork"
+    },
+    {
+      "show": "Retronauts",
+      "by": "Retronauts",
+      "why": "Long, loving conversations about classic games and the people who made them.",
+      "u": "https://retronauts.com/"
+    }
+  ],
+  "trivia": {
+    "q": "In 1983, the Fed chair famous for crushing inflation with very high interest rates was who?",
+    "o": [
+      "Alan Greenspan",
+      "Paul Volcker",
+      "Arthur Burns",
+      "Ben Bernanke"
+    ],
+    "a": 1,
+    "x": "Paul Volcker led the Fed from 1979 to 1987. The federal funds rate peaked near 20% in 1981 under him."
+  },
+  "fact": "The first Legend of Zelda launched in Japan on February 21, 1986, which makes 2026 the series' 40th anniversary year."
+}
