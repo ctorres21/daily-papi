@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-17",
-  "issue": 1,
+  "date": "2026-12-18",
+  "issue": 2,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "s": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”",
-    "u": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "s": "“I cannot get my head around spending.”",
+    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "S&P 500 gains 3% as tech rally accelerates: Live updates",
-          "s": "Traders are weighing the tech-led rebound while concerns about rate hikes and cybersecurity continue to weigh on sentiment.",
-          "u": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+          "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+          "s": "",
+          "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How is Russia punching above its economic weight?",
-          "s": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-          "u": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+          "t": "How does parental leave affect consumption habits?",
+          "s": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+          "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Open models had a moment this year: Here's what you need to know about them.",
-          "s": "Experts explain why open models don’t work quite like open source software.",
-          "u": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+          "t": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+          "s": "OpenAI canceled plans to unveil the gadget this year.",
+          "u": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "You can use Claude to dictate text in other apps and websites now",
-          "s": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "t": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+          "s": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The…",
-          "u": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+          "t": "The Download: Changing Hollywood’s longevity narrative",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi…",
+          "u": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,22 +56,22 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Bessent calls Milei ‘center’ part in helping US control ‘hemisphere’",
-          "s": "The US Treasury Secretary praised the Argentine president, saying he is not just an ally of Donald Trump, but of Washington La entrada Bessent calls Milei ‘center’ part in helping US control ‘hemisphere’ se publicó primero en…",
-          "u": "https://buenosairesherald.com/politics/bessent-calls-milei-center-part-in-helping-us-control-hemisphere",
+          "t": "Diego Maradona death trial on the verge of a ruling. Here’s how we got here",
+          "s": "The decision is set to arrive on Tuesday, with seven people charged with involuntary manslaughter La entrada Diego Maradona death trial on the verge of a ruling. Here’s how we got here se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/sports/stars/maradona/diego-maradona-death-trial-on-the-verge-of-a-ruling-heres-how-we-got-here",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Argentine lawmaker rips British flag into pieces during congressional debate",
-          "s": "Aldo Leiva, a member of the opposition Unión por la Patria caucus and former war veteran, tears up a British Union Jack flag during congressional debate. Leer más",
-          "u": "https://www.batimes.com.ar/news/world/argentine-lawmaker-rips-british-flag-into-pieces-during-congressional-debate.phtml",
+          "t": "Senate approves ‘Super RIGI’ tech tax incentives, 2027 Budget",
+          "s": "Senators back 'Super RIGI' incentives for tech firms, hours after passing the 2027 Budget. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Argentina's economy shrinks 1.6% in Q3, confirming a technical recession",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc19henBnZkZWYlBlNUJYYnZTb1lvOHNCcHFkMWx5SS1BRE9VdzNjNDUwOFU5dHNXQTlnUktMeG16NGpZQ3ZuNDFRTEdyMFg4bEdMRVhRMDl2MkxwSC0zMzUtaW1GY3pwSm9PbHpYVDEybEdHUnZoeWdZREEtSjJTdk52Si1pcVpQVUVYdjRFcTRXbjQ?oc=5",
-          "src": "MLQ.ai"
+          "t": "US renews $20 billion swap line with Argentina through 2027 election",
+          "s": "Donald Trump's administration has confirmed the renewal of a US$20 billion currency swap agreement with Argentina, which will remain in force until October 2027.",
+          "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "src": "MercoPress"
         }
       ]
     },
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Feature: Delays, Angry Customers, & Frustrated Devs - What Exactly Is Happening With Premium Edition Games?",
-          "s": "\"Experiences like these risk undermining confidence in independent publishers\". Earlier this year, as you may recall, Time Extension wrote an article on Red Art Games , following up on a report from the French gaming newsletter…",
-          "u": "https://www.timeextension.com/features/delays-angry-customers-and-frustrated-devs-what-exactly-is-happening-with-premium-edition-games",
+          "t": "Despite the Lack of Updates, the Promising SNES Shooter 'Rex Nobilis' Is Still in Development",
+          "s": "Comes with a \"slop-free guarantee\". It's been a ridiculously long time since we last checked in on Rex Nobilis , the upcoming SNES bullet hell shoot 'em up from Kulor Research Labs Inc. So much so that we'd pretty much assumed it…",
+          "u": "https://www.timeextension.com/news/2026/12/despite-the-lack-of-updates-the-promising-snes-shooter-rex-nobilis-is-still-in-development",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
-          "s": "Tilled to the bone. Nippon Ichi's Village in the Shade has been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC. Announced during a livestream , 'Invasive…",
-          "u": "https://www.nintendolife.com/news/2026/12/2026s-best-farm-sim-will-get-new-scares-and-characters-in-dlc-next-spring",
+          "t": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
+          "s": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride. Nintendo has shared a five-minute video celebrating many…",
+          "u": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Nintendo Switch 2 Gets a Limited-Time Holiday Bundle Available Until December 19",
+          "t": "Zelda’s live-action movie gets a December 22 Direct. Game news isn’t invited",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM01TcjlLQW0xQXhUVXpVZjVkcE9leGlDMWlsSEk4M1ZOOHZQMVloV2JUaG1RYkNfQ1ZiTXFGLS1iODNRTDJzbWhxaEg2cWJmX3ZXclNLc0Q1TW1YZVZlc1hfM0ctQ2xIVC1oQnF5RUJfY25YMDRtS1ZsbU4xaWE2WWRMNzE?oc=5",
-          "src": "Comic Book Resources"
+          "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKNFpRbVpvUUN3Y1JfcmxaNlNPaGEwRVUyQm1DRjFoMVhNajFVNFluT3FrV1UtQVRLdnAzc2xBQ2sxVlBTRGZjYnhMQkY1aHk0?oc=5",
+          "src": "Digg"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Bax / Delage vs Loof / Samrej · Quarterfinal · ATP Challenger Nonthaburi 4, Thailand",
+          "t": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTdTTGJreW80dkNnYTY5N0s3VjNXRGg3VlpGX0xFSEtLMk9yRk9hZGRMS1h1TUFUTVFJdnVYUVZrN2NETmZGVTF0SU5nX1ExUEFTVTdpV2JVNnZScFlNUW5GNlUySVd0Z2tubERSRkstRTg2RE1kMXNhbXBnTlAtRDVaX0ZMVU0wZkVVV2tRWkZnbC1mX19vdkZyTG14WmpLbXc?oc=5",
-          "src": "Tennis.com"
+          "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ON1RySHlDODVDTXhUakJBTVMxMGdqTmgyYzdHTjNZMHZJc193d2lwUzFiYTROcHRRQTFPclBXSTRnRHVraEJ6eF9VanBkX29PVTZqWlBTMjlXLWhKWXZHdHRycWN3SGgtd2Vj?oc=5",
+          "src": "ATP Tour"
         },
         {
-          "t": "American Tristan Boyer Finds a Sense of Belonging in Argentina’s Club Tennis Culture",
+          "t": "Alcaraz Takes Two Spots in ATP's Top Five Matches of the Year",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUFnNDNXWUZnZENEbmREcWNyazI0eUtMaHJ2bDJVc3ROdHFPTkc5bE5HR0ZlOFV2NjVFdlpmVnQ2UEVHNUx3R1lRVDVpU3psa3hCRUtsdjZrQmRwa1pBQWE4OXJsZU9OdVFOc3VLUEpoTzExY1RVeC1IdHVyVzMtYURTNGhfcENUWVh4NEZBTGlDa3hsT1FidWUyVHpCWlpxdEhWa1VyRjh5M0dNcmVMcGY2b2VwN3c?oc=5",
-          "src": "World Tennis Magazine"
+          "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ab2V3UXF5Y0FTNk9iRTllN3pKLWhhVlJhQjdlSHlRY0NUNmdzVkVkZTZsbWNTQWlUSDdTb2lEZXEzRGlmX05NQTFiLUJGQjQ?oc=5",
+          "src": "懂球帝"
         },
         {
-          "t": "Andrey Rublev has noticed big change in tennis in past 5 years",
+          "t": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcmZGZm1sNXk0Ni1uai15Wll0bjRUSW81Zm1FM1NpejdNbTR0S05NM0VRVG12Vmw5WEZUaDd6SFRyal8xMTF4NE9hTjhackRmT2FwOThRYWVnQm82UUR6MTgxQ21hNWktcHZJRlBNUzFoVE93YUJ3SEpnNGV1MURMZGFnWEpyY0hpTWJyRzBqeXJYdl9IeGJyak9YX2hIdzlPdU5HVUxwLWlEU1Vt?oc=5",
-          "src": "Tennishead"
+          "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmNwcGJXLUJyRHpDVkFyT2lqMlJhbmNuM2tlOFQ0SkNrZ1dFR2NMQjAxSXFvLUR3VHF4UmNfanYwanJoU1czVHB0QVAxeDRmMjZWZDhlRWwyckdYbmJjTDIyb1dHZHY1MWEzQk1kTGRXTG1DbUpyRmdudVpKLTJ2TFJpc1luam9FQkVr?oc=5",
+          "src": "ATP Tour"
         }
       ]
     }
@@ -135,35 +135,35 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+      "ep": "Holiday spending, Dunesday, and Trump Media goes nuclear",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote"
+      "u": "https://www.npr.org/2026/12/18/nx-s1-6083959/holiday-spending-dunesday-and-trump-media-goes-nuclear"
     },
     {
       "show": "Hard Fork",
       "by": "The New York Times",
-      "ep": "The Chips at the Center of Everything",
+      "ep": "2026: The Most Surprising Year Ever in Tech",
       "why": "A weekly rundown of the biggest AI and tech news.",
       "u": "https://www.nytimes.com/column/hard-fork"
     },
     {
       "show": "Freakonomics Radio",
       "by": "Freakonomics",
-      "ep": "Is Screen Time as Poisonous as We Think? (Update)",
+      "ep": "“The Greatest Piece of Participatory Art Ever Created” (Update)",
       "why": "The hidden side of everything, from an economist's angle.",
       "u": "https://freakonomics.com"
     }
   ],
   "trivia": {
-    "q": "Which Fed chair is famous for crushing inflation with very high interest rates around 1980?",
+    "q": "The Legend of Zelda: Ocarina of Time first came out in 1998 on which console?",
     "o": [
-      "Alan Greenspan",
-      "Paul Volcker",
-      "Arthur Burns",
-      "Ben Bernanke"
+      "Super Nintendo",
+      "GameCube",
+      "Nintendo 64",
+      "Game Boy Color"
     ],
-    "a": 1,
-    "x": "Paul Volcker led the Fed from 1979 to 1987; the federal funds rate peaked near 20% in 1981."
+    "a": 2,
+    "x": "It launched on the Nintendo 64 in November 1998."
   },
-  "fact": "The word 'algorithm' comes from the name of al-Khwarizmi, a 9th-century mathematician in Baghdad."
+  "fact": "Euler's identity, e^(iπ) + 1 = 0, links five of the most important numbers in mathematics."
 }
