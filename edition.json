@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-18",
-  "issue": 2,
+  "date": "2026-12-19",
+  "issue": 3,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "s": "“I cannot get my head around spending.”",
-    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "s": "“I’m referring to banks and other institutions being cyber attacked.”",
+    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-          "s": "",
-          "u": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+          "t": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+          "s": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+          "u": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How does parental leave affect consumption habits?",
-          "s": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-          "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "t": "How is Russia punching above its economic weight?",
+          "s": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+          "u": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-          "s": "OpenAI canceled plans to unveil the gadget this year.",
-          "u": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+          "t": "Mom sues Google, says Gemini urged teen daughter to run away",
+          "s": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+          "u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-          "s": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "t": "Of course AI can’t make GTA VI",
+          "s": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical…",
+          "u": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: Changing Hollywood’s longevity narrative",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi…",
-          "u": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+          "t": "Why people aren’t always on board with longevity research",
+          "s": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you…",
+          "u": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Diego Maradona death trial on the verge of a ruling. Here’s how we got here",
-          "s": "The decision is set to arrive on Tuesday, with seven people charged with involuntary manslaughter La entrada Diego Maradona death trial on the verge of a ruling. Here’s how we got here se publicó primero en Buenos Aires Herald .",
-          "u": "https://buenosairesherald.com/sports/stars/maradona/diego-maradona-death-trial-on-the-verge-of-a-ruling-heres-how-we-got-here",
+          "t": "The 2001 crisis: Two days that changed Argentina forever",
+          "s": "The social uprising of December 19 and 20 and the police massacre that followed became a turning point in the country’s political history La entrada The 2001 crisis: Two days that changed Argentina forever se publicó primero en…",
+          "u": "https://buenosairesherald.com/politics/the-2001-crisis-two-days-that-changed-argentina-forever",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Senate approves ‘Super RIGI’ tech tax incentives, 2027 Budget",
-          "s": "Senators back 'Super RIGI' incentives for tech firms, hours after passing the 2027 Budget. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/senate-approves-super-rigi-tech-tax-incentives-2027-budget.phtml",
+          "t": "Milei gets a helping hand",
+          "s": "Thanks to Milei’s relationship with an individual who enjoys rewarding his cronies, Argentina will continue to enjoy the financial backing of the US at least until the presidential elections that are scheduled for October 24 next…",
+          "u": "https://www.batimes.com.ar/news/opinion-and-analysis/milei-gets-a-helping-hand.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "US renews $20 billion swap line with Argentina through 2027 election",
-          "s": "Donald Trump's administration has confirmed the renewal of a US$20 billion currency swap agreement with Argentina, which will remain in force until October 2027.",
-          "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "UK responds after Argentine MP tears British flag in Congress",
+          "s": "The British embassy in Buenos Aires described as \"inappropriate and offensive\" the action of Argentine congressman Aldo Leiva, who tore up a United Kingdom flag during the debate on the National Sovereignty Defence bill.",
+          "u": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Despite the Lack of Updates, the Promising SNES Shooter 'Rex Nobilis' Is Still in Development",
-          "s": "Comes with a \"slop-free guarantee\". It's been a ridiculously long time since we last checked in on Rex Nobilis , the upcoming SNES bullet hell shoot 'em up from Kulor Research Labs Inc. So much so that we'd pretty much assumed it…",
-          "u": "https://www.timeextension.com/news/2026/12/despite-the-lack-of-updates-the-promising-snes-shooter-rex-nobilis-is-still-in-development",
+          "t": "Super System Analyzer Is a Homebrewed Diagnostic Tool for All Your SNES Hardware Woes",
+          "s": "Beta build now available. A tech-headed homebrewer has devised new diagnostic software to isolate problems and errors in Super Nintendo and Super Famicom hardware. The \" SUPER SYSTEM ANALyzer \" is now available to download from…",
+          "u": "https://www.timeextension.com/news/2026/12/super-system-analyzer-is-a-homebrewed-diagnostic-tool-for-all-your-snes-hardware-woes",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Nintendo Celebrates Switch 2 With 2026 Highlights Reel",
-          "s": "It's been a busy one. 2026 has been an incredibly busy year for video games across the industry and, now in its second year, it feels like the Switch 2 has hit its stride. Nintendo has shared a five-minute video celebrating many…",
-          "u": "https://www.nintendolife.com/news/2026/12/nintendo-celebrates-switch-2-with-2026-highlights-reel",
+          "t": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
+          "s": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it…",
+          "u": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Zelda’s live-action movie gets a December 22 Direct. Game news isn’t invited",
+          "t": "The Best Nintendo Games of 2026 - NVC 835",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKNFpRbVpvUUN3Y1JfcmxaNlNPaGEwRVUyQm1DRjFoMVhNajFVNFluT3FrV1UtQVRLdnAzc2xBQ2sxVlBTRGZjYnhMQkY1aHk0?oc=5",
-          "src": "Digg"
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTd0QUJfbHNEcU1MSk1JOUVBY0xZTTBIaUVrZV9ZdEl0dlpEdDdjaFJBU1NVUWprYnRCV1FZX0VsamdtZlFqZXF4SU8tNHNieTcwREd2UUN1SThHam1PazJiWF9GN3BhZjNHUGw3dnhKN2NXcV9ld2xaOUpuV1ZaZ0N5VUxoTmJyRzNtaFJpalpaeHJHZTlpSkxmN1RfOVRlVDdUalJFakpGZw?oc=5",
+          "src": "IGN India"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Zverev, Sinner, Alcaraz & Jodar headline 2026 ATP Awards",
+          "t": "Greg Rusedski says if Serena Williams should get Australian Open wildcard",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ON1RySHlDODVDTXhUakJBTVMxMGdqTmgyYzdHTjNZMHZJc193d2lwUzFiYTROcHRRQTFPclBXSTRnRHVraEJ6eF9VanBkX29PVTZqWlBTMjlXLWhKWXZHdHRycWN3SGgtd2Vj?oc=5",
-          "src": "ATP Tour"
+          "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkFOalRGX2JLTGxWMEtqeUJHUFF3TW9xSThVcUMwc1p3NUR0bmtYWjJmcE1hcTBhVzdQZEp4UWdiLWNXd2hzS29jM1lSS1g2cDdCUXhmU3hqQzlkZVhIdklteDAzcm05YW00Y3RhSmEyOGFzdjJ3eEhHaHBPZlNGaE1ObmFhbFRRS19xeDlHSHcwXzlqQ3Z2dEQ3SlMzNE5KMUdzVWxrUU5DOHVCU21mZEF4UmlpR1ozRVpkUGZ5LXFGbjhtYjRza1llalZTb0RwbkgzZGw1VWo?oc=5",
+          "src": "Tennishead"
         },
         {
-          "t": "Alcaraz Takes Two Spots in ATP's Top Five Matches of the Year",
+          "t": "American Tristan Boyer Finds a Sense of Belonging in Argentina’s Club Tennis Culture",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ab2V3UXF5Y0FTNk9iRTllN3pKLWhhVlJhQjdlSHlRY0NUNmdzVkVkZTZsbWNTQWlUSDdTb2lEZXEzRGlmX05NQTFiLUJGQjQ?oc=5",
-          "src": "懂球帝"
+          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUFnNDNXWUZnZENEbmREcWNyazI0eUtMaHJ2bDJVc3ROdHFPTkc5bE5HR0ZlOFV2NjVFdlpmVnQ2UEVHNUx3R1lRVDVpU3psa3hCRUtsdjZrQmRwa1pBQWE4OXJsZU9OdVFOc3VLUEpoTzExY1RVeC1IdHVyVzMtYURTNGhfcENUWVh4NEZBTGlDa3hsT1FidWUyVHpCWlpxdEhWa1VyRjh5M0dNcmVMcGY2b2VwN3c?oc=5",
+          "src": "World Tennis Magazine"
         },
         {
-          "t": "Alcaraz wins 2026 Stefan Edberg Sportsmanship Award",
+          "t": "Carlos Alcaraz risks U-turn on injury vow despite revealing what ‘matters most’",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYmNwcGJXLUJyRHpDVkFyT2lqMlJhbmNuM2tlOFQ0SkNrZ1dFR2NMQjAxSXFvLUR3VHF4UmNfanYwanJoU1czVHB0QVAxeDRmMjZWZDhlRWwyckdYbmJjTDIyb1dHZHY1MWEzQk1kTGRXTG1DbUpyRmdudVpKLTJ2TFJpc1luam9FQkVr?oc=5",
-          "src": "ATP Tour"
+          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVNLcEU1UEc1bEpodVV6dFpNRkpXZTJCMkN5cEpvMFplQ1NqeUlkZG1wbVgtdzNQaXktb3RENkRWVnV0a1g2Smo5dElsMi1zUFlJSjdkdHFiOE0tTm1TSWJMeGFBVHduZzVTWFp2NnFjc2ljS3NMVV9VM3ctR0Z6aWRzMkpWYlM5T3dFRWlua3d1R0p5X0dfWEo1bHJxRlRP?oc=5",
+          "src": "Tennis365"
         }
       ]
     }
@@ -128,9 +128,9 @@
     {
       "show": "Planet Money",
       "by": "NPR",
-      "ep": "The rise of gift guides and the shop slop industrial complex",
+      "ep": "Beware: the skincare sales trap",
       "why": "Economics told as stories, in about 25 minutes.",
-      "u": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop"
+      "u": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning"
     },
     {
       "show": "The Indicator",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "The Legend of Zelda: Ocarina of Time first came out in 1998 on which console?",
+    "q": "In what year did Argentina declare its independence?",
     "o": [
-      "Super Nintendo",
-      "GameCube",
-      "Nintendo 64",
-      "Game Boy Color"
+      "1810",
+      "1816",
+      "1853",
+      "1880"
     ],
-    "a": 2,
-    "x": "It launched on the Nintendo 64 in November 1998."
+    "a": 1,
+    "x": "Independence was declared in Tucumán on July 9, 1816."
   },
-  "fact": "Euler's identity, e^(iπ) + 1 = 0, links five of the most important numbers in mathematics."
+  "fact": "Wimbledon was first played in 1877, making it the oldest tennis tournament in the world."
 }
