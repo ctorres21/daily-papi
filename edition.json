@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-19",
-  "issue": 3,
+  "date": "2026-12-20",
+  "issue": 4,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "s": "“I’m referring to banks and other institutions being cyber attacked.”",
-    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "s": "“I cannot get my head around spending.”",
+    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-          "s": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-          "u": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+          "t": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+          "s": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
+          "u": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How is Russia punching above its economic weight?",
-          "s": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-          "u": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+          "t": "Buy now, pay later loans being used more and more for groceries",
+          "s": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
+          "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Mom sues Google, says Gemini urged teen daughter to run away",
-          "s": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-          "u": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+          "t": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+          "s": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+          "u": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Of course AI can’t make GTA VI",
-          "s": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical…",
-          "u": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "s": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
           "src": "AI | The Verge"
         },
         {
-          "t": "Why people aren’t always on board with longevity research",
-          "s": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you…",
-          "u": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+          "t": "The Download: Changing Hollywood’s longevity narrative",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi…",
+          "u": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "The 2001 crisis: Two days that changed Argentina forever",
-          "s": "The social uprising of December 19 and 20 and the police massacre that followed became a turning point in the country’s political history La entrada The 2001 crisis: Two days that changed Argentina forever se publicó primero en…",
-          "u": "https://buenosairesherald.com/politics/the-2001-crisis-two-days-that-changed-argentina-forever",
+          "t": "The 2001 crisis: Turning point or just another institutional collapse?",
+          "s": "The recurrence of inflation and new ways of processing economic crisis opens new interpretations of the debacle La entrada The 2001 crisis: Turning point or just another institutional collapse? se publicó primero en Buenos Aires…",
+          "u": "https://buenosairesherald.com/politics/the-2001-crisis-turning-point-or-just-another-institutional-collapse",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Milei gets a helping hand",
-          "s": "Thanks to Milei’s relationship with an individual who enjoys rewarding his cronies, Argentina will continue to enjoy the financial backing of the US at least until the presidential elections that are scheduled for October 24 next…",
-          "u": "https://www.batimes.com.ar/news/opinion-and-analysis/milei-gets-a-helping-hand.phtml",
+          "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
+          "s": "French asset manager Carmignac is seeking to add to its roughly US$200 million in Argentine debt holdings. Leer más",
+          "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "UK responds after Argentine MP tears British flag in Congress",
-          "s": "The British embassy in Buenos Aires described as \"inappropriate and offensive\" the action of Argentine congressman Aldo Leiva, who tore up a United Kingdom flag during the debate on the National Sovereignty Defence bill.",
-          "u": "https://en.mercopress.com/2026/12/18/uk-responds-after-argentine-mp-tears-british-flag-in-congress?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "US renews $20 billion swap line with Argentina through 2027 election",
+          "s": "Donald Trump's administration has confirmed the renewal of a US$20 billion currency swap agreement with Argentina, which will remain in force until October 2027.",
+          "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Super System Analyzer Is a Homebrewed Diagnostic Tool for All Your SNES Hardware Woes",
-          "s": "Beta build now available. A tech-headed homebrewer has devised new diagnostic software to isolate problems and errors in Super Nintendo and Super Famicom hardware. The \" SUPER SYSTEM ANALyzer \" is now available to download from…",
-          "u": "https://www.timeextension.com/news/2026/12/super-system-analyzer-is-a-homebrewed-diagnostic-tool-for-all-your-snes-hardware-woes",
+          "t": "Kickstarter Launching Soon for 'anyway', a Game Boy Cartridge That Will Play Your Music Library",
+          "s": "\"Your Music. Your Game Boy.\". Japanese homebrew studio Nanu is currently preparing to launch a crowdfunding campaign for new hardware that allows users to play their music collection through an original Nintendo Game Boy. With the…",
+          "u": "https://www.timeextension.com/news/2026/12/kickstarter-launching-soon-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "RuneScape: Dragonwilds Switch 2 Performance Update On The Way",
-          "s": "Update 1.1.1 arrives next month. RuneScape developer Jagex launched its new open-world survival game RuneScape: Dragonwilds on the Switch 2 in September, and while it wasn't exactly where the team wanted it to be at launch , it…",
-          "u": "https://www.nintendolife.com/news/2026/12/runescape-dragonwilds-switch-2-performance-update-on-the-way",
+          "t": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
+          "s": "Discounted until 2027. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family. These could take the form…",
+          "u": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "The Best Nintendo Games of 2026 - NVC 835",
+          "t": "The Legend of Zelda (Movie) Direct 12.22.2026",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQTd0QUJfbHNEcU1MSk1JOUVBY0xZTTBIaUVrZV9ZdEl0dlpEdDdjaFJBU1NVUWprYnRCV1FZX0VsamdtZlFqZXF4SU8tNHNieTcwREd2UUN1SThHam1PazJiWF9GN3BhZjNHUGw3dnhKN2NXcV9ld2xaOUpuV1ZaZ0N5VUxoTmJyRzNtaFJpalpaeHJHZTlpSkxmN1RfOVRlVDdUalJFakpGZw?oc=5",
-          "src": "IGN India"
+          "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qMjJBZHB0UmhBaWotS196NFlkRVI2MzExa1FsOWdrTDFBZG9vS1FIMkFLMTA4SW5KbTBWNnowNVJrck9iaElCS3MxU0pfMEhQN0stTTBIc09iZnEwcjljMW9VQklQZw?oc=5",
+          "src": "Nintendo"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Greg Rusedski says if Serena Williams should get Australian Open wildcard",
+          "t": "What Stan Wawrinka achieved in his tennis career that no other player in ATP Tour history managed",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWkFOalRGX2JLTGxWMEtqeUJHUFF3TW9xSThVcUMwc1p3NUR0bmtYWjJmcE1hcTBhVzdQZEp4UWdiLWNXd2hzS29jM1lSS1g2cDdCUXhmU3hqQzlkZVhIdklteDAzcm05YW00Y3RhSmEyOGFzdjJ3eEhHaHBPZlNGaE1ObmFhbFRRS19xeDlHSHcwXzlqQ3Z2dEQ3SlMzNE5KMUdzVWxrUU5DOHVCU21mZEF4UmlpR1ozRVpkUGZ5LXFGbjhtYjRza1llalZTb0RwbkgzZGw1VWo?oc=5",
-          "src": "Tennishead"
-        },
-        {
-          "t": "American Tristan Boyer Finds a Sense of Belonging in Argentina’s Club Tennis Culture",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUFnNDNXWUZnZENEbmREcWNyazI0eUtMaHJ2bDJVc3ROdHFPTkc5bE5HR0ZlOFV2NjVFdlpmVnQ2UEVHNUx3R1lRVDVpU3psa3hCRUtsdjZrQmRwa1pBQWE4OXJsZU9OdVFOc3VLUEpoTzExY1RVeC1IdHVyVzMtYURTNGhfcENUWVh4NEZBTGlDa3hsT1FidWUyVHpCWlpxdEhWa1VyRjh5M0dNcmVMcGY2b2VwN3c?oc=5",
-          "src": "World Tennis Magazine"
-        },
-        {
-          "t": "Carlos Alcaraz risks U-turn on injury vow despite revealing what ‘matters most’",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMVNLcEU1UEc1bEpodVV6dFpNRkpXZTJCMkN5cEpvMFplQ1NqeUlkZG1wbVgtdzNQaXktb3RENkRWVnV0a1g2Smo5dElsMi1zUFlJSjdkdHFiOE0tTm1TSWJMeGFBVHduZzVTWFp2NnFjc2ljS3NMVV9VM3ctR0Z6aWRzMkpWYlM5T3dFRWlua3d1R0p5X0dfWEo1bHJxRlRP?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW4xMFFWMElhbnAxYTlHUmJGdmtoN2FJX1h2cndqbWpLTVJNY1NqOG5lNTRYZDZhUldtRy1tOUpGQXIxajFVZkkwbk1oSjY0TEVRVTVzLWJtd0d3NkI2Y0xFMUNyNDljVjIwRnJRblJ3ZGx4Ykl3eWljVHZuZXluTVN2REZYM1hVNXpMZ1ZuM2xXQ0dkVVE?oc=5",
           "src": "Tennis365"
+        },
+        {
+          "t": "WION Exclusive | 'Winning the 10th title would be nice': Alexander Bublik reveals remaining career ambitions",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXlaMjVIYmlaaGtDQkEyYkxORHFFbDZ1eWptWDVDNFJZMUJtSDFRZ3lpdGJMR0Z0M3phaGZ1a0IweWNmelhNcGRvdHdrU0pNU0hDbEd3WkpyRXo1b0l1QzZxWldPRjZoWW9PcFF2RFRGc0NocmRsR2I2OFdlZVE4cnBBQlFjcEptTEYwS1lSTHp2aG4ta05JdktTU0RFM0JwcFZCYXM1RzFvT01sZXlmNW1kRWN5clZLTmJtX3BnakJua1JxUzlLOW9qMVhxenp2TVUtVFh2NmNkWVhjSDJRYzlB0gHnAUFVX3lxTFBLckFXQU9uTGQwRUZJYllUVDB5X0o2YXdzaTZGdTBJYXF0WWtCX0hIakI1UHI2U3dpYXNMWTB6YmdpT29IVU1uNlk3Z2pjUXc0aFo3eHQ4WElVOW92LVY4M1RoRmRZYTh0VWpXU2dyZUJFOXU0QlRad0djT0oxcEVKWDhuV2Y3b3VsQVpYOXlfcTVscGpNbnlMX09hS2RFUmpsaVBtY2hqX1Q5c3M5dmtqbHJ6amVENWZNbUwxSFZFS1k5eHFxc2hydkFSSnFNZ29EekFBci11M3Q2TEZUdDl1elpnM3JMYw?oc=5",
+          "src": "WION"
+        },
+        {
+          "t": "Nuno Borges and Elena-Gabriela Ruse's private life: How the Portuguese tennis star balances his relations",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTEtPLTFMNU1vMmRZM0hYZllwX1VoS3dIV2xxenZ2MHFmbHZCZUNwR2ZuM0xrZ2R0SFo4YW1WU1ZXX1drY0hTNXU5MExiUDNXeWJIdk1NbHh2S1BrcnlpMGxwX3M5Qjg0a0xVX1FWc3BHaXFlVkJEZDZHTldHdHRSSFRTQlp3aUxPNGotU1Y3UmozRFFOMjFpaFg4Nmlma2dXenZnUGM2YlRDSlp1TDU2eS1YUU9sYmoyc01QNUxUcThuUFZ2d3lXaDBoUUVPUERZX2VJUUhmemRyTTFYdGx3Q0p2ZmVOWnFOUWJNemFQRVB4eENKRllEdFo0Z1laaVF0YXh3Uk9tU2ZiOFdkWmJEUDgxT0psNWtjb3ptRDNBZS1ydVBwY0JhU0tHbGdLemlITDFQUlAzLXZPczBiTzVaZjhXc3pPOUMzZVZ4Q19OM3R2Vmg0azdwVlQ4aHdDa21oZEhiR29POUpPMzhHSVA1aDNGY2hqdWZ1TkVYUklEeV9Yd9IBhwNBVV95cUxPT3haX0hRLVhNb3V1X1IxYy1COXRsVEZTQTNnQmZXN1lxWGZJbWhTbEt3Tll4cV9aa0lwSHAxaVlFNVpNOGdPZFRzdkthSnlmbzE1dzd2Y19RYXVBeTFnSFREeEN4RnotajJHaUdWdG5tUTA4dW1PUHJWSDhZU0xyRF83Z040ajBjdmU4NWxPdk0tVjA2OXc1QnVXTmpFRjVLMEl3OEl2eGM4aUdNaWQ0UmxSOGtyTmtWUWdQemIzYld2YzFmZXhhbnpqeTBnX2dMLVhtTHpOMzFHZFVwa0xiaTZwQXNabGUtNFE4Zkd2VkU5R3VaMnhGU25qekYtbUZQWXp3ZnFqUFlmV0JHOXZiRGxPMDNJX1FZZnhZVzd4c1RLN2otZElSMUp0a3JheDNMa3F6aUNlRXQ3T2N5Z0s2Tlpra2dSMnkwc2dlY3RBY3djNHN2NUg4UlYtN3JJRVRRUkdOcTJEckhnZDBNRmhtR2QwNlV0WHloMVBtcG14MTRqTUtpc2pv?oc=5",
+          "src": "The Times of India"
         }
       ]
     }
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "In what year did Argentina declare its independence?",
+    "q": "Who proved Fermat's Last Theorem in the 1990s?",
     "o": [
-      "1810",
-      "1816",
-      "1853",
-      "1880"
+      "Andrew Wiles",
+      "Terence Tao",
+      "John Nash",
+      "Grigori Perelman"
     ],
-    "a": 1,
-    "x": "Independence was declared in Tucumán on July 9, 1816."
+    "a": 0,
+    "x": "Andrew Wiles announced the proof in 1993 and completed it with Richard Taylor's help in 1994–95."
   },
-  "fact": "Wimbledon was first played in 1877, making it the oldest tennis tournament in the world."
+  "fact": "The US Open became the first Grand Slam to use the tiebreak, in 1970."
 }
