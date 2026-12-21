@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
-  "issue": 4,
+  "date": "2026-12-21",
+  "issue": 5,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "s": "“I cannot get my head around spending.”",
-    "u": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "t": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
+    "s": "The actual ‘Santa Claus rally’ doesn’t arrive until Christmas, just like the big man himself",
+    "u": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-          "s": "Federal student loan borrowers have until Dec. 31 to sign up for autopay and benefit from a temporary 1 percentage point discount on their interest rate.",
-          "u": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+          "t": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+          "s": "A Santa Claus rally could give the stock market just the push it needs to get out of a downtrend.",
+          "u": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "Buy now, pay later loans being used more and more for groceries",
-          "s": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
-          "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+          "t": "How does parental leave affect consumption habits?",
+          "s": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
+          "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-          "s": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-          "u": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+          "t": "“The answer is no”: What comes next after Americans voted against data centers?",
+          "s": "Big AI questions loom for 2027 after Americans beat back data centers.",
+          "u": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-          "s": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "t": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "s": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by…",
+          "u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: Changing Hollywood’s longevity narrative",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi…",
-          "u": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+          "t": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power…",
+          "u": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "The 2001 crisis: Turning point or just another institutional collapse?",
-          "s": "The recurrence of inflation and new ways of processing economic crisis opens new interpretations of the debacle La entrada The 2001 crisis: Turning point or just another institutional collapse? se publicó primero en Buenos Aires…",
-          "u": "https://buenosairesherald.com/politics/the-2001-crisis-turning-point-or-just-another-institutional-collapse",
+          "t": "Central Bank activates US$1.8 billion of China swap to pay January debt",
+          "s": "The BCRA said another US$3.4 billion remains available under the currency swap La entrada Central Bank activates US$1.8 billion of China swap to pay January debt se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/economics/central-bank-activates-us1-8-billion-of-china-swap-to-pay-january-debt",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Carmignac eyes adding to Argentina bond bet that paid off big",
-          "s": "French asset manager Carmignac is seeking to add to its roughly US$200 million in Argentine debt holdings. Leer más",
-          "u": "https://www.batimes.com.ar/news/economy/carmignac-eyes-adding-to-argentina-bond-bet-that-paid-off-big.phtml",
+          "t": "Was Diego Maradona killed by negligent doctors? Court set to rule",
+          "s": "Six years after the football legend's death, three doctors, two nurses and a psychologist face charges of medical negligence over his care following brain surgery. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/was-diego-maradona-killed-by-negligent-doctors-court-set-to-rule.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "US renews $20 billion swap line with Argentina through 2027 election",
-          "s": "Donald Trump's administration has confirmed the renewal of a US$20 billion currency swap agreement with Argentina, which will remain in force until October 2027.",
-          "u": "https://en.mercopress.com/2026/12/18/us-renews-20-billion-swap-line-with-argentina-through-2027-election?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Falklands ship row derails Chile-Argentina energy summit",
+          "s": "The dispute over the voyage of the Chilean cargo ship Danstar from Punta Arenas to the Falkland Islands has begun to affect the bilateral agenda between Chile and Argentina, with the suspension of an energy integration summit…",
+          "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Kickstarter Launching Soon for 'anyway', a Game Boy Cartridge That Will Play Your Music Library",
-          "s": "\"Your Music. Your Game Boy.\". Japanese homebrew studio Nanu is currently preparing to launch a crowdfunding campaign for new hardware that allows users to play their music collection through an original Nintendo Game Boy. With the…",
-          "u": "https://www.timeextension.com/news/2026/12/kickstarter-launching-soon-for-anyway-a-game-boy-cartridge-that-will-play-your-music-library",
+          "t": "Best of 2026: 'I'm The Luckiest Son Of A B**ch In The Industry' - Skyrim's Bruce Nesmith On TSR, Elder Scrolls & Daggerfall's 'Miserable' Crunch",
+          "s": "\"Pretty much everything done on Daggerfall was a negative lesson in what not to do\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and…",
+          "u": "https://www.timeextension.com/features/best-of-2026-im-the-luckiest-son-of-a-bch-in-the-industry-skyrims-bruce-nesmith-on-tsr-elder-scrolls-and-daggerfalls-miserable-crunch",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Guide: Here Are 50+ Switch eShop Games Under $10 To Pick Up Over The Holidays (North America)",
-          "s": "Discounted until 2027. As you (hopefully) put your feet up and relax over the holidays, we'd wager you'll be playing a video game or two - possibly one gifted by Santa or a beloved member of the family. These could take the form…",
-          "u": "https://www.nintendolife.com/guides/here-are-50plus-switch-eshop-games-under-usd10-to-pick-up-over-the-holidays-north-america",
+          "t": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
+          "s": "Full reveal coming in January. Accessory maker 8BitDo has teased a new premium controller with an interchangeable ABXY layout, with a full reveal coming in January. Having created the excellent Pro 3 controller , 8BitDo has…",
+          "u": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "The Legend of Zelda (Movie) Direct 12.22.2026",
+          "t": "The Legend Of Zelda's Next Game Gets Official Box Art",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qMjJBZHB0UmhBaWotS196NFlkRVI2MzExa1FsOWdrTDFBZG9vS1FIMkFLMTA4SW5KbTBWNnowNVJrck9iaElCS3MxU0pfMEhQN0stTTBIc09iZnEwcjljMW9VQklQZw?oc=5",
-          "src": "Nintendo"
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EZFRobnpFTjE3TjBjRVFRTFVKRERfc1VJYkdZek9nUldvNWZYWmktaE1hVmNJREpqd3U2dWptOC1SY3lVYmUxcF9qS2U2eXBKZ2VwcXIyck1YdFlIUVZ6UkZkM25ZdUJXV1I5V25lZVNaS1lvMll0ZnJnd2xnUQ?oc=5",
+          "src": "ScreenRant"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "What Stan Wawrinka achieved in his tennis career that no other player in ATP Tour history managed",
+          "t": "Novak Djokovic’s plans for after the Australian Open in 2027 confirmed",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVW4xMFFWMElhbnAxYTlHUmJGdmtoN2FJX1h2cndqbWpLTVJNY1NqOG5lNTRYZDZhUldtRy1tOUpGQXIxajFVZkkwbk1oSjY0TEVRVTVzLWJtd0d3NkI2Y0xFMUNyNDljVjIwRnJRblJ3ZGx4Ykl3eWljVHZuZXluTVN2REZYM1hVNXpMZ1ZuM2xXQ0dkVVE?oc=5",
-          "src": "Tennis365"
+          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUNvZWVLQTlwa0d6Q0hJaGwzZmxteG9jS3JLREZzUFg0b21tTkdTc2lFRngzMlRvQ1Q1S2k2MzBxenBvTC0zeHFFdlpRWXR6WTdSek5kVlpndnIxNDRWY3gzNnhnVnVKS0JEYmRaNVV1ZXc2LU55bzlwYTAtUnFtNHR0T2FsS0pQT2lSUWlRamZ0dVBRSUdmOXZzaWs3aXZhUzA5eEQ0MDQxaTRYSmc5WXg4N3ZqTlNnemtiQ1ln?oc=5",
+          "src": "Tennishead"
         },
         {
-          "t": "WION Exclusive | 'Winning the 10th title would be nice': Alexander Bublik reveals remaining career ambitions",
+          "t": "Novak Djokovic Reportedly Parts Ways With Viktor Troicki Ahead of 2027 ATP Season",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYXlaMjVIYmlaaGtDQkEyYkxORHFFbDZ1eWptWDVDNFJZMUJtSDFRZ3lpdGJMR0Z0M3phaGZ1a0IweWNmelhNcGRvdHdrU0pNU0hDbEd3WkpyRXo1b0l1QzZxWldPRjZoWW9PcFF2RFRGc0NocmRsR2I2OFdlZVE4cnBBQlFjcEptTEYwS1lSTHp2aG4ta05JdktTU0RFM0JwcFZCYXM1RzFvT01sZXlmNW1kRWN5clZLTmJtX3BnakJua1JxUzlLOW9qMVhxenp2TVUtVFh2NmNkWVhjSDJRYzlB0gHnAUFVX3lxTFBLckFXQU9uTGQwRUZJYllUVDB5X0o2YXdzaTZGdTBJYXF0WWtCX0hIakI1UHI2U3dpYXNMWTB6YmdpT29IVU1uNlk3Z2pjUXc0aFo3eHQ4WElVOW92LVY4M1RoRmRZYTh0VWpXU2dyZUJFOXU0QlRad0djT0oxcEVKWDhuV2Y3b3VsQVpYOXlfcTVscGpNbnlMX09hS2RFUmpsaVBtY2hqX1Q5c3M5dmtqbHJ6amVENWZNbUwxSFZFS1k5eHFxc2hydkFSSnFNZ29EekFBci11M3Q2TEZUdDl1elpnM3JMYw?oc=5",
-          "src": "WION"
+          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmxjbkZvMS1CWVoydDhNUGdwVkhDNWh1SjFabDlOX2l4ejJjSjVwUnAyU0RkZ0thcDNCNzI3U2VIOFU1S3J5VEJqblBRSFl1SnZEWG9yUXdlVlQ5ZEx1bm05OGRwR2FFcHI1NWJqeW0yR1IzQTB1OHp5RjVIV0o0czZsLVppUHVrbW1SSUF5NGdWalJSamh0QjJpdEc3OS0wempPMkdaU25VOGVQa1hVbzRSdUFQSUlUZTM3SGFB?oc=5",
+          "src": "Sportscape Magazine"
         },
         {
-          "t": "Nuno Borges and Elena-Gabriela Ruse's private life: How the Portuguese tennis star balances his relations",
+          "t": "Liam McMillen slams Sam Querrey for his comments about Novak Djokovic's popularity",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPTEtPLTFMNU1vMmRZM0hYZllwX1VoS3dIV2xxenZ2MHFmbHZCZUNwR2ZuM0xrZ2R0SFo4YW1WU1ZXX1drY0hTNXU5MExiUDNXeWJIdk1NbHh2S1BrcnlpMGxwX3M5Qjg0a0xVX1FWc3BHaXFlVkJEZDZHTldHdHRSSFRTQlp3aUxPNGotU1Y3UmozRFFOMjFpaFg4Nmlma2dXenZnUGM2YlRDSlp1TDU2eS1YUU9sYmoyc01QNUxUcThuUFZ2d3lXaDBoUUVPUERZX2VJUUhmemRyTTFYdGx3Q0p2ZmVOWnFOUWJNemFQRVB4eENKRllEdFo0Z1laaVF0YXh3Uk9tU2ZiOFdkWmJEUDgxT0psNWtjb3ptRDNBZS1ydVBwY0JhU0tHbGdLemlITDFQUlAzLXZPczBiTzVaZjhXc3pPOUMzZVZ4Q19OM3R2Vmg0azdwVlQ4aHdDa21oZEhiR29POUpPMzhHSVA1aDNGY2hqdWZ1TkVYUklEeV9Yd9IBhwNBVV95cUxPT3haX0hRLVhNb3V1X1IxYy1COXRsVEZTQTNnQmZXN1lxWGZJbWhTbEt3Tll4cV9aa0lwSHAxaVlFNVpNOGdPZFRzdkthSnlmbzE1dzd2Y19RYXVBeTFnSFREeEN4RnotajJHaUdWdG5tUTA4dW1PUHJWSDhZU0xyRF83Z040ajBjdmU4NWxPdk0tVjA2OXc1QnVXTmpFRjVLMEl3OEl2eGM4aUdNaWQ0UmxSOGtyTmtWUWdQemIzYld2YzFmZXhhbnpqeTBnX2dMLVhtTHpOMzFHZFVwa0xiaTZwQXNabGUtNFE4Zkd2VkU5R3VaMnhGU25qekYtbUZQWXp3ZnFqUFlmV0JHOXZiRGxPMDNJX1FZZnhZVzd4c1RLN2otZElSMUp0a3JheDNMa3F6aUNlRXQ3T2N5Z0s2Tlpra2dSMnkwc2dlY3RBY3djNHN2NUg4UlYtN3JJRVRRUkdOcTJEckhnZDBNRmhtR2QwNlV0WHloMVBtcG14MTRqTUtpc2pv?oc=5",
-          "src": "The Times of India"
+          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUNvQkdWc1dmNkJpd1h1UVN0VlNhV2hjWk5zT1BmWjJiY2I3VUpjdzBPTkJqS3dhc0xxUnFLQS1TZDJ5cFJidGxYdVhPQUpLLU5rM24zWXB3V19XblZ2V2V6U0NmbHBoT2lTUGVwYllPaVdVSUFjT1dYaXdzR0Z1TDJTZTFoeWpWb2tYOXpZNkJsRmVVQi1Bck1pR2VRN0E5TGlmUTJ0QUVzRVozcExEd2tPNzZiaFJRSzRSTnNnSUpEVl9USGwxZEZDU0pteGR0ZWh2Vm5PbXN3NHJzYUU1amV3?oc=5",
+          "src": "Tennis World USA"
         }
       ]
     }
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Holiday spending, Dunesday, and Trump Media goes nuclear",
+      "ep": "Financial prepping in the era of tech outages",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6083959/holiday-spending-dunesday-and-trump-media-goes-nuclear"
+      "u": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "Who proved Fermat's Last Theorem in the 1990s?",
+    "q": "In tennis scoring, what does 'love' mean?",
     "o": [
-      "Andrew Wiles",
-      "Terence Tao",
-      "John Nash",
-      "Grigori Perelman"
+      "Deuce",
+      "Zero",
+      "Advantage",
+      "A let"
     ],
-    "a": 0,
-    "x": "Andrew Wiles announced the proof in 1993 and completed it with Richard Taylor's help in 1994–95."
+    "a": 1,
+    "x": "'Love' means zero points."
   },
-  "fact": "The US Open became the first Grand Slam to use the tiebreak, in 1970."
+  "fact": "The Bitcoin white paper was published on October 31, 2008."
 }
