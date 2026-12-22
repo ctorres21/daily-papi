@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-21",
-  "issue": 5,
+  "date": "2026-12-22",
+  "issue": 6,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
-    "s": "The actual ‘Santa Claus rally’ doesn’t arrive until Christmas, just like the big man himself",
-    "u": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+    "t": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+    "s": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
+    "u": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
-          "s": "A Santa Claus rally could give the stock market just the push it needs to get out of a downtrend.",
-          "u": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
+          "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+          "s": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
+          "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How does parental leave affect consumption habits?",
-          "s": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-          "u": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
+          "t": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+          "s": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market…",
+          "u": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "“The answer is no”: What comes next after Americans voted against data centers?",
-          "s": "Big AI questions loom for 2027 after Americans beat back data centers.",
-          "u": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+          "t": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "s": "Developers are turning free data export into shareable cards.",
+          "u": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
-          "s": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by…",
-          "u": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "t": "Google admits AI search is making ‘far fewer people’ visit websites",
+          "s": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by…",
+          "u": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: AI’s hidden methane problem and our hunt for young innovators",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power…",
-          "u": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+          "t": "The Download: The year’s worst tech and biology’s AI reckoning",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top…",
+          "u": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,22 +56,22 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Central Bank activates US$1.8 billion of China swap to pay January debt",
-          "s": "The BCRA said another US$3.4 billion remains available under the currency swap La entrada Central Bank activates US$1.8 billion of China swap to pay January debt se publicó primero en Buenos Aires Herald .",
-          "u": "https://buenosairesherald.com/economics/central-bank-activates-us1-8-billion-of-china-swap-to-pay-january-debt",
+          "t": "Argentina floods: rise of Paraná River threatens to worsen crisis in northeast",
+          "s": "Thousands of families have been affected as rising waters disrupt roads and force the closure of a key bridge to Paraguay La entrada Argentina floods: rise of Paraná River threatens to worsen crisis in northeast se publicó primero…",
+          "u": "https://buenosairesherald.com/society/argentina-floods-rise-of-parana-river-threatens-to-worsen-crisis-in-northeast",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Was Diego Maradona killed by negligent doctors? Court set to rule",
-          "s": "Six years after the football legend's death, three doctors, two nurses and a psychologist face charges of medical negligence over his care following brain surgery. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/was-diego-maradona-killed-by-negligent-doctors-court-set-to-rule.phtml",
+          "t": "Court condemns Maradona's nursing team in death-trial verdict",
+          "s": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Falklands ship row derails Chile-Argentina energy summit",
-          "s": "The dispute over the voyage of the Chilean cargo ship Danstar from Punta Arenas to the Falkland Islands has begun to affect the bilateral agenda between Chile and Argentina, with the suspension of an energy integration summit…",
-          "u": "https://en.mercopress.com/2026/12/21/falklands-ship-row-derails-chile-argentina-energy-summit?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
-          "src": "MercoPress"
+          "t": "Nucleoeléctrica Argentina tenders construction of a private investment SMR nuclear reactor at Atucha",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEp4VXJwMGM3QWY5d2F5VlgyRjZadktSenJPOTJyTW8tSzdEUFhPYUtFZlNFeXVLODNDT2Mtb3FkQi1xTlctX2xjUXhPY29RU1pBaE5qWnFjVmx0VUFEMUUxTS16ZlotUWREdnNVblNyTW1SUmd4cjFncDg5ZHR5dkJNRGFQYVA5WFBCVUpsd0hkY29PWnpjR3VNZVdpRHJpMFBRSThmTnlwLXRXUGx3SEFid3JNelVaVWFkMVJnMFdIbjRaM0xzYTFBMl9lNTNRYnE4MjlBeEptb0RmMEtHN3diRVhDMDNUXzhNNndieTNwMlpQQUNJY3lWZk8?oc=5",
+          "src": "Data Portuaria"
         }
       ]
     },
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Best of 2026: 'I'm The Luckiest Son Of A B**ch In The Industry' - Skyrim's Bruce Nesmith On TSR, Elder Scrolls & Daggerfall's 'Miserable' Crunch",
-          "s": "\"Pretty much everything done on Daggerfall was a negative lesson in what not to do\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and…",
-          "u": "https://www.timeextension.com/features/best-of-2026-im-the-luckiest-son-of-a-bch-in-the-industry-skyrims-bruce-nesmith-on-tsr-elder-scrolls-and-daggerfalls-miserable-crunch",
+          "t": "Japan-Only PS1 Release Nekozamurai Brings Cattical Samurai Action to PS5 & Switch 2",
+          "s": "All that's missing is the pizza. And now for something completely different. Hamster has released a particularly intriguing (though unfortunately for most, indiscernible) title to its Console Archives range. If you ever fancied…",
+          "u": "https://www.timeextension.com/news/2026/12/japan-only-ps1-release-nekozamurai-brings-cattical-samurai-action-to-ps5-and-switch-2",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "8BitDo Teases Premium Controller With Interchangeable ABXY Layout",
-          "s": "Full reveal coming in January. Accessory maker 8BitDo has teased a new premium controller with an interchangeable ABXY layout, with a full reveal coming in January. Having created the excellent Pro 3 controller , 8BitDo has…",
-          "u": "https://www.nintendolife.com/news/2026/12/8bitdo-teases-premium-controller-with-interchangeable-abxy-layout",
+          "t": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
+          "s": "Will you be parting with your rupees? The first trailer for The Legend of Zelda move has dropped, and of course everyone has opinions. Directed by Wes Ball and starring Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, the…",
+          "u": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "The Legend Of Zelda's Next Game Gets Official Box Art",
+          "t": "Shigeru Miyamoto Pays Tribute to the Late Sam Neill After Confirming The Legend of Zelda King Rhoam Role",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1EZFRobnpFTjE3TjBjRVFRTFVKRERfc1VJYkdZek9nUldvNWZYWmktaE1hVmNJREpqd3U2dWptOC1SY3lVYmUxcF9qS2U2eXBKZ2VwcXIyck1YdFlIUVZ6UkZkM25ZdUJXV1I5V25lZVNaS1lvMll0ZnJnd2xnUQ?oc=5",
-          "src": "ScreenRant"
+          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BSWhBaEE5STUyM0VoRV80VGVZOV9nZUgxemc0RE42SVgtVEpaMDAzcXNtY2VBMFQ2TmZKcUZWRk1kWDg4Q1ZhWERfeTNaMGZUaHpqdXRmNTMtcVJqU1RVbnBBQTB6RHNLSm9yREFUd2ttak1WVG90Zw?oc=5",
+          "src": "IGN"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Novak Djokovic’s plans for after the Australian Open in 2027 confirmed",
+          "t": "Tennis players’ schedule complaints will now fall on deaf ears as Ben Shelton signs up for exhibition with Rafael Nadal",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOUNvZWVLQTlwa0d6Q0hJaGwzZmxteG9jS3JLREZzUFg0b21tTkdTc2lFRngzMlRvQ1Q1S2k2MzBxenBvTC0zeHFFdlpRWXR6WTdSek5kVlpndnIxNDRWY3gzNnhnVnVKS0JEYmRaNVV1ZXc2LU55bzlwYTAtUnFtNHR0T2FsS0pQT2lSUWlRamZ0dVBRSUdmOXZzaWs3aXZhUzA5eEQ0MDQxaTRYSmc5WXg4N3ZqTlNnemtiQ1ln?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzhxSDF1eUQ5Wk10Ri1GeHpNWjdzTjVSR2lzRmVjV3NXNDdBdUpnOUFQNG94c1dTSnhpSk1Ya0lCTUkxR0RkU0s5cW5udkpwbzdNQzFfSlYzZDZXUU5nRXZfdy10UnJ4UnlvQmtPbW56c0NwZVZNdEVBT28xT3c3VEF1aXlrR0hsQTRJZTRiSk1MSG5KZi02TkVJTU9MeFMzMTRhdi1Yb3pfcnJNRjV0SUNXQlhqb1l0ay1IMThIOEwwTjJaYWxCckNJd1pXWTJMQWdGRW1pZUhGUQ?oc=5",
           "src": "Tennishead"
         },
         {
-          "t": "Novak Djokovic Reportedly Parts Ways With Viktor Troicki Ahead of 2027 ATP Season",
+          "t": "By The Numbers: 2026 ATP Challenger season",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcmxjbkZvMS1CWVoydDhNUGdwVkhDNWh1SjFabDlOX2l4ejJjSjVwUnAyU0RkZ0thcDNCNzI3U2VIOFU1S3J5VEJqblBRSFl1SnZEWG9yUXdlVlQ5ZEx1bm05OGRwR2FFcHI1NWJqeW0yR1IzQTB1OHp5RjVIV0o0czZsLVppUHVrbW1SSUF5NGdWalJSamh0QjJpdEc3OS0wempPMkdaU25VOGVQa1hVbzRSdUFQSUlUZTM3SGFB?oc=5",
-          "src": "Sportscape Magazine"
+          "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uYUdaT1dGT0Y4Z3JUR0lPT212U1hqR0JpajZXT1R3dlcyVWswWUlBWXhrX0hMMFZfUzBDUEhueGc3QTBsLWVSYWh3LWVITmd4bk1ON1owOXRtMGg5djUwSEQ0M244RXQ5TURkQXVvOA?oc=5",
+          "src": "ATP Tour"
         },
         {
-          "t": "Liam McMillen slams Sam Querrey for his comments about Novak Djokovic's popularity",
+          "t": "Best of 2026 Rivalries: Shelton vs. Fritz",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSUNvQkdWc1dmNkJpd1h1UVN0VlNhV2hjWk5zT1BmWjJiY2I3VUpjdzBPTkJqS3dhc0xxUnFLQS1TZDJ5cFJidGxYdVhPQUpLLU5rM24zWXB3V19XblZ2V2V6U0NmbHBoT2lTUGVwYllPaVdVSUFjT1dYaXdzR0Z1TDJTZTFoeWpWb2tYOXpZNkJsRmVVQi1Bck1pR2VRN0E5TGlmUTJ0QUVzRVozcExEd2tPNzZiaFJRSzRSTnNnSUpEVl9USGwxZEZDU0pteGR0ZWh2Vm5PbXN3NHJzYUU1amV3?oc=5",
-          "src": "Tennis World USA"
+          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XQUYtSzhhd0lPeU11QllqLTY5Z2hsRkJ5dldRQ2hvZVo5Z24xZTdoaW01dm4zeDdCVlFfcmdlN0Nic0c1Mzgwam9NOGVlWnN4aXQ5R0hXbUFTcjcxZlVvR0NMbXdERjV3ZWQ1NkdhRXp0OHlaVUJkSkRJS00?oc=5",
+          "src": "ATP Tour"
         }
       ]
     }
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Financial prepping in the era of tech outages",
+      "ep": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/21/nx-s1-6085623/financial-prepping-in-the-era-of-tech-outages"
+      "u": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "In tennis scoring, what does 'love' mean?",
+    "q": "Which Argentine won the 2009 US Open men's singles title?",
     "o": [
-      "Deuce",
-      "Zero",
-      "Advantage",
-      "A let"
+      "David Nalbandian",
+      "Gastón Gaudio",
+      "Juan Martín del Potro",
+      "Guillermo Coria"
     ],
-    "a": 1,
-    "x": "'Love' means zero points."
+    "a": 2,
+    "x": "Del Potro beat Roger Federer in five sets in the final."
   },
-  "fact": "The Bitcoin white paper was published on October 31, 2008."
+  "fact": "The New York Stock Exchange traces its roots to the Buttonwood Agreement, signed by 24 brokers in 1792."
 }
