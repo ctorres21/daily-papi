@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-22",
-  "issue": 6,
+  "date": "2026-12-23",
+  "issue": 7,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-    "s": "Americans’ financial lives are quickly getting tied to AI’s future — and all the challenges and opportunities of the technology.",
-    "u": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+    "t": "You could have over $400 in unused perks hiding in your subscriptions",
+    "s": "Time to check whether those recurring charges are worth your hard-earned money.",
+    "u": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-          "s": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week.",
-          "u": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+          "t": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+          "s": "Mike Khouw breaks down an options trade in Chewy.",
+          "u": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-          "s": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing was how normal the American job market…",
-          "u": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+          "t": "Buy now, pay later loans being used more and more for groceries",
+          "s": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
+          "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-          "s": "Developers are turning free data export into shareable cards.",
-          "u": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+          "t": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "s": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+          "u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Google admits AI search is making ‘far fewer people’ visit websites",
-          "s": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by…",
-          "u": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "t": "Claude is refusing to do a ton of math now",
+          "s": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: The year’s worst tech and biology’s AI reckoning",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top…",
-          "u": "https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/",
+          "t": "The Download: Science’s existential AI crisis and the right to know",
+          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging…",
+          "u": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,22 +56,22 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Argentina floods: rise of Paraná River threatens to worsen crisis in northeast",
-          "s": "Thousands of families have been affected as rising waters disrupt roads and force the closure of a key bridge to Paraguay La entrada Argentina floods: rise of Paraná River threatens to worsen crisis in northeast se publicó primero…",
-          "u": "https://buenosairesherald.com/society/argentina-floods-rise-of-parana-river-threatens-to-worsen-crisis-in-northeast",
+          "t": "Milei says he has enough funds to face potential currency runs in 2027",
+          "s": "The president says Argentina has US$120 billion to counter potential 'destabilization' attempts during the electoral year La entrada Milei says he has enough funds to face potential currency runs in 2027 se publicó primero en…",
+          "u": "https://buenosairesherald.com/politics/milei-says-he-has-enough-funds-to-face-potential-currency-runs-in-2027",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Court condemns Maradona's nursing team in death-trial verdict",
-          "s": "Court sentences Maradona's doctor, psychiatrist and medical coordinator to jail terms of between eight and 10 years after convicting them of criminal responsibility for his death. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/maradona-death-trial-main-suspects-given-10-9-and-8-year-prison-terms.phtml",
+          "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
+          "s": "Congress approves incentives for investments of at least US$1 billion in emerging industries, 2027 Budget forecasting 4% economic growth and 18% inflation. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Nucleoeléctrica Argentina tenders construction of a private investment SMR nuclear reactor at Atucha",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNcEp4VXJwMGM3QWY5d2F5VlgyRjZadktSenJPOTJyTW8tSzdEUFhPYUtFZlNFeXVLODNDT2Mtb3FkQi1xTlctX2xjUXhPY29RU1pBaE5qWnFjVmx0VUFEMUUxTS16ZlotUWREdnNVblNyTW1SUmd4cjFncDg5ZHR5dkJNRGFQYVA5WFBCVUpsd0hkY29PWnpjR3VNZVdpRHJpMFBRSThmTnlwLXRXUGx3SEFid3JNelVaVWFkMVJnMFdIbjRaM0xzYTFBMl9lNTNRYnE4MjlBeEptb0RmMEtHN3diRVhDMDNUXzhNNndieTNwMlpQQUNJY3lWZk8?oc=5",
-          "src": "Data Portuaria"
+          "t": "Foreign Office's Falklands team trials email-free Fridays",
+          "s": "The UK Foreign Office team responsible for the Falkland Islands and other overseas territories is trialling “email-free Fridays”, under which staff are asked not to send emails after 10am each Friday, The Telegraph reported.",
+          "u": "https://en.mercopress.com/2026/12/22/foreign-office-s-falklands-team-trials-email-free-fridays?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "src": "MercoPress"
         }
       ]
     },
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Japan-Only PS1 Release Nekozamurai Brings Cattical Samurai Action to PS5 & Switch 2",
-          "s": "All that's missing is the pizza. And now for something completely different. Hamster has released a particularly intriguing (though unfortunately for most, indiscernible) title to its Console Archives range. If you ever fancied…",
-          "u": "https://www.timeextension.com/news/2026/12/japan-only-ps1-release-nekozamurai-brings-cattical-samurai-action-to-ps5-and-switch-2",
+          "t": "Review: Banjo-Kazooie Double Pack (Evercade) - The Best Evercade Cart So Far?",
+          "s": "Bear with me on this one. It's fair to say that securing Banjo-Kazooie for Evercade's Super Pocket handheld range was something of a coup for Blaze Entertainment. After all, it's one of the most beloved 3D platformers of all time…",
+          "u": "https://www.timeextension.com/reviews/evercade/banjo-kazooie-double-pack",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Talking Point: What Did You Think Of The First Zelda Movie Trailer?",
-          "s": "Will you be parting with your rupees? The first trailer for The Legend of Zelda move has dropped, and of course everyone has opinions. Directed by Wes Ball and starring Benjamin Evan Ainsworth as Link and Bo Bragason as Zelda, the…",
-          "u": "https://www.nintendolife.com/features/talking-point-what-did-you-think-of-the-first-zelda-movie-trailer",
+          "t": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
+          "s": "Miyamoto gave him a year to make it. In a new interview with COURRiER Japon (thanks, Automaton ), Eiji Aonuma has spoken about the development of The Legend of Zelda: Majora's Mask for the N64 and the impact it had on his later…",
+          "u": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Shigeru Miyamoto Pays Tribute to the Late Sam Neill After Confirming The Legend of Zelda King Rhoam Role",
+          "t": "PTV. . #PTVNewsTonight | ‘The Legend of Zelda’ live-action film adaptation drops 1st official trailer",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BSWhBaEE5STUyM0VoRV80VGVZOV9nZUgxemc0RE42SVgtVEpaMDAzcXNtY2VBMFQ2TmZKcUZWRk1kWDg4Q1ZhWERfeTNaMGZUaHpqdXRmNTMtcVJqU1RVbnBBQTB6RHNLSm9yREFUd2ttak1WVG90Zw?oc=5",
-          "src": "IGN"
+          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2F1Q1M2aUhXdnhwZlJ0c1N1LTdRUlZOZWFHS1F6YmtCazBhWXJiT0pOaWt4bHVIYVBnSTltWHp5SUFOeDExT2dIYkxYdnhtYjBPTXdqMUFpcXZDSnZUSTVqYXlURm10SWsxWjhycHFELWxXNE9SS3YyMHZiM1gzWFRFSHcwNjJTSGZ3aG0ycnh4TE9GdkZFcHM5ZWRmd2JlZ3B6cXRhejdsNXpNSUlja1c1LTlDVXZ6WHRYa3ZrQ0RJTDhNWTg1NTl6UmxTandoQUE?oc=5",
+          "src": "Facebook"
         }
       ]
     },
@@ -104,21 +104,21 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Tennis players’ schedule complaints will now fall on deaf ears as Ben Shelton signs up for exhibition with Rafael Nadal",
+          "t": "Stan Wawrinka reveals what makes life easier after leaving the ATP Tour",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZzhxSDF1eUQ5Wk10Ri1GeHpNWjdzTjVSR2lzRmVjV3NXNDdBdUpnOUFQNG94c1dTSnhpSk1Ya0lCTUkxR0RkU0s5cW5udkpwbzdNQzFfSlYzZDZXUU5nRXZfdy10UnJ4UnlvQmtPbW56c0NwZVZNdEVBT28xT3c3VEF1aXlrR0hsQTRJZTRiSk1MSG5KZi02TkVJTU9MeFMzMTRhdi1Yb3pfcnJNRjV0SUNXQlhqb1l0ay1IMThIOEwwTjJaYWxCckNJd1pXWTJMQWdGRW1pZUhGUQ?oc=5",
-          "src": "Tennishead"
+          "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODRIMWZzSk9Qek9uTmRHM01rNXhuVmxlcmRHSVVqS0pTaVZrSlRTaTlIXzhiOGJGOFZ1UWhFbk9aQi0zQV9LWENlVHlhaEU2M2JzaUNrekdPT3pmWnczdF9NcF9IalFxSEdfVWpBLXlkWmdnUHhoR0JCSXJaLWNUY2theDczZEN6WmpWU045MUFfcm52X1Rmc0RZSHd4S1lZZTVPUzEwUkpEWW9Dbkxmb3NiQjZvWldpSEY0NV9nRGtvLVpPcjJzcGgxNURxMFdlT3FF?oc=5",
+          "src": "Tennis World USA"
         },
         {
-          "t": "By The Numbers: 2026 ATP Challenger season",
+          "t": "ATP Singles World Rankings - complete list: Alexander Zverev ends 2026 season as world No. 1 for first time",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uYUdaT1dGT0Y4Z3JUR0lPT212U1hqR0JpajZXT1R3dlcyVWswWUlBWXhrX0hMMFZfUzBDUEhueGc3QTBsLWVSYWh3LWVITmd4bk1ON1owOXRtMGg5djUwSEQ0M244RXQ5TURkQXVvOA?oc=5",
-          "src": "ATP Tour"
+          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajl6ajBOQXVTc1YtWURGdDBvVjFEUEl6Y0loek0tcC1uMFFUMDlQMG5jajd6WVZrUHJuME9qMEtuSXAwUjhsMmFSTmE5dlpRSjNkSnZGSkVObGlxTnlndHN5bEMxaUNwV2lZOEZkSXY3cXRNMDMwbXV3N0JFTkRiaGF5Y3JCSWhYQ3JVbzdFZElTNS1mX0ZiVkxoOXJzTFVJU1BQTjFadGI2ODBsLUIzSkVsaGVPUzNzZ1J0S2k4YV8yQQ?oc=5",
+          "src": "Olympics"
         },
         {
-          "t": "Best of 2026 Rivalries: Shelton vs. Fritz",
+          "t": "Knowles, McEnroe & Raonic headline star-studded Baha Mar Cup fundraiser",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XQUYtSzhhd0lPeU11QllqLTY5Z2hsRkJ5dldRQ2hvZVo5Z24xZTdoaW01dm4zeDdCVlFfcmdlN0Nic0c1Mzgwam9NOGVlWnN4aXQ5R0hXbUFTcjcxZlVvR0NMbXdERjV3ZWQ1NkdhRXp0OHlaVUJkSkRJS00?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUkxUWnpyWGlVOExFRDE4MlVmMzhoYk9lNThFQ3RHNi0ybXZ3SGdpMG84S0tKeTRGaFpYTHpzaUhpNl84UEV0VTRKSGZXOURDWmU2Si10ZXBKMmlRQ2lXTnVlTVBLN1JGQUsxM1Q4ZkhGZw?oc=5",
           "src": "ATP Tour"
         }
       ]
@@ -128,16 +128,16 @@
     {
       "show": "Planet Money",
       "by": "NPR",
-      "ep": "Beware: the skincare sales trap",
+      "ep": "The Santa Suit (update)",
       "why": "Economics told as stories, in about 25 minutes.",
-      "u": "https://www.npr.org/2026/12/18/nx-s1-6084341/voupre-skincare-predatory-salespeople-warning"
+      "u": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update"
     },
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Is Cheesecake Factory the G.O.A.T. of restaurant chains?",
+      "ep": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/22/nx-s1-6085752/is-cheesecake-factory-the-g-o-a-t-of-restaurant-chains"
+      "u": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "Which Argentine won the 2009 US Open men's singles title?",
+    "q": "Which Grand Slam is played on red clay?",
     "o": [
-      "David Nalbandian",
-      "Gastón Gaudio",
-      "Juan Martín del Potro",
-      "Guillermo Coria"
+      "Wimbledon",
+      "US Open",
+      "Australian Open",
+      "Roland Garros"
     ],
-    "a": 2,
-    "x": "Del Potro beat Roger Federer in five sets in the final."
+    "a": 3,
+    "x": "The French Open at Roland Garros is the clay-court major."
   },
-  "fact": "The New York Stock Exchange traces its roots to the Buttonwood Agreement, signed by 24 brokers in 1792."
+  "fact": "Tetris was created in 1984 by Alexey Pajitnov, a researcher in Moscow."
 }
