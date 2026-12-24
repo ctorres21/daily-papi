@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-23",
-  "issue": 7,
+  "date": "2026-12-24",
+  "issue": 8,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "You could have over $400 in unused perks hiding in your subscriptions",
-    "s": "Time to check whether those recurring charges are worth your hard-earned money.",
-    "u": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "s": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
+    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-          "s": "Mike Khouw breaks down an options trade in Chewy.",
-          "u": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+          "t": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+          "s": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+          "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "Buy now, pay later loans being used more and more for groceries",
-          "s": "With high food prices and the availability of \"buy now, pay later\" loans, more U.S. consumers are paying their grocery bills in installments.",
-          "u": "https://www.npr.org/2026/12/19/nx-s1-6071666-e1/buy-now-pay-later-loans-being-used-more-and-more-for-groceries",
+          "t": "How this year's spending compares to previous years and predictions for the future",
+          "s": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+          "u": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-          "s": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-          "u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+          "t": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "s": "Without good prompts, AI writes too many words too quickly.",
+          "u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Claude is refusing to do a ton of math now",
-          "s": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "t": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "s": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
           "src": "AI | The Verge"
         },
         {
-          "t": "The Download: Science’s existential AI crisis and the right to know",
-          "s": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging…",
-          "u": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
+          "t": "AI is giving people an extreme case of future shock",
+          "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was…",
+          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Milei says he has enough funds to face potential currency runs in 2027",
-          "s": "The president says Argentina has US$120 billion to counter potential 'destabilization' attempts during the electoral year La entrada Milei says he has enough funds to face potential currency runs in 2027 se publicó primero en…",
-          "u": "https://buenosairesherald.com/politics/milei-says-he-has-enough-funds-to-face-potential-currency-runs-in-2027",
+          "t": "Police identify suspect of sending explosive package to YPF",
+          "s": "BA Mayor Jorge Macri described him as being part of an 'anarchist-terrorist group.’ An alleged accomplice was also arrested La entrada Police identify suspect of sending explosive package to YPF se publicó primero en Buenos Aires…",
+          "u": "https://buenosairesherald.com/society/police-identify-suspect-of-sending-explosive-package-to-ypf",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Congress backs 'Super RIGI' tax breaks for major AI, tech investments",
-          "s": "Congress approves incentives for investments of at least US$1 billion in emerging industries, 2027 Budget forecasting 4% economic growth and 18% inflation. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/congress-backs-super-rigi-tax-breaks-for-major-ai-tech-investments.phtml",
+          "t": "Milei says alignment with US will help Argentina recover Malvinas",
+          "s": "President claims closer ties with Washington give Argentina a much better chance of reclaiming sovereignty over islands in interview with Gelatina's Pedro Rosemblat. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Foreign Office's Falklands team trials email-free Fridays",
-          "s": "The UK Foreign Office team responsible for the Falkland Islands and other overseas territories is trialling “email-free Fridays”, under which staff are asked not to send emails after 10am each Friday, The Telegraph reported.",
-          "u": "https://en.mercopress.com/2026/12/22/foreign-office-s-falklands-team-trials-email-free-fridays?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Milei says alignment with Trump will help Argentina 'recover' the Falklands",
+          "s": "Argentine President Javier Milei has said his government's geopolitical alignment with the United States will enable Argentina to \"recover\" the Falkland Islands, and argued that a \"weakening of Great Britain\" improves his…",
+          "u": "https://en.mercopress.com/2026/12/24/milei-says-alignment-with-trump-will-help-argentina-recover-the-falklands?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Review: Banjo-Kazooie Double Pack (Evercade) - The Best Evercade Cart So Far?",
-          "s": "Bear with me on this one. It's fair to say that securing Banjo-Kazooie for Evercade's Super Pocket handheld range was something of a coup for Blaze Entertainment. After all, it's one of the most beloved 3D platformers of all time…",
-          "u": "https://www.timeextension.com/reviews/evercade/banjo-kazooie-double-pack",
+          "t": "Have Yourself a Very C64 Christmas with This Festive New Demo from Commodore",
+          "s": "Let it Snow. For all of you C64 fans preparing for the festive season, Commodore has released a small, fun gift for you. Now, don't get too excited; it isn't an Impossible Mission sequel or anything like that, but it's still a…",
+          "u": "https://www.timeextension.com/news/2026/12/have-yourself-a-very-c64-christmas-with-this-festive-new-demo-from-commodore",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "\"Limitations Breed Creativity\" - Eiji Aonuma On Why Zelda: Majora's Mask Positively Influenced His Later Work",
-          "s": "Miyamoto gave him a year to make it. In a new interview with COURRiER Japon (thanks, Automaton ), Eiji Aonuma has spoken about the development of The Legend of Zelda: Majora's Mask for the N64 and the impact it had on his later…",
-          "u": "https://www.nintendolife.com/news/2026/12/limitations-breed-creativity-eiji-aonuma-on-why-zelda-majoras-mask-positively-influenced-his-later-work",
+          "t": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
+          "s": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position. Not…",
+          "u": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "PTV. . #PTVNewsTonight | ‘The Legend of Zelda’ live-action film adaptation drops 1st official trailer",
+          "t": "13 Details You Probably Missed In The Legend of Zelda Live-Action Trailer",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU2F1Q1M2aUhXdnhwZlJ0c1N1LTdRUlZOZWFHS1F6YmtCazBhWXJiT0pOaWt4bHVIYVBnSTltWHp5SUFOeDExT2dIYkxYdnhtYjBPTXdqMUFpcXZDSnZUSTVqYXlURm10SWsxWjhycHFELWxXNE9SS3YyMHZiM1gzWFRFSHcwNjJTSGZ3aG0ycnh4TE9GdkZFcHM5ZWRmd2JlZ3B6cXRhejdsNXpNSUlja1c1LTlDVXZ6WHRYa3ZrQ0RJTDhNWTg1NTl6UmxTandoQUE?oc=5",
-          "src": "Facebook"
+          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVhOTZWbnFTTXBmV2NPM1ZOV3YwVWxhQVoxejYtUFlrZUdMUDBEX2gyZkRxUkZ1bHZHUnlCNVk5QmlnN2ZmeGk4SmhWdDA4d3J5WUV5Si02b1hyS3o3Q1RseWVjVmxOSUJXSF83SmRmWEpwSE5VeE9XZ1NCSEJzVFVPTmNuVnpVTzB0eE1od0ZCSGxoalNfU2lwWXh2dGJGNlE?oc=5",
+          "src": "DualShockers"
         }
       ]
     },
@@ -104,21 +104,21 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Stan Wawrinka reveals what makes life easier after leaving the ATP Tour",
+          "t": "Jodar, Landaluce & 17 y.o Kouame among #NextGenATP standouts in 2026",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNODRIMWZzSk9Qek9uTmRHM01rNXhuVmxlcmRHSVVqS0pTaVZrSlRTaTlIXzhiOGJGOFZ1UWhFbk9aQi0zQV9LWENlVHlhaEU2M2JzaUNrekdPT3pmWnczdF9NcF9IalFxSEdfVWpBLXlkWmdnUHhoR0JCSXJaLWNUY2theDczZEN6WmpWU045MUFfcm52X1Rmc0RZSHd4S1lZZTVPUzEwUkpEWW9Dbkxmb3NiQjZvWldpSEY0NV9nRGtvLVpPcjJzcGgxNURxMFdlT3FF?oc=5",
-          "src": "Tennis World USA"
+          "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fdEZYa1hGb1pCUjRPc29TZFBzb2tJdEtxMzdqOGxGZkg3SVJoZDczUFRTMGdPNDRqMzVWSFU3VGo2TXNseVltX0lSVDZXbjY2MHpsRzZhdzZOaDNsNGhubG12cw?oc=5",
+          "src": "ATP Tour"
         },
         {
-          "t": "ATP Singles World Rankings - complete list: Alexander Zverev ends 2026 season as world No. 1 for first time",
+          "t": "Entry List Open Australia 2027",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQajl6ajBOQXVTc1YtWURGdDBvVjFEUEl6Y0loek0tcC1uMFFUMDlQMG5jajd6WVZrUHJuME9qMEtuSXAwUjhsMmFSTmE5dlpRSjNkSnZGSkVObGlxTnlndHN5bEMxaUNwV2lZOEZkSXY3cXRNMDMwbXV3N0JFTkRiaGF5Y3JCSWhYQ3JVbzdFZElTNS1mX0ZiVkxoOXJzTFVJU1BQTjFadGI2ODBsLUIzSkVsaGVPUzNzZ1J0S2k4YV8yQQ?oc=5",
-          "src": "Olympics"
+          "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV1Q5LVREanl3U0JPdHl6U2FUUjhyOTR2Yl9BNm9iQlRqOWY0aWk3NUY5LWNFb1luY0dzSlUwUHgtd2lsX3pQQUN0QUJscjhmOGl4bFM1S29wV2F3REFaODVuN3M?oc=5",
+          "src": "Canal Tenis"
         },
         {
-          "t": "Knowles, McEnroe & Raonic headline star-studded Baha Mar Cup fundraiser",
+          "t": "Bad Santa with the ATP Tour's stars | ATP Tour | Tennis",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1oUkxUWnpyWGlVOExFRDE4MlVmMzhoYk9lNThFQ3RHNi0ybXZ3SGdpMG84S0tKeTRGaFpYTHpzaUhpNl84UEV0VTRKSGZXOURDWmU2Si10ZXBKMmlRQ2lXTnVlTVBLN1JGQUsxM1Q4ZkhGZw?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JS2xpTS1xR0NqNUJVTEo1R0JEbnhLZkxmVE9FTDR3YXRwcXU5cVNIb0YyMmpJeEdwUmNxNl9GMS1samlzTWFhaDU0ejJTWDNKNzRPU05QbTIyZkV0djYwQ2RMVnFNSWhZdEF6bXJGTFFkMWRkOHc?oc=5",
           "src": "ATP Tour"
         }
       ]
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+      "ep": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year"
+      "u": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "Which Grand Slam is played on red clay?",
+    "q": "Who wrote 'The Wealth of Nations' in 1776?",
     "o": [
-      "Wimbledon",
-      "US Open",
-      "Australian Open",
-      "Roland Garros"
+      "Adam Smith",
+      "David Ricardo",
+      "John Locke",
+      "Karl Marx"
     ],
-    "a": 3,
-    "x": "The French Open at Roland Garros is the clay-court major."
+    "a": 0,
+    "x": "Adam Smith's book is often called the founding text of modern economics."
   },
-  "fact": "Tetris was created in 1984 by Alexey Pajitnov, a researcher in Moscow."
+  "fact": "Buenos Aires's Teatro Colón opened in 1908 and is famous for some of the best acoustics of any opera house."
 }
