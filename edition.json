@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-24",
-  "issue": 8,
+  "date": "2026-12-25",
+  "issue": 9,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "s": "“All he does is grunt and groan, and give people side-eye and the silent treatment.”",
-    "u": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "t": "Is it fair to ask a family member for a loan right before Christmas?",
+    "s": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "u": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-          "s": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-          "u": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+          "t": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "s": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+          "u": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How this year's spending compares to previous years and predictions for the future",
-          "s": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-          "u": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+          "t": "How AI companies can avoid paying their fair share",
+          "s": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+          "u": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-          "s": "Without good prompts, AI writes too many words too quickly.",
-          "u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "t": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "s": "Feared China crackdown on rare earths could slow chip production globally.",
+          "u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-          "s": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "t": "Jensen Huang and the dark side of the founder myth",
+          "s": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
           "src": "AI | The Verge"
         },
         {
-          "t": "AI is giving people an extreme case of future shock",
-          "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was…",
-          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "t": "Tiny trackers are unlocking the lives of insects",
+          "s": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern…",
+          "u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Police identify suspect of sending explosive package to YPF",
-          "s": "BA Mayor Jorge Macri described him as being part of an 'anarchist-terrorist group.’ An alleged accomplice was also arrested La entrada Police identify suspect of sending explosive package to YPF se publicó primero en Buenos Aires…",
-          "u": "https://buenosairesherald.com/society/police-identify-suspect-of-sending-explosive-package-to-ypf",
+          "t": "Beyond the headlines: Argentines who shone in 2026",
+          "s": "From scientific breakthroughs to culinary milestones, six Argentines whose achievements deserve the spotlight La entrada Beyond the headlines: Argentines who shone in 2026 se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/society/beyond-the-headlines-argentines-who-shone-in-2026",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Milei says alignment with US will help Argentina recover Malvinas",
-          "s": "President claims closer ties with Washington give Argentina a much better chance of reclaiming sovereignty over islands in interview with Gelatina's Pedro Rosemblat. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/milei-says-alignment-with-us-will-help-argentina-recover-malvinas.phtml",
+          "t": "Enrique Piñeyro: ‘Giving money is easy – getting involved is harder’",
+          "s": "Pilot, filmmaker and entrepreneur explains why he founded Solidaire, an NGO that uses private aircraft and ships to deliver humanitarian aid, evacuate refugees and rescue migrants. Leer más",
+          "u": "https://www.batimes.com.ar/news/culture/enrique-pineyro-giving-money-is-easy-getting-involved-is-harder.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Milei says alignment with Trump will help Argentina 'recover' the Falklands",
-          "s": "Argentine President Javier Milei has said his government's geopolitical alignment with the United States will enable Argentina to \"recover\" the Falkland Islands, and argued that a \"weakening of Great Britain\" improves his…",
-          "u": "https://en.mercopress.com/2026/12/24/milei-says-alignment-with-trump-will-help-argentina-recover-the-falklands?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Kicillof and Milei in statistical tie ahead of 2027, Zentrix poll finds",
+          "s": "A Zentrix Consultora poll shows Buenos Aires Governor Axel Kicillof and President Javier Milei in a statistical tie for 2027.",
+          "u": "https://en.mercopress.com/2026/12/24/kicillof-and-milei-in-statistical-tie-ahead-of-2027-zentrix-poll-finds?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Have Yourself a Very C64 Christmas with This Festive New Demo from Commodore",
-          "s": "Let it Snow. For all of you C64 fans preparing for the festive season, Commodore has released a small, fun gift for you. Now, don't get too excited; it isn't an Impossible Mission sequel or anything like that, but it's still a…",
-          "u": "https://www.timeextension.com/news/2026/12/have-yourself-a-very-c64-christmas-with-this-festive-new-demo-from-commodore",
+          "t": "Best of 2026: 'He Is Truly One Of A Kind' - A Celebration Of Nobuo Uematsu, The Maestro Of Video Game Music",
+          "s": "\"For me, in a way, he's the best music teacher there is\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features…",
+          "u": "https://www.timeextension.com/features/best-of-2026-he-is-truly-one-of-a-kind-a-celebration-of-nobuo-uematsu-the-maestro-of-video-game-music",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches",
-          "s": "Rhythm Heaven Groove is back on top. Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position. Not…",
-          "u": "https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches",
+          "t": "Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible",
+          "s": "A Christmas Miiracle. We've all seen that video of the excited child on Christmas morning opening a present and screaming, \"It's a Nintendo 64!!!\" For Christmas 2007, I had dreams of being the very same. The Nintendo Wii was the…",
+          "u": "https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "13 Details You Probably Missed In The Legend of Zelda Live-Action Trailer",
+          "t": "Legend of Zelda 40th anniversary concert series announced (UPDATE)",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVDVhOTZWbnFTTXBmV2NPM1ZOV3YwVWxhQVoxejYtUFlrZUdMUDBEX2gyZkRxUkZ1bHZHUnlCNVk5QmlnN2ZmeGk4SmhWdDA4d3J5WUV5Si02b1hyS3o3Q1RseWVjVmxOSUJXSF83SmRmWEpwSE5VeE9XZ1NCSEJzVFVPTmNuVnpVTzB0eE1od0ZCSGxoalNfU2lwWXh2dGJGNlE?oc=5",
-          "src": "DualShockers"
+          "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTXpacVBrMEVTVTlaM1ItOGItTC1Pam5Cdlk1SWswLXdvZ19Wdy1ob0RlMHdUeVNmUjNPZk44V09oUWhkSV83QWhYMVk4dFQ4VWFqc3VnSXV0WE16REhJY09VMXEyWWxfQy1EakJSSzZ3RlNfRkpyUnlnTFNkZ21GWjFHRWthQ2Z6MzJRZnBVNURQRmg0azltZzNJcHV4bmNZNGRCMw?oc=5",
+          "src": "GoNintendo"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Jodar, Landaluce & 17 y.o Kouame among #NextGenATP standouts in 2026",
+          "t": "Stephen Smith highlights worrying trend after injuries to Sinner and Raducanu",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fdEZYa1hGb1pCUjRPc29TZFBzb2tJdEtxMzdqOGxGZkg3SVJoZDczUFRTMGdPNDRqMzVWSFU3VGo2TXNseVltX0lSVDZXbjY2MHpsRzZhdzZOaDNsNGhubG12cw?oc=5",
-          "src": "ATP Tour"
+          "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdnRQcWV4NXJzRF8yaEFGWExxZGoyQmhNWjNwekRWNm84T0tQQnE1VHU1bFVNVk1kLTFreTJROEFyd01oSUJJdnhVX3VfNzdNenBLRjdQc2l2SEFXc3FNUUY3Vjl5N1Y5M0xGcHcxQ0dKMWx1Yk92VjBVeHVVdkpyRl9ldWUtQjAzdzNWU3pqQXhKUjR2S3VNai1jdHpIcjFwSzNyZTdtZ0o4TWZjTk1KWEV5V3JwNWhvV0ZtN2hvd1VEZzZ6cHVkRzd1ekZzV0x5ZEsyQ0dRUlpxS0E?oc=5",
+          "src": "Tennis World USA"
         },
         {
-          "t": "Entry List Open Australia 2027",
+          "t": "Every player Rafael Nadal beat en route to winning his first ATP title in 2004 and where they are now",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV1Q5LVREanl3U0JPdHl6U2FUUjhyOTR2Yl9BNm9iQlRqOWY0aWk3NUY5LWNFb1luY0dzSlUwUHgtd2lsX3pQQUN0QUJscjhmOGl4bFM1S29wV2F3REFaODVuN3M?oc=5",
-          "src": "Canal Tenis"
+          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakcwbW94TzNQRUNPWVJ2MElvSHZ2S0FhUGFsMnItMmItUV9vUVNZbG0yeXNuWGNwUEdkZHV5dmlVanNTSVpYWTBOSWstOGxPRHRKci1IbjBlZElITnNGajJKcnVJaFJ6ZTEwQU1PbC10aXhnWk9ZNEsyTUx6S0lTWHIxcjNJN2x2amNiTl9vaUFsb3J4cmlvOE42QU5kRjIyY29jeVlDYlNJMzd2alpBYmJYMlFyRlVmWmNnMWFEeUVUcTg?oc=5",
+          "src": "Tennishead"
         },
         {
-          "t": "Bad Santa with the ATP Tour's stars | ATP Tour | Tennis",
+          "t": "Six Kings Slam 2026 Predictions: Alcaraz, Zverev Best Bets",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JS2xpTS1xR0NqNUJVTEo1R0JEbnhLZkxmVE9FTDR3YXRwcXU5cVNIb0YyMmpJeEdwUmNxNl9GMS1samlzTWFhaDU0ejJTWDNKNzRPU05QbTIyZkV0djYwQ2RMVnFNSWhZdEF6bXJGTFFkMWRkOHc?oc=5",
-          "src": "ATP Tour"
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGRVNFdBcEloTFl4UFFQcElWM1RTR01vb1pkRFNmN2R6THE1X1B2YlF3blFUSFdJbDdOd2RZSHctcTNkajR0eTVoWUZFTkZWY0o5OUJydXk1ZGhRVVdqRk14TTlXYzBBa1pUTlBwWWQtRVlRNllkNkYyQW5meVNiSW93WmpVcDQ4S2RSQU81Q3l5Z2dSZDNEMDR3?oc=5",
+          "src": "RG.org"
         }
       ]
     }
@@ -142,28 +142,28 @@
     {
       "show": "Hard Fork",
       "by": "The New York Times",
-      "ep": "2026: The Most Surprising Year Ever in Tech",
+      "ep": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
       "why": "A weekly rundown of the biggest AI and tech news.",
       "u": "https://www.nytimes.com/column/hard-fork"
     },
     {
       "show": "Freakonomics Radio",
       "by": "Freakonomics",
-      "ep": "“The Greatest Piece of Participatory Art Ever Created” (Update)",
+      "ep": "How Handel Got His Mojo Back (Update)",
       "why": "The hidden side of everything, from an economist's angle.",
       "u": "https://freakonomics.com"
     }
   ],
   "trivia": {
-    "q": "Who wrote 'The Wealth of Nations' in 1776?",
+    "q": "Which economist wrote 'The General Theory of Employment, Interest and Money' (1936)?",
     "o": [
-      "Adam Smith",
-      "David Ricardo",
-      "John Locke",
-      "Karl Marx"
+      "Milton Friedman",
+      "Friedrich Hayek",
+      "John Maynard Keynes",
+      "Joseph Schumpeter"
     ],
-    "a": 0,
-    "x": "Adam Smith's book is often called the founding text of modern economics."
+    "a": 2,
+    "x": "Keynes's General Theory reshaped how governments think about recessions."
   },
-  "fact": "Buenos Aires's Teatro Colón opened in 1908 and is famous for some of the best acoustics of any opera house."
+  "fact": "Alan Turing's 1936 paper described the 'Turing machine,' the idea behind every computer today."
 }
