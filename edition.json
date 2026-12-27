@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-26",
-  "issue": 10,
+  "date": "2026-12-27",
+  "issue": 11,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "s": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-    "u": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "s": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-          "s": "Decision coach Nell McShane Wulfhart weighs in on this reader question in the first installment of her advice column on CNBC Make It \"Decide This for Me!\"",
-          "u": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+          "t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+          "s": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+          "u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "How this year's spending compares to previous years and predictions for the future",
-          "s": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
-          "u": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+          "t": "The price of oil and gas saw wild fluctuations in 2026",
+          "s": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+          "u": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-          "s": "Without good prompts, AI writes too many words too quickly.",
-          "u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "t": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "s": "Feared China crackdown on rare earths could slow chip production globally.",
+          "u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-          "s": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "t": "Jensen Huang and the dark side of the founder myth",
+          "s": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
           "src": "AI | The Verge"
         },
         {
-          "t": "AI is giving people an extreme case of future shock",
-          "s": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was…",
-          "u": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+          "t": "Tiny trackers are unlocking the lives of insects",
+          "s": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern…",
+          "u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Consumption drop continues, as experts don’t expect improvement in 2027",
-          "s": "Stagnant wages, job insecurity, and high household debt levels are problems that will still hamper the sector next year La entrada Consumption drop continues, as experts don’t expect improvement in 2027 se publicó primero en…",
-          "u": "https://buenosairesherald.com/economics/consumption-drop-continues-as-experts-dont-expect-improvement-in-2027",
+          "t": "Latino immigrants in US: ‘They want you to sign self-deportation’",
+          "s": "US authorities enforce ‘psychological, economic, and social’ hardship to force people to leave, COPAL head Francisco Segovia warns La entrada Latino immigrants in US: ‘They want you to sign self-deportation’ se publicó primero en…",
+          "u": "https://buenosairesherald.com/world/latino-immigrants-in-us-they-want-you-to-sign-self-deportation",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Milei predicts 'inevitable end' to inflation in Argentina",
-          "s": "\"We are entering the most important year in our country's history,\" declares President in Christmas message. Leer más",
-          "u": "https://www.batimes.com.ar/news/economy/milei-predicts-inevitable-end-to-inflation-in-argentina.phtml",
+          "t": "Psychiatrist convicted over Maradona death calls ruling ‘totally unjust’",
+          "s": "Agustina Cosachov criticises verdict sentencing her to nine years in prison and warns of the possible consequences for the practice of medicine. Leer más",
+          "u": "https://www.batimes.com.ar/news/argentina/psychiatrist-convicted-over-maradona-death-calls-ruling-totally-unjust.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Milei acknowledges recession and softens tone ahead of 2027 campaign",
-          "s": "President Javier Milei acknowledged Argentina's economic difficulties and softened his tone after the toughest year of his term.",
-          "u": "https://en.mercopress.com/2026/12/26/milei-acknowledges-recession-and-softens-tone-ahead-of-2027-campaign?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Burnham's Christmas message: Falklands 'will remain British for as long as you wish'",
+          "s": "British Prime Minister Andy Burnham used his Christmas message to the Falklands to reaffirm the UK's commitment to the Islanders' right to self-determination.",
+          "u": "https://en.mercopress.com/2026/12/26/burnham-s-christmas-message-falklands-will-remain-british-for-as-long-as-you-wish?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Hamster Ends Arcade Archives Winter Sale, Immediately Begins Arcade Archives New Year Sale",
-          "s": "Namco and Neo Geo titles in the mix. Bad news. The record-breaking purveyor of classic coin-op titles, Hamster, has announced that its Winter Sale has finally come to an end. It's a shame, but I guess it had to happen sometime. In…",
-          "u": "https://www.timeextension.com/news/2026/12/hamster-ends-arcade-archives-winter-sale-immediately-begins-arcade-archives-new-year-sale",
+          "t": "Best of 2026: 'It's Almost Like a Religion' - the Incredible Journey to Document Nintendo's History in Brazil",
+          "s": "Pablo Miyazawa shares the story behind his book, \"Nintendistas\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those…",
+          "u": "https://www.timeextension.com/features/best-of-2026-its-almost-like-a-religion-the-incredible-journey-to-document-nintendos-history-in-brazil",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Feature: Nintendo Life's Alternative Game Awards 2026",
-          "s": "Odds and nods. It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026. We've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted festive…",
-          "u": "https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026",
+          "t": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
+          "s": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some…",
+          "u": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Shacknews Best Remake/Remaster of 2026 - The Legend of Zelda: Ocarina of Time",
+          "t": "Review: Zelda Ocarina of Time (Switch 2)",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWXRib1B5LTlxMHhEVEhoMVVkZU83eWFybVdnNWg0aG1reFhBQ2pRWER3Z21oQkxwVE5GUUxTWGdscWxPdXpCdnhDaHM3YjZMUElBTW4tZFJ5VjM1RmpLa0syRFpwQ3NFdGZnNEpHeXAySjJtaEFxc2ZqdTA0bmZDNmNHTE1sV21NSEE?oc=5",
-          "src": "Shacknews"
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObW9HLWdjQnZNZ3JKVXZ2c2xNcWNjSnFmNlNObGQtX3AtZE9uRHpwM3dZdzg2bVJEMU00UDhTblFKTWFTRWoxeHQyaXRWSkU0OC1Gb050YmtRbDlCQV9id3ptS01URkZRY2FMTHN3bm5Ec0ExNW9aMTZfOWtERTZxUXFsU2N6OVk?oc=5",
+          "src": "Movies Games and Tech"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Alex Eala raises bar for Philippine tennis with historic 2026 season",
-          "s": "The past year has seen Alex Eala earn her place among the world's best tennis players. What will 2027 hold?",
-          "u": "https://www.espn.com/espn/story/_/id/50815859/philippine-sports-year-review-alex-eala-2026",
-          "src": "www.espn.com - TENNIS"
-        },
-        {
-          "t": "Stefanos Tsitsipas determined to stop being an 'underdog' in 2027",
+          "t": "Tennis nomad Matthew Dellavedova turns incredible 2026 grind into Australian Open WC",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdkhmTFExajdUQVJWZ2Rnc000V0pWc1JCckVlT3c1WUs4ZWRUazRMbTFBNXdhSWlBRWxiMVN5T1c4TnV1MmlCOWtmYnF3Z0k3YmRpdzRub2FEVU1pU2l1N3NLZUNIRWlsblhCdll3S1E4STdJYTNZcmdsZ0FQZHJ3R2Jwc0xfclpjdHBlUFdDVVdVbmd6MW9sTXdtRklpSkRjbmhsUUpZeElTUGJHVnJTTjdBdVVaZW9qQzVjZS1ZM1Fma1k?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZGg0bHJtam1XRk1Yd21icWFBLWZJMkxvaWNkQTlWWDBPR3RXTEV4cDl0dGNDUDd3WEJ3WDBlOGMySkpfWTdweGxzZ01ZZ01DWnlyaFlQMm55VjJEYmhIaUVNcjFHQjNNT2ZkZVE4QkVhcEUySEpZNXlSWThPb2tBdk1MVGNBOF9xazg1cThYa25EUlAyZEZHX3Q4UTY0UEptN0s0eERkNGhZbGhsZUtxZW12VjRGcFJDeHBvWGRJZUdJbU9wbGdidFhfWHEtY2t5RXhYdC1tQk1sMXlMR0Rz?oc=5",
           "src": "Tennis World USA"
         },
         {
-          "t": "Entry List Open Australia 2027",
+          "t": "Every player Rafael Nadal beat en route to winning his first ATP title in 2004 and where they are now",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV1Q5LVREanl3U0JPdHl6U2FUUjhyOTR2Yl9BNm9iQlRqOWY0aWk3NUY5LWNFb1luY0dzSlUwUHgtd2lsX3pQQUN0QUJscjhmOGl4bFM1S29wV2F3REFaODVuN3M?oc=5",
-          "src": "Canal Tenis"
+          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakcwbW94TzNQRUNPWVJ2MElvSHZ2S0FhUGFsMnItMmItUV9vUVNZbG0yeXNuWGNwUEdkZHV5dmlVanNTSVpYWTBOSWstOGxPRHRKci1IbjBlZElITnNGajJKcnVJaFJ6ZTEwQU1PbC10aXhnWk9ZNEsyTUx6S0lTWHIxcjNJN2x2amNiTl9vaUFsb3J4cmlvOE42QU5kRjIyY29jeVlDYlNJMzd2alpBYmJYMlFyRlVmWmNnMWFEeUVUcTg?oc=5",
+          "src": "Tennishead"
+        },
+        {
+          "t": "Medvedev wants Djokovic rematch at Six Kings Slam: 'Matches always entertaining'",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkV2SlJoU09VZTZWbE9oMDlvbzh1bjRiUURwVmhWc0hhSlJyeW9DTjJKZ1pFRXNGUjYzMDlEaWZLcnpqQ2loX1FiWGUwdk5HVTBlenhyT0kyVDZ5ZzYwMzB4MGNSQUtkV0FaQTE2eFg5RjduYWRKUXoyMTM1WHByRlpzRURSdE9TcWVFekM5N1VYUQ?oc=5",
+          "src": "TennisTemple"
         }
       ]
     }
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "In computing, what does 'GPU' stand for?",
+    "q": "Who is often called the first computer programmer?",
     "o": [
-      "General processing unit",
-      "Graphics processing unit",
-      "Global power unit",
-      "Graphical program utility"
+      "Grace Hopper",
+      "Ada Lovelace",
+      "Alan Turing",
+      "Charles Babbage"
     ],
     "a": 1,
-    "x": "GPUs were built for graphics, and now power most AI training."
+    "x": "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in 1843."
   },
-  "fact": "Claude Shannon estimated there are about 10^120 possible chess games, far more than atoms in the observable universe."
+  "fact": "Guillermo Vilas won four Grand Slam singles titles, including both the French Open and US Open in 1977."
 }
