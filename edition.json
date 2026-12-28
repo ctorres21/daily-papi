@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
-  "issue": 11,
+  "date": "2026-12-28",
+  "issue": 12,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "s": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-    "u": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "t": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+    "s": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+    "u": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
-          "s": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
-          "u": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+          "t": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
+          "s": "The flight-tracking service FlightAware reported more than 800 cancellations and more than 1,100 delays in the U.S. on Monday.",
+          "u": "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "The price of oil and gas saw wild fluctuations in 2026",
-          "s": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
-          "u": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+          "t": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+          "s": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+          "u": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,21 +32,21 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-          "s": "Feared China crackdown on rare earths could slow chip production globally.",
-          "u": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "t": "2026 was the year that AI changed security forever",
+          "s": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
           "src": "AI - Ars Technica"
         },
         {
-          "t": "Jensen Huang and the dark side of the founder myth",
-          "s": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "s": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
           "src": "AI | The Verge"
         },
         {
-          "t": "Tiny trackers are unlocking the lives of insects",
-          "s": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern…",
-          "u": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+          "t": "This invisible light could make indoor air safer",
+          "s": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
+          "u": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
           "src": "MIT Technology Review"
         }
       ]
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Latino immigrants in US: ‘They want you to sign self-deportation’",
-          "s": "US authorities enforce ‘psychological, economic, and social’ hardship to force people to leave, COPAL head Francisco Segovia warns La entrada Latino immigrants in US: ‘They want you to sign self-deportation’ se publicó primero en…",
-          "u": "https://buenosairesherald.com/world/latino-immigrants-in-us-they-want-you-to-sign-self-deportation",
+          "t": "Argentina formally backs Trump after US strike on Cuba",
+          "s": "The foreign ministry said it’s willing to ‘collaborate’ so that Cuba ‘can live in democracy’ but stressed the need to preserve peace La entrada Argentina formally backs Trump after US strike on Cuba se publicó primero en Buenos…",
+          "u": "https://buenosairesherald.com/politics/argentina-formally-backs-trump-after-us-strike-on-cuba",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Psychiatrist convicted over Maradona death calls ruling ‘totally unjust’",
-          "s": "Agustina Cosachov criticises verdict sentencing her to nine years in prison and warns of the possible consequences for the practice of medicine. Leer más",
-          "u": "https://www.batimes.com.ar/news/argentina/psychiatrist-convicted-over-maradona-death-calls-ruling-totally-unjust.phtml",
+          "t": "Milei heads to Trump's residence in Floria after backing US military strikes on Cuba",
+          "s": "President Javier Milei will travel to the United States tonight to attend a dinner on Tuesday with Shield of the Americas nations at Trump's Mar-a-Lago resort in Florida. Leer más",
+          "u": "https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Burnham's Christmas message: Falklands 'will remain British for as long as you wish'",
-          "s": "British Prime Minister Andy Burnham used his Christmas message to the Falklands to reaffirm the UK's commitment to the Islanders' right to self-determination.",
-          "u": "https://en.mercopress.com/2026/12/26/burnham-s-christmas-message-falklands-will-remain-british-for-as-long-as-you-wish?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "More than 300 trucks wait to cross from Argentina to Paraguay as floods shut border post",
+          "s": "More than 300 trucks were waiting on December 27 to enter Paraguay from the Argentine city of Posadas, in a line stretching around eight kilometres. The delays stem from the closure, since December 21, of the Clorinda–Puerto…",
+          "u": "https://en.mercopress.com/2026/12/28/more-than-300-trucks-wait-to-cross-from-argentina-to-paraguay-as-floods-shut-border-post?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Best of 2026: 'It's Almost Like a Religion' - the Incredible Journey to Document Nintendo's History in Brazil",
-          "s": "Pablo Miyazawa shares the story behind his book, \"Nintendistas\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those…",
-          "u": "https://www.timeextension.com/features/best-of-2026-its-almost-like-a-religion-the-incredible-journey-to-document-nintendos-history-in-brazil",
+          "t": "Best of 2026: The Making of Starflight - 'Don't Let Me Die Until This Game Is Out' - An Oral History Of The Trailblazing Space Sandbox Sim",
+          "s": "\"I borrowed $5,000 from a friend so I could survive\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features…",
+          "u": "https://www.timeextension.com/features/best-of-2026-the-making-of-starflight-dont-let-me-die-until-this-game-is-out-an-oral-history-of-the-trailblazing-space-sandbox-sim",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game",
-          "s": "Midna the Hollower. In 2026, we celebrated Zelda 's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct , the Ocarina of Time remake, the odd movie update and some…",
-          "u": "https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game",
+          "t": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
+          "s": "Just below the surface. The sheer number of games releasing in 2026 made it harder than ever to keep up with the good stuff, even if you only play a specific type of game. With so much quality, even games that might have been…",
+          "u": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Review: Zelda Ocarina of Time (Switch 2)",
+          "t": "Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObW9HLWdjQnZNZ3JKVXZ2c2xNcWNjSnFmNlNObGQtX3AtZE9uRHpwM3dZdzg2bVJEMU00UDhTblFKTWFTRWoxeHQyaXRWSkU0OC1Gb050YmtRbDlCQV9id3ptS01URkZRY2FMTHN3bm5Ec0ExNW9aMTZfOWtERTZxUXFsU2N6OVk?oc=5",
-          "src": "Movies Games and Tech"
+          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVBDUzRRV3lYUlVycGdfb0JuMXk1bEFFcngyTzBPNkZFVVA1OTBLM01NalhHU3BQOGNoSUp2ZG5xcFYxWFY0Q3VDNFZfUEVkWXlyMi05emdMV3N5NmpQa29kYUswU29EWHVqdEtEa3NfOE5mby1mUVdMLVllQ1pTTWFsRWxkb21WMHpsaGkxdUx1ZEdvdjRCV0RFVQ?oc=5",
+          "src": "ComicBook.com"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Tennis nomad Matthew Dellavedova turns incredible 2026 grind into Australian Open WC",
+          "t": "Lorenzo Musetti Beats Carlos Alcaraz for First Time in Four Years As Experts Reveal What Cost the Spaniard in Riyadh",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZGg0bHJtam1XRk1Yd21icWFBLWZJMkxvaWNkQTlWWDBPR3RXTEV4cDl0dGNDUDd3WEJ3WDBlOGMySkpfWTdweGxzZ01ZZ01DWnlyaFlQMm55VjJEYmhIaUVNcjFHQjNNT2ZkZVE4QkVhcEUySEpZNXlSWThPb2tBdk1MVGNBOF9xazg1cThYa25EUlAyZEZHX3Q4UTY0UEptN0s0eERkNGhZbGhsZUtxZW12VjRGcFJDeHBvWGRJZUdJbU9wbGdidFhfWHEtY2t5RXhYdC1tQk1sMXlMR0Rz?oc=5",
-          "src": "Tennis World USA"
+          "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWDZIZXE5d0R3bDZNVUhiSWFnUzJxNVY4R2laMkVCSEhtMnVBaDFiUEJDM2lKS1JHZGdySFVaM1B4VGNkcUdmN1QycThLQzBXTnotSXNybE1WNHlZTmhlN0owRWhKOXl2MFRKNnlhYXJIenhPZ1ZpRVZBQW4xdW45STlYdFhiX0h4UFpjYXBQbXphRnlDa1RBZWMyd1ZsSUxpdWdsbTNETUVabXV5aFBqUEgwelNVSG55VUFZYi0tM25aWnRrVkNha01Sb3lSdUdYU1hMd1FCNk5IU0RtSDJrUzg0Qm92NjBKaWN6Y0JuangzWDFCNkE?oc=5",
+          "src": "EssentiallySports"
         },
         {
-          "t": "Every player Rafael Nadal beat en route to winning his first ATP title in 2004 and where they are now",
+          "t": "Entry List Open Australia 2027",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakcwbW94TzNQRUNPWVJ2MElvSHZ2S0FhUGFsMnItMmItUV9vUVNZbG0yeXNuWGNwUEdkZHV5dmlVanNTSVpYWTBOSWstOGxPRHRKci1IbjBlZElITnNGajJKcnVJaFJ6ZTEwQU1PbC10aXhnWk9ZNEsyTUx6S0lTWHIxcjNJN2x2amNiTl9vaUFsb3J4cmlvOE42QU5kRjIyY29jeVlDYlNJMzd2alpBYmJYMlFyRlVmWmNnMWFEeUVUcTg?oc=5",
-          "src": "Tennishead"
+          "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV1Q5LVREanl3U0JPdHl6U2FUUjhyOTR2Yl9BNm9iQlRqOWY0aWk3NUY5LWNFb1luY0dzSlUwUHgtd2lsX3pQQUN0QUJscjhmOGl4bFM1S29wV2F3REFaODVuN3M?oc=5",
+          "src": "Canal Tenis"
         },
         {
-          "t": "Medvedev wants Djokovic rematch at Six Kings Slam: 'Matches always entertaining'",
+          "t": "No break point conceded and still in dazzling form: Musetti beats Alcaraz and reaches the Six Kings Slam final",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkV2SlJoU09VZTZWbE9oMDlvbzh1bjRiUURwVmhWc0hhSlJyeW9DTjJKZ1pFRXNGUjYzMDlEaWZLcnpqQ2loX1FiWGUwdk5HVTBlenhyT0kyVDZ5ZzYwMzB4MGNSQUtkV0FaQTE2eFg5RjduYWRKUXoyMTM1WHByRlpzRURSdE9TcWVFekM5N1VYUQ?oc=5",
-          "src": "TennisTemple"
+          "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVE2Y0Z2cHlLUUF3SUlJYm9Ya3hXWWpzakkxU19tZWY5MWxJOFpZeUJvdHlTblJEZDdEeXVOQnZGTXY3b0dMeGJFUU1CdVF1VVBPbGUwbkpyY1hjNTdJbjhxSFk3Z3FBTkRwSXR1dDRpaFVRdzNHQlBCNkdoendWOGJtcU1NVnMxRm5XN3Vobm9fLUhqdEdMSHFBSjlsWkFZNm1iOEpEV1lBYTJQcUl0UmhkSEMwQjZjQjdVaU9xQVBrNHR1UXN0Mg?oc=5",
+          "src": "Tennis Majors"
         }
       ]
     }
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Consumers are mad as hell and aren't going to take it anymore (Encore)",
+      "ep": "Why Pokémon cards are growing faster than your retirement account (Encore)",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/24/nx-s1-6081630/consumers-are-mad-as-hell-and-arent-going-to-take-it-anymore-encore"
+      "u": "https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "Who is often called the first computer programmer?",
+    "q": "What does the 'S&P' in S&P 500 stand for?",
     "o": [
-      "Grace Hopper",
-      "Ada Lovelace",
-      "Alan Turing",
-      "Charles Babbage"
+      "Stocks & Prices",
+      "Standard & Poor's",
+      "Securities & Portfolios",
+      "Sales & Profits"
     ],
     "a": 1,
-    "x": "Ada Lovelace wrote an algorithm for Babbage's Analytical Engine in 1843."
+    "x": "The index is run by S&P Dow Jones Indices, named for Standard & Poor's."
   },
-  "fact": "Guillermo Vilas won four Grand Slam singles titles, including both the French Open and US Open in 1977."
+  "fact": "Pi has been calculated to more than 100 trillion digits."
 }
