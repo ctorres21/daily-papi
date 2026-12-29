@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
-  "issue": 12,
+  "date": "2026-12-29",
+  "issue": 13,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-    "s": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
-    "u": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+    "t": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+    "s": "“I have a $700,000 investment account.”",
+    "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
-          "s": "The flight-tracking service FlightAware reported more than 800 cancellations and more than 1,100 delays in the U.S. on Monday.",
-          "u": "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
+          "t": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+          "s": "Follow along as CNBC highlights the biggest moves of the day.",
+          "u": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
-          "s": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
-          "u": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+          "t": "A look at the U.S. economy in 2026",
+          "s": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
+          "u": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,22 +32,22 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "2026 was the year that AI changed security forever",
-          "s": "The good, the bad, and the hype of AI's role in today's security regimens.",
-          "u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "src": "AI - Ars Technica"
-        },
-        {
-          "t": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-          "s": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "t": "PlayStation has been training AI on your personal data for months",
+          "s": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
+          "u": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
           "src": "AI | The Verge"
         },
         {
-          "t": "This invisible light could make indoor air safer",
-          "s": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new…",
-          "u": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+          "t": "How will we know when we’ve found life beyond Earth?",
+          "s": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot…",
+          "u": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
           "src": "MIT Technology Review"
+        },
+        {
+          "t": "AI CEOs to testify before Congress in February",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmFCU25jeXZ4UmFOM1Nmb2tsZEVFcjlXT0pwaFdMcExEMWxnWkZLLTFnWm5CRk9mR1N6ZnpQbFQ3RUc4UjJkenZ4SVo5a0k1NXVJcEZpVWNYXzljSjd0NE5jaW1nd1VEOVI1Q2U5ZDlldkJUX2pBT3pFVXhKVmllVVJR?oc=5",
+          "src": "CBS News"
         }
       ]
     },
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Argentina formally backs Trump after US strike on Cuba",
-          "s": "The foreign ministry said it’s willing to ‘collaborate’ so that Cuba ‘can live in democracy’ but stressed the need to preserve peace La entrada Argentina formally backs Trump after US strike on Cuba se publicó primero en Buenos…",
-          "u": "https://buenosairesherald.com/politics/argentina-formally-backs-trump-after-us-strike-on-cuba",
+          "t": "Over 20,000 people evacuated in massive floods in six provinces",
+          "s": "Argentina’s northeast has been severely affected by the rise of the Paraná, Paraguay and Iguazú rivers La entrada Over 20,000 people evacuated in massive floods in six provinces se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/society/over-20000-people-evacuated-in-massive-floods-in-six-provinces",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Milei heads to Trump's residence in Floria after backing US military strikes on Cuba",
-          "s": "President Javier Milei will travel to the United States tonight to attend a dinner on Tuesday with Shield of the Americas nations at Trump's Mar-a-Lago resort in Florida. Leer más",
-          "u": "https://www.batimes.com.ar/news/world/milei-heads-to-trumps-residence-in-floria-after-backing-us-military-strikes-on-cuba.phtml",
+          "t": "US aircraft remain near Cuba after Trump attack",
+          "s": "UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más",
+          "u": "https://www.batimes.com.ar/news/world/us-aircraft-remain-near-cuba-after-trump-attack.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "More than 300 trucks wait to cross from Argentina to Paraguay as floods shut border post",
-          "s": "More than 300 trucks were waiting on December 27 to enter Paraguay from the Argentine city of Posadas, in a line stretching around eight kilometres. The delays stem from the closure, since December 21, of the Clorinda–Puerto…",
-          "u": "https://en.mercopress.com/2026/12/28/more-than-300-trucks-wait-to-cross-from-argentina-to-paraguay-as-floods-shut-border-post?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "FIDC says Punta Arenas shipping route is private and unrelated to Sea Lion",
+          "s": "The Falkland Islands Development Corporation (FIDC) has said the planned shipping route between Punta Arenas and the Falklands is a private commercial operation with \"no connection or association\" with the Sea Lion oil project…",
+          "u": "https://en.mercopress.com/2026/12/29/fidc-says-punta-arenas-shipping-route-is-private-and-unrelated-to-sea-lion?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Best of 2026: The Making of Starflight - 'Don't Let Me Die Until This Game Is Out' - An Oral History Of The Trailblazing Space Sandbox Sim",
-          "s": "\"I borrowed $5,000 from a friend so I could survive\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features…",
-          "u": "https://www.timeextension.com/features/best-of-2026-the-making-of-starflight-dont-let-me-die-until-this-game-is-out-an-oral-history-of-the-trailblazing-space-sandbox-sim",
+          "t": "AYANEO's Delayed Pocket PLAY Gaming Phone Returns to Kickstarter January 2027",
+          "s": "Model of questionable existence not included. It's been some months since we last reported on AYANEO's new gaming phone, dubbed Pocket PLAY . Well, following a season or two of radio silence, the manufacturer has finally offered a…",
+          "u": "https://www.timeextension.com/news/2026/12/ayaneos-delayed-pocket-play-gaming-phone-returns-to-kickstarter-january-2027",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Feature: The Best Hidden Gems & Underrated Switch 1 & 2 Games Of 2026",
-          "s": "Just below the surface. The sheer number of games releasing in 2026 made it harder than ever to keep up with the good stuff, even if you only play a specific type of game. With so much quality, even games that might have been…",
-          "u": "https://www.nintendolife.com/features/the-best-hidden-gems-and-underrated-switch-1-and-2-games-of-2026",
+          "t": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
+          "s": "From Conkledurr to Pawmo. You can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the scene, or…",
+          "u": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Zelda Boss Teases How the Next Game in the Series Will Be Better Than Ocarina of Time Remake",
+          "t": "The Ocarina of Time Remake Made Me Fall in Love With Zelda All Over Again",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVBDUzRRV3lYUlVycGdfb0JuMXk1bEFFcngyTzBPNkZFVVA1OTBLM01NalhHU3BQOGNoSUp2ZG5xcFYxWFY0Q3VDNFZfUEVkWXlyMi05emdMV3N5NmpQa29kYUswU29EWHVqdEtEa3NfOE5mby1mUVdMLVllQ1pTTWFsRWxkb21WMHpsaGkxdUx1ZEdvdjRCV0RFVQ?oc=5",
-          "src": "ComicBook.com"
+          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0NWNG9zUENUZDFyNXNlMVMxZF83czRkSXV0dVgzLVg0QTVoWUctci1Mb28tSWFIMG9oLS1COEZFQUJtYlZLbXZ6VGlIRy1iSlkwMzk3SHl5b1RHNExmVnFiQ0FnV2hEOWxqTmIxRncwRUtvZDAyaTY2OHA5Z0s0TGsxa1ZZZw?oc=5",
+          "src": "Final Weapon"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Lorenzo Musetti Beats Carlos Alcaraz for First Time in Four Years As Experts Reveal What Cost the Spaniard in Riyadh",
+          "t": "How Zverev can strengthen World No. 1 grip; Where do Sinner & Alcaraz stand?",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWDZIZXE5d0R3bDZNVUhiSWFnUzJxNVY4R2laMkVCSEhtMnVBaDFiUEJDM2lKS1JHZGdySFVaM1B4VGNkcUdmN1QycThLQzBXTnotSXNybE1WNHlZTmhlN0owRWhKOXl2MFRKNnlhYXJIenhPZ1ZpRVZBQW4xdW45STlYdFhiX0h4UFpjYXBQbXphRnlDa1RBZWMyd1ZsSUxpdWdsbTNETUVabXV5aFBqUEgwelNVSG55VUFZYi0tM25aWnRrVkNha01Sb3lSdUdYU1hMd1FCNk5IU0RtSDJrUzg0Qm92NjBKaWN6Y0JuangzWDFCNkE?oc=5",
-          "src": "EssentiallySports"
+          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckV5N2JXb2Z5LTlvMmdhMTF1b3BmWjluN2pHU0lfX1BCTlJubE5KLXAwVTUtWFYyMzdjd3pTd01UMmVnSm5nM1FKaFJjbzlrN1d3Y1NTRllZRm5oSndiOE9PYVUtTWx6RTZVNWdaa3BDT1F0ZDRuUEJYU09WM1F3ZEFpb2p0YW8?oc=5",
+          "src": "ATP Tour"
         },
         {
-          "t": "Entry List Open Australia 2027",
+          "t": "Watch Arthur Fery hit the surf in Australia ahead of the United Cup",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnV1Q5LVREanl3U0JPdHl6U2FUUjhyOTR2Yl9BNm9iQlRqOWY0aWk3NUY5LWNFb1luY0dzSlUwUHgtd2lsX3pQQUN0QUJscjhmOGl4bFM1S29wV2F3REFaODVuN3M?oc=5",
-          "src": "Canal Tenis"
+          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUdORXRCOUxEWXZxb0N6RERRQ2VyN1NGVXZtRjNDcTZld28zWEpaOE1nSUYybF9BR3FqWGdfMnRDSnFSclhXTXcwUGRkVDVHeXotcURHek0tVHhsRzdUeEp6NVFMMFU3Z0tVTHZKd3gtR3JWTUFyMWNwMzhsYll2NmFCcU1GZlVpdFVIYlBJYmtJZHdtWUs0TnlXVm1pcXhQOEhHeGJXdVpaRmp1dEFKUg?oc=5",
+          "src": "Sky Sports"
         },
         {
-          "t": "No break point conceded and still in dazzling form: Musetti beats Alcaraz and reaches the Six Kings Slam final",
+          "t": "Novak Djokovic and Lorenzo Musetti's head-to-head record ahead of $6 million Six Kings Slam final",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWVE2Y0Z2cHlLUUF3SUlJYm9Ya3hXWWpzakkxU19tZWY5MWxJOFpZeUJvdHlTblJEZDdEeXVOQnZGTXY3b0dMeGJFUU1CdVF1VVBPbGUwbkpyY1hjNTdJbjhxSFk3Z3FBTkRwSXR1dDRpaFVRdzNHQlBCNkdoendWOGJtcU1NVnMxRm5XN3Vobm9fLUhqdEdMSHFBSjlsWkFZNm1iOEpEV1lBYTJQcUl0UmhkSEMwQjZjQjdVaU9xQVBrNHR1UXN0Mg?oc=5",
-          "src": "Tennis Majors"
+          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEdGeW82dEFYMGN0QmptelRyMHdCanBWT2JScUxNWmVqX2w2U2dCOHNnb1FuaHlyZk81S3Q5QWV3WExDeUd3OEhsT3FhcUJQWkNucndMTWdjLVZxSEFiLXBOTHNWRWdPemw4eTY1TTlSdXJRZmFKLW9FUHV6Nkx5N2poVkZRZWx6c3RIY2NxR2YyV0h2c2VQLUNvU2x1Mm5JVmlienhNbm4xTXlfbnJuWnh0UE9OUmZtd2FIaEhhUk15Ums?oc=5",
+          "src": "Tennishead"
         }
       ]
     }
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Why Pokémon cards are growing faster than your retirement account (Encore)",
+      "ep": "Why are fewer Americans working the night shift? (Encore)",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore"
+      "u": "https://www.npr.org/2026/12/29/nx-s1-6081541/why-are-fewer-americans-working-the-night-shift-encore"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "What does the 'S&P' in S&P 500 stand for?",
+    "q": "What is the only even prime number?",
     "o": [
-      "Stocks & Prices",
-      "Standard & Poor's",
-      "Securities & Portfolios",
-      "Sales & Profits"
+      "0",
+      "2",
+      "4",
+      "There isn't one"
     ],
     "a": 1,
-    "x": "The index is run by S&P Dow Jones Indices, named for Standard & Poor's."
+    "x": "Every other even number is divisible by 2."
   },
-  "fact": "Pi has been calculated to more than 100 trillion digits."
+  "fact": "Super Mario Bros. (1985) sold over 40 million copies."
 }
