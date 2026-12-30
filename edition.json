@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
-  "issue": 13,
+  "date": "2026-12-30",
+  "issue": 14,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-    "s": "“I have a $700,000 investment account.”",
-    "u": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "s": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+          "t": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
           "s": "Follow along as CNBC highlights the biggest moves of the day.",
-          "u": "https://www.cnbc.com/2026/12/29/stocks-moving-the-most-today-live-updates.html",
+          "u": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "A look at the U.S. economy in 2026",
-          "s": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
-          "u": "https://www.npr.org/2026/12/28/nx-s1-6088814/a-look-at-the-u-s-economy-in-2026",
+          "t": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+          "s": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+          "u": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,22 +32,22 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "PlayStation has been training AI on your personal data for months",
-          "s": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to…",
-          "u": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "t": "2026 was the year that AI changed security forever",
+          "s": "The good, the bad, and the hype of AI's role in today's security regimens.",
+          "u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "src": "AI - Ars Technica"
+        },
+        {
+          "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "s": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker…",
+          "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
           "src": "AI | The Verge"
         },
         {
-          "t": "How will we know when we’ve found life beyond Earth?",
-          "s": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot…",
-          "u": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "t": "Job titles of the future: Neural implant trainer",
+          "s": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier…",
+          "u": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
           "src": "MIT Technology Review"
-        },
-        {
-          "t": "AI CEOs to testify before Congress in February",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUmFCU25jeXZ4UmFOM1Nmb2tsZEVFcjlXT0pwaFdMcExEMWxnWkZLLTFnWm5CRk9mR1N6ZnpQbFQ3RUc4UjJkenZ4SVo5a0k1NXVJcEZpVWNYXzljSjd0NE5jaW1nd1VEOVI1Q2U5ZDlldkJUX2pBT3pFVXhKVmllVVJR?oc=5",
-          "src": "CBS News"
         }
       ]
     },
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Over 20,000 people evacuated in massive floods in six provinces",
-          "s": "Argentina’s northeast has been severely affected by the rise of the Paraná, Paraguay and Iguazú rivers La entrada Over 20,000 people evacuated in massive floods in six provinces se publicó primero en Buenos Aires Herald .",
-          "u": "https://buenosairesherald.com/society/over-20000-people-evacuated-in-massive-floods-in-six-provinces",
+          "t": "Argentina sides with Washington over Cuba at the UN",
+          "s": "The country recalled Havana's support for Argentine guerrilla groups, while the US attack was condemned by the Security Council La entrada Argentina sides with Washington over Cuba at the UN se publicó primero en Buenos Aires…",
+          "u": "https://buenosairesherald.com/world/argentina-sides-with-washington-over-cuba-at-the-un",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "US aircraft remain near Cuba after Trump attack",
-          "s": "UN Security Council will hold an emergency meeting Tuesday at the request of Russia and China, after several countries condemned first direct military attack on Cuba since 1961. Leer más",
-          "u": "https://www.batimes.com.ar/news/world/us-aircraft-remain-near-cuba-after-trump-attack.phtml",
+          "t": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
+          "s": "Citizenship by investment initiative aims to establish a “simple, transparent and easily auditable scheme” that guarantees the National State an “immediate and definitive” inflow of funds, says Milei government. Leer más",
+          "u": "https://www.batimes.com.ar/news/economy/milei-administration-raises-argentina-investment-threshold-for-citizenship-to-us500000.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "FIDC says Punta Arenas shipping route is private and unrelated to Sea Lion",
-          "s": "The Falkland Islands Development Corporation (FIDC) has said the planned shipping route between Punta Arenas and the Falklands is a private commercial operation with \"no connection or association\" with the Sea Lion oil project…",
-          "u": "https://en.mercopress.com/2026/12/29/fidc-says-punta-arenas-shipping-route-is-private-and-unrelated-to-sea-lion?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Milei backs Cuba strike at Shield of the Americas dinner with Trump",
+          "s": "Argentine President Javier Milei on Tuesday gave his \"firmest support\" to the US air strike on Havana, during the Shield of the Americas dinner hosted by Donald Trump at his Mar-a-Lago residence in Florida.",
+          "u": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "AYANEO's Delayed Pocket PLAY Gaming Phone Returns to Kickstarter January 2027",
-          "s": "Model of questionable existence not included. It's been some months since we last reported on AYANEO's new gaming phone, dubbed Pocket PLAY . Well, following a season or two of radio silence, the manufacturer has finally offered a…",
-          "u": "https://www.timeextension.com/news/2026/12/ayaneos-delayed-pocket-play-gaming-phone-returns-to-kickstarter-january-2027",
+          "t": "Best of 2026: 'One Person Even Shouted That We Were Nazis' - Dizzy Co-Creator Philip Oliver on the Cost of Embracing Generative AI",
+          "s": "\"I haven't got a problem with the view I have\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!…",
+          "u": "https://www.timeextension.com/features/best-of-2026-one-person-even-shouted-that-we-were-nazis-dizzy-co-creator-philip-oliver-on-the-cost-of-embracing-generative-ai",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Feature: Love Thy Timburr, Or How I Learned To Love All Pokémon In Pokopia",
-          "s": "From Conkledurr to Pawmo. You can probably judge a person by asking what their favourite Pokémon are. I could wax lyrical about Dragapult's cute chunky tail, or how Salazzle dazzled when she first crawled onto the scene, or…",
-          "u": "https://www.nintendolife.com/features/love-thy-timburr-or-how-i-learned-to-love-all-pokemon-in-pokopia",
+          "t": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
+          "s": "An Olney new year. Wellm, well, well, wouldn't you know it — we're back for part two as our lovely video team talk about their favourite Switch 1 & 2 games of 2026. Yesterday, we caught up with Mai's top five, and now it's Alex's…",
+          "u": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "The Ocarina of Time Remake Made Me Fall in Love With Zelda All Over Again",
+          "t": "The Zelda Movie Confirms It's Quietly a Dark Ocarina of Time Remake",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV0NWNG9zUENUZDFyNXNlMVMxZF83czRkSXV0dVgzLVg0QTVoWUctci1Mb28tSWFIMG9oLS1COEZFQUJtYlZLbXZ6VGlIRy1iSlkwMzk3SHl5b1RHNExmVnFiQ0FnV2hEOWxqTmIxRncwRUtvZDAyaTY2OHA5Z0s0TGsxa1ZZZw?oc=5",
-          "src": "Final Weapon"
+          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tTFA5SzZXQ3lvT0NqTFZxRVg5Y0plMDBNcXJoRjJEOG1kbFpMM3V4c0MyNXpZRzRXMVFjN2RtRlh2VmpGTmtHN3BCU1kwMGNWVmJ2bGt4Zlo4dHA1WEI4M0FfaDBSYWQ2ZTkzek1JWkdFZjlNLTVBa0VFY3ZHdw?oc=5",
+          "src": "Comic Book Resources"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "How Zverev can strengthen World No. 1 grip; Where do Sinner & Alcaraz stand?",
+          "t": "Why I believe Ben Shelton will win the 2027 United Cup MVP Award",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOckV5N2JXb2Z5LTlvMmdhMTF1b3BmWjluN2pHU0lfX1BCTlJubE5KLXAwVTUtWFYyMzdjd3pTd01UMmVnSm5nM1FKaFJjbzlrN1d3Y1NTRllZRm5oSndiOE9PYVUtTWx6RTZVNWdaa3BDT1F0ZDRuUEJYU09WM1F3ZEFpb2p0YW8?oc=5",
-          "src": "ATP Tour"
-        },
-        {
-          "t": "Watch Arthur Fery hit the surf in Australia ahead of the United Cup",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRUdORXRCOUxEWXZxb0N6RERRQ2VyN1NGVXZtRjNDcTZld28zWEpaOE1nSUYybF9BR3FqWGdfMnRDSnFSclhXTXcwUGRkVDVHeXotcURHek0tVHhsRzdUeEp6NVFMMFU3Z0tVTHZKd3gtR3JWTUFyMWNwMzhsYll2NmFCcU1GZlVpdFVIYlBJYmtJZHdtWUs0TnlXVm1pcXhQOEhHeGJXdVpaRmp1dEFKUg?oc=5",
-          "src": "Sky Sports"
-        },
-        {
-          "t": "Novak Djokovic and Lorenzo Musetti's head-to-head record ahead of $6 million Six Kings Slam final",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZEdGeW82dEFYMGN0QmptelRyMHdCanBWT2JScUxNWmVqX2w2U2dCOHNnb1FuaHlyZk81S3Q5QWV3WExDeUd3OEhsT3FhcUJQWkNucndMTWdjLVZxSEFiLXBOTHNWRWdPemw4eTY1TTlSdXJRZmFKLW9FUHV6Nkx5N2poVkZRZWx6c3RIY2NxR2YyV0h2c2VQLUNvU2x1Mm5JVmlienhNbm4xTXlfbnJuWnh0UE9OUmZtd2FIaEhhUk15Ums?oc=5",
+          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzVpTW1Cc2VOc0RtNjcya3J2QklZNDRYZmpIYTVDOXJXNHlaMHdnSS1Pd25TbC1mNWlDcU1sLXN0R0JWWUZURzR4WmNLVGVCWmQ2cWVvRzBmaVhQUWZjOHVueWFHSVRrUVNOeDM3aGY2bEhBZmxEWkV4T3lzZVNaWmhVbGdWcEYzeXhZRTFfS3lRZw?oc=5",
           "src": "Tennishead"
+        },
+        {
+          "t": "Argentina to Host Three International Tennis Events at Club Náutico Hacoaj in January 2027",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qLWRtb2hyUDlOODR5b1pXQVFLX1Bxb3FmX1lXX1lMcUoxaWw4Y3RKZEM3amxORDZ5NDhmeEdUcWd4NXZrdE1lM2ZQSG9qdlk?oc=5",
+          "src": "懂球帝"
+        },
+        {
+          "t": "Six breakout tennis stars to watch in 2027 - from WTA's Roger Federer to Rafael Nadal protege and big British hope",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ0IzSDY4bDVwYndWNERTakswbzVjZzRMM1RpOHpndTFnVVRmMU5DUnEyYUVGUElmWFdoZm4yYnlSWmR5amkyVmVCX3RZczZjRXFEemp1R0FVa2RMVTNyd25PcmZlRWhlUWZXYUdsNXd0Rm80a0JpQkdYX28tRXNuaEU1aDVoVlJrekFqamFYdDB0ZFdzRThza09KUnRwYTBaSWVZOWpoV1dGYktDbUhYRkdfdmtvRGpqU1VQei1QSWhYcTRlOGFHbUlWbVlqLWgxV2Z2SnU4YzZmQQ?oc=5",
+          "src": "TNT Sports"
         }
       ]
     }
@@ -128,16 +128,16 @@
     {
       "show": "Planet Money",
       "by": "NPR",
-      "ep": "The most economic holiday movie (Classic)",
+      "ep": "The Rest of the Story, 2026",
       "why": "Economics told as stories, in about 25 minutes.",
-      "u": "https://www.npr.org/2026/12/25/nx-s1-6090506/wonderful-life-bank-run-movie-club"
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6095514/dan-ariely-epstein-ken-jouppi-supreme-court-helium-shortage"
     },
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Why are fewer Americans working the night shift? (Encore)",
+      "ep": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/29/nx-s1-6081541/why-are-fewer-americans-working-the-night-shift-encore"
+      "u": "https://www.npr.org/2026/12/30/nx-s1-6081334/can-you-trust-youre-getting-the-same-grocery-prices-as-someone-else-encore"
     },
     {
       "show": "Hard Fork",
@@ -149,21 +149,21 @@
     {
       "show": "Freakonomics Radio",
       "by": "Freakonomics",
-      "ep": "How Handel Got His Mojo Back (Update)",
+      "ep": "“We’ve Got to Figure Out How to Live Together”",
       "why": "The hidden side of everything, from an economist's angle.",
       "u": "https://freakonomics.com"
     }
   ],
   "trivia": {
-    "q": "What is the only even prime number?",
+    "q": "Which company created Pac-Man in 1980?",
     "o": [
-      "0",
-      "2",
-      "4",
-      "There isn't one"
+      "Atari",
+      "Sega",
+      "Namco",
+      "Nintendo"
     ],
-    "a": 1,
-    "x": "Every other even number is divisible by 2."
+    "a": 2,
+    "x": "Pac-Man was designed by Toru Iwatani at Namco."
   },
-  "fact": "Super Mario Bros. (1985) sold over 40 million copies."
+  "fact": "John von Neumann and Oskar Morgenstern founded modern game theory with a book published in 1944."
 }
