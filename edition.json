@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-30",
-  "issue": 14,
+  "date": "2026-12-31",
+  "issue": 15,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "s": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-    "u": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "t": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+    "s": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
+    "u": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-          "s": "Follow along as CNBC highlights the biggest moves of the day.",
-          "u": "https://www.cnbc.com/2026/12/30/stocks-moving-the-most-today-live-updates.html",
+          "t": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+          "s": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
+          "u": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
-          "s": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
-          "u": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+          "t": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+          "s": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+          "u": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,22 +32,22 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "2026 was the year that AI changed security forever",
-          "s": "The good, the bad, and the hype of AI's role in today's security regimens.",
-          "u": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-          "src": "AI - Ars Technica"
-        },
-        {
-          "t": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-          "s": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker…",
-          "u": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "t": "2026’s biggest power play",
+          "s": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas…",
+          "u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
           "src": "AI | The Verge"
         },
         {
-          "t": "Job titles of the future: Neural implant trainer",
-          "s": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier…",
-          "u": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "t": "How Copenhagen charts a path forward for clean shipping",
+          "s": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest…",
+          "u": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
           "src": "MIT Technology Review"
+        },
+        {
+          "t": "AI Won't Deliver Value-Based Care Because It Serves Those Who Benefit From Waste",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHJhYmdkS1hnUjNiSHFyMFlTM25BQUtRdXQzdmRWSHpBLUJnRzBFc2prV2JEUnI3dmRUaTQ3N2V3U2NMcnFtTVd2c0hrdnBXZEhwR2FFemlxcDJGZS1ma0RyeUVPejQ5NEIzc3RQaUQ2YXh6TGVuMHRJYnVVcFN0aGQ1YXA?oc=5",
+          "src": "RealClearMarkets"
         }
       ]
     },
@@ -56,21 +56,21 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Argentina sides with Washington over Cuba at the UN",
-          "s": "The country recalled Havana's support for Argentine guerrilla groups, while the US attack was condemned by the Security Council La entrada Argentina sides with Washington over Cuba at the UN se publicó primero en Buenos Aires…",
-          "u": "https://buenosairesherald.com/world/argentina-sides-with-washington-over-cuba-at-the-un",
+          "t": "Learning Mandarin involves much more than language aquisition",
+          "s": "Immersing oneself in the learning process means exposure to China's culture and way of thinking La entrada Learning Mandarin involves much more than language aquisition se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/op-ed/learning-mandarin-involves-much-more-than-language-aquisition",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "Milei administration raises Argentina investment threshold for citizenship to US$500,000",
-          "s": "Citizenship by investment initiative aims to establish a “simple, transparent and easily auditable scheme” that guarantees the National State an “immediate and definitive” inflow of funds, says Milei government. Leer más",
-          "u": "https://www.batimes.com.ar/news/economy/milei-administration-raises-argentina-investment-threshold-for-citizenship-to-us500000.phtml",
+          "t": "2026: The year that was",
+          "s": "More austerity, inflation slowing but wallets hurting, an economy in recession, empty factories, congressional victories, cabinet musical chairs, Adorni defiant then compliant, judicial drama, golden passports, a World Cup full of…",
+          "u": "https://www.batimes.com.ar/news/argentina/2026-the-year-that-was.phtml",
           "src": "Buenos Aires Times"
         },
         {
-          "t": "Milei backs Cuba strike at Shield of the Americas dinner with Trump",
-          "s": "Argentine President Javier Milei on Tuesday gave his \"firmest support\" to the US air strike on Havana, during the Shield of the Americas dinner hosted by Donald Trump at his Mar-a-Lago residence in Florida.",
-          "u": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "t": "Argentine film-maker's 'The Victors' portrays Falkland Islanders as they are",
+          "s": "Argentine documentary-maker Pablo Aparo has spent eight years on Los Vencedores (The Victors), a 99-minute film that sets out to show his compatriots who actually lives in the Falkland Islands. The documentary has won an award in…",
+          "u": "https://en.mercopress.com/2026/12/30/argentine-film-maker-s-the-victors-portrays-falkland-islanders-as-they-are?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
           "src": "MercoPress"
         }
       ]
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Best of 2026: 'One Person Even Shouted That We Were Nazis' - Dizzy Co-Creator Philip Oliver on the Cost of Embracing Generative AI",
-          "s": "\"I haven't got a problem with the view I have\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one of those features. Enjoy!…",
-          "u": "https://www.timeextension.com/features/best-of-2026-one-person-even-shouted-that-we-were-nazis-dizzy-co-creator-philip-oliver-on-the-cost-of-embracing-generative-ai",
+          "t": "Best of 2026: 'I Have Never Stopped Being Creative' - What Rare Co-Founder Tim Stamper Did Next",
+          "s": "\"Our desire to expand onto mobile devices had been thwarted where we were\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one…",
+          "u": "https://www.timeextension.com/features/best-of-2026-i-have-never-stopped-being-creative-what-rare-co-founder-tim-stamper-did-next",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Video: Check Out Alex's Top 5 Switch 2 Games Of 2026",
-          "s": "An Olney new year. Wellm, well, well, wouldn't you know it — we're back for part two as our lovely video team talk about their favourite Switch 1 & 2 games of 2026. Yesterday, we caught up with Mai's top five, and now it's Alex's…",
-          "u": "https://www.nintendolife.com/news/2026/12/video-check-out-alexs-top-5-switch-2-games-of-2026",
+          "t": "Here Are All The Games Coming To The eShop This Week (31st December)",
+          "s": "Big Hops Together! Ridge Racer 2! RollerCoaster Tycoon 3! It's time for North America's Nintendo Download update and our Switch eShop round-up for December 31st 2026 . Yes, we've arrived, it's the final day of the year, and since…",
+          "u": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "The Zelda Movie Confirms It's Quietly a Dark Ocarina of Time Remake",
+          "t": "Japan Reveals Its Best-Selling Physical Game of 2026—and Zelda: Ocarina of Time and GTA 6 Fans Might Be Surprised",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tTFA5SzZXQ3lvT0NqTFZxRVg5Y0plMDBNcXJoRjJEOG1kbFpMM3V4c0MyNXpZRzRXMVFjN2RtRlh2VmpGTmtHN3BCU1kwMGNWVmJ2bGt4Zlo4dHA1WEI4M0FfaDBSYWQ2ZTkzek1JWkdFZjlNLTVBa0VFY3ZHdw?oc=5",
-          "src": "Comic Book Resources"
+          "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcnl2N0JXWDhEMFhmRTV0bVV1Q3dwWW9xeHVoU0JIY0lMLXVWTkhXN2s1dXloajJIYVZCRUllcDY2ZkhIOHhBaC1hWjN6ZURabzczWnp6ZWVENWQ1Q0RXbVREOS1XSHdlZkVUUFNiRnlLTjdBUzhjY0w0MmVMMGIyelhxamF0TVVOUDFrTDdWclNRb1FsMGZCdUNWaVpIbUg5ckQtYU92cHFUWTkzdENqQWpObmREMEVJTlNKT3VuRlJiZHY5OThaV25Ma2V3TWtrM00xeU45VzJJUERp?oc=5",
+          "src": "levelup.com"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "Why I believe Ben Shelton will win the 2027 United Cup MVP Award",
+          "t": "“An incredible player”: Mouratoglou answers those who doubt Tsitsipas",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzVpTW1Cc2VOc0RtNjcya3J2QklZNDRYZmpIYTVDOXJXNHlaMHdnSS1Pd25TbC1mNWlDcU1sLXN0R0JWWUZURzR4WmNLVGVCWmQ2cWVvRzBmaVhQUWZjOHVueWFHSVRrUVNOeDM3aGY2bEhBZmxEWkV4T3lzZVNaWmhVbGdWcEYzeXhZRTFfS3lRZw?oc=5",
-          "src": "Tennishead"
+          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXQ1ZzQ1Sk9zNElYZDIyMElQeTRmZGVWb05vbzhrNXNOUW5pMnhMZDFsNl9lZXRKU3loUjVqbjE1WG56QXhpa1g2YVc3UkpXTkd3cGZZenNEZDFPRzNsclZjbHhpRmJHWTZ1MF9MX2V4eDVkQ3RkaTkycUFXMy1WSC1OeE1zc0IySnd4RFVCOEY4VGNad0RBcTA4cGNXTHVWU1lhZGxPZ3FnOTMxRHYtWg?oc=5",
+          "src": "Tennis Majors"
         },
         {
-          "t": "Argentina to Host Three International Tennis Events at Club Náutico Hacoaj in January 2027",
+          "t": "Argentine tennis in 2026: A year of widening horizons",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qLWRtb2hyUDlOODR5b1pXQVFLX1Bxb3FmX1lXX1lMcUoxaWw4Y3RKZEM3amxORDZ5NDhmeEdUcWd4NXZrdE1lM2ZQSG9qdlk?oc=5",
-          "src": "懂球帝"
+          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNklEMk50SVk1YS1qTHBOekFic3pvaFZzZWpza2VEZUxSZjFtRDNyTTRYR1U3MGZjMG1kY3BSUGVyY3FxUWNlQjdoY05FMk42a25ERmtBQmllSnB3RWw0UjAzRzUzSWMwNHh3VTlYYjRZempBUTRxVGN0NEM2cW5zY3ZFMS16YUFTMVFxYkhnY09QNk1CNEY0ZWVFcFNZM0xJTTd1RlU3bU5Pdw?oc=5",
+          "src": "Buenos Aires Herald"
         },
         {
-          "t": "Six breakout tennis stars to watch in 2027 - from WTA's Roger Federer to Rafael Nadal protege and big British hope",
+          "t": "225 straight weeks in the top 3: Alcaraz catches Edberg, with Nadal next in line",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ0IzSDY4bDVwYndWNERTakswbzVjZzRMM1RpOHpndTFnVVRmMU5DUnEyYUVGUElmWFdoZm4yYnlSWmR5amkyVmVCX3RZczZjRXFEemp1R0FVa2RMVTNyd25PcmZlRWhlUWZXYUdsNXd0Rm80a0JpQkdYX28tRXNuaEU1aDVoVlJrekFqamFYdDB0ZFdzRThza09KUnRwYTBaSWVZOWpoV1dGYktDbUhYRkdfdmtvRGpqU1VQei1QSWhYcTRlOGFHbUlWbVlqLWgxV2Z2SnU4YzZmQQ?oc=5",
-          "src": "TNT Sports"
+          "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3VuRUV2LWNKTWdwQnViZERtUkRwS1IyN3NLU1N2R25BTS1QY3ptSVRQbUlSMWgyRVJVOUQyVklyMFRaUkpmems5UHlnRmNaU3ZjanR2VnZkYWZKQ3BKZ2JDVURJRHhMNmI0VEoxdHlobUNwZVRqbHdqNUxBZ2pCbDlvSlNnOTVkRVhUZ1BMWGFoZVhQRXlmYzV3c01SNDJkM2pCbkQ5alV4UDZXT1NibFpUaVJJRUZRRWRCeVREMTQ?oc=5",
+          "src": "Tennis Majors"
         }
       ]
     }
@@ -135,9 +135,9 @@
     {
       "show": "The Indicator",
       "by": "NPR",
-      "ep": "Can you trust you're getting the same grocery prices as someone else? (Encore)",
+      "ep": "Why boardinghouses could make a comeback",
       "why": "A 10-minute daily shot of economics news.",
-      "u": "https://www.npr.org/2026/12/30/nx-s1-6081334/can-you-trust-youre-getting-the-same-grocery-prices-as-someone-else-encore"
+      "u": "https://www.npr.org/2026/12/31/nx-s1-6084141/why-boardinghouses-could-make-a-comeback"
     },
     {
       "show": "Hard Fork",
@@ -155,15 +155,15 @@
     }
   ],
   "trivia": {
-    "q": "Which company created Pac-Man in 1980?",
+    "q": "Who created both Super Mario and The Legend of Zelda?",
     "o": [
-      "Atari",
-      "Sega",
-      "Namco",
-      "Nintendo"
+      "Hideo Kojima",
+      "Shigeru Miyamoto",
+      "Satoru Iwata",
+      "Gunpei Yokoi"
     ],
-    "a": 2,
-    "x": "Pac-Man was designed by Toru Iwatani at Namco."
+    "a": 1,
+    "x": "Shigeru Miyamoto created both series at Nintendo in the 1980s."
   },
-  "fact": "John von Neumann and Oskar Morgenstern founded modern game theory with a book published in 1944."
+  "fact": "Jacob Bernoulli discovered the number e (about 2.718) in 1683 while studying compound interest."
 }
