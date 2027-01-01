@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
-  "issue": 15,
+  "date": "2027-01-01",
+  "issue": 16,
   "lead": {
     "kicker": "Markets & Money",
-    "t": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
-    "s": "The last time jobless claims were this low was in 1969, when the U.S. population was much smaller.",
-    "u": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+    "t": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+    "s": "“We’re both married, and over the decades we’ve raised children.”",
+    "u": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
     "src": "MarketWatch.com - Top Stories"
   },
   "sections": [
@@ -14,15 +14,15 @@
       "name": "Markets & Money",
       "items": [
         {
-          "t": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-          "s": "The Saudi-led coalition fighting the Houthis has discovered and removed 26 naval mines so far, said a spokesman for the coalition in a statement.",
-          "u": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+          "t": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "s": "Cuba said on Friday that drones manufactured at a military-industrial complex struck by US bombs were intended strictly for defensive purposes.",
+          "u": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
           "src": "US Top News and Analysis"
         },
         {
-          "t": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
-          "s": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
-          "u": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+          "t": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+          "s": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+          "u": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
           "src": "NPR Topics: Economy"
         }
       ]
@@ -32,22 +32,22 @@
       "name": "AI & Tech",
       "items": [
         {
-          "t": "2026’s biggest power play",
-          "s": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas…",
-          "u": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "t": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "s": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+          "u": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "src": "AI - Ars Technica"
+        },
+        {
+          "t": "Meet the new tech laws of 2027",
+          "s": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social…",
+          "u": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
           "src": "AI | The Verge"
         },
         {
-          "t": "How Copenhagen charts a path forward for clean shipping",
-          "s": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest…",
-          "u": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+          "t": "Until breathing feels good",
+          "s": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his…",
+          "u": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
           "src": "MIT Technology Review"
-        },
-        {
-          "t": "AI Won't Deliver Value-Based Care Because It Serves Those Who Benefit From Waste",
-          "s": "",
-          "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMHJhYmdkS1hnUjNiSHFyMFlTM25BQUtRdXQzdmRWSHpBLUJnRzBFc2prV2JEUnI3dmRUaTQ3N2V3U2NMcnFtTVd2c0hrdnBXZEhwR2FFemlxcDJGZS1ma0RyeUVPejQ5NEIzc3RQaUQ2YXh6TGVuMHRJYnVVcFN0aGQ1YXA?oc=5",
-          "src": "RealClearMarkets"
         }
       ]
     },
@@ -56,22 +56,22 @@
       "name": "Argentina",
       "items": [
         {
-          "t": "Learning Mandarin involves much more than language aquisition",
-          "s": "Immersing oneself in the learning process means exposure to China's culture and way of thinking La entrada Learning Mandarin involves much more than language aquisition se publicó primero en Buenos Aires Herald .",
-          "u": "https://buenosairesherald.com/op-ed/learning-mandarin-involves-much-more-than-language-aquisition",
+          "t": "2026 in review: The stories that defined Argentina",
+          "s": "Looking back at the events that made headlines and sparked online debate over the past year La entrada 2026 in review: The stories that defined Argentina se publicó primero en Buenos Aires Herald .",
+          "u": "https://buenosairesherald.com/politics/2026-in-review-the-stories-that-defined-argentina",
           "src": "Buenos Aires Herald"
         },
         {
-          "t": "2026: The year that was",
-          "s": "More austerity, inflation slowing but wallets hurting, an economy in recession, empty factories, congressional victories, cabinet musical chairs, Adorni defiant then compliant, judicial drama, golden passports, a World Cup full of…",
-          "u": "https://www.batimes.com.ar/news/argentina/2026-the-year-that-was.phtml",
-          "src": "Buenos Aires Times"
+          "t": "Milei backs Cuba strike at Shield of the Americas dinner with Trump",
+          "s": "Argentine President Javier Milei on Tuesday gave his \"firmest support\" to the US air strike on Havana, during the Shield of the Americas dinner hosted by Donald Trump at his Mar-a-Lago residence in Florida.",
+          "u": "https://en.mercopress.com/2026/12/30/milei-backs-cuba-strike-at-shield-of-the-americas-dinner-with-trump?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
+          "src": "MercoPress"
         },
         {
-          "t": "Argentine film-maker's 'The Victors' portrays Falkland Islanders as they are",
-          "s": "Argentine documentary-maker Pablo Aparo has spent eight years on Los Vencedores (The Victors), a 99-minute film that sets out to show his compatriots who actually lives in the Falkland Islands. The documentary has won an award in…",
-          "u": "https://en.mercopress.com/2026/12/30/argentine-film-maker-s-the-victors-portrays-falkland-islanders-as-they-are?utm_source=feed&utm_medium=rss&utm_content=argentina&utm_campaign=rss",
-          "src": "MercoPress"
+          "t": "Elon Musk’s wealth surpasses GDP of Belgium and Argentina",
+          "s": "",
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRDVFdHd0RWNVcEl5QkpzdnlPbWpvXzZsd0JzRGxmdWJQbVY0R3pOMFc3NGMxRFZqNlZTaFJnY0gycjZMandkemxmaFlwcU1vQmFLQ2dKVlpOZDZmaXdPdlVyc3o2U2IyV3pza0lidUdGY2xqR29TS1Q3a3NBYmdQMGd0c1c3Vjk3RzlVUXFmeERUSy02SFg5aHRn0gFTQVVfeXFMTUoyOElMUmlHR3ltd2ZBc1ItTGpDV3EtNlBGUjJmRW1NbVc4OFJhQURvZ3NPbVdpa2JCME5odHpHeDFoZFFvYU02czJTbFhCMmpabDA?oc=5",
+          "src": "Aaj English TV"
         }
       ]
     },
@@ -80,22 +80,22 @@
       "name": "Video Games",
       "items": [
         {
-          "t": "Best of 2026: 'I Have Never Stopped Being Creative' - What Rare Co-Founder Tim Stamper Did Next",
-          "s": "\"Our desire to expand onto mobile devices had been thwarted where we were\". No, you're not suffering from déjà vu – we're reposting some of our favourite feature content from the past year over the holiday period, and this is one…",
-          "u": "https://www.timeextension.com/features/best-of-2026-i-have-never-stopped-being-creative-what-rare-co-founder-tim-stamper-did-next",
+          "t": "Roguecraft DX Brings Its Isometric Isolation to Sega Dreamcast",
+          "s": "Physical release coming in 2027. In a wonderful piece of news for the Dreamcast community, publisher Thalamus Limited has announced that its award-winning roguelike, Roguecraft DX , is now playable on Sega's long-discontinued but…",
+          "u": "https://www.timeextension.com/news/2027/01/roguecraft-dx-brings-its-isometric-isolation-to-sega-dreamcast",
           "src": "Time Extension | Latest Updates"
         },
         {
-          "t": "Here Are All The Games Coming To The eShop This Week (31st December)",
-          "s": "Big Hops Together! Ridge Racer 2! RollerCoaster Tycoon 3! It's time for North America's Nintendo Download update and our Switch eShop round-up for December 31st 2026 . Yes, we've arrived, it's the final day of the year, and since…",
-          "u": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
+          "t": "Feature: The Master Of Multiplayer - Finally Playing N64's Only 8-Player Game",
+          "s": "Nintendo's friend machine. Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026 . This article was originally published in June. Enjoy! Read the full article…",
+          "u": "https://www.nintendolife.com/features/the-master-of-multiplayer-finally-playing-n64s-only-8-player-game",
           "src": "Nintendo Life | Latest Updates"
         },
         {
-          "t": "Japan Reveals Its Best-Selling Physical Game of 2026—and Zelda: Ocarina of Time and GTA 6 Fans Might Be Surprised",
+          "t": "Zelda Switch 2 Restock: $519.99, Where to Buy",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcnl2N0JXWDhEMFhmRTV0bVV1Q3dwWW9xeHVoU0JIY0lMLXVWTkhXN2s1dXloajJIYVZCRUllcDY2ZkhIOHhBaC1hWjN6ZURabzczWnp6ZWVENWQ1Q0RXbVREOS1XSHdlZkVUUFNiRnlLTjdBUzhjY0w0MmVMMGIyelhxamF0TVVOUDFrTDdWclNRb1FsMGZCdUNWaVpIbUg5ckQtYU92cHFUWTkzdENqQWpObmREMEVJTlNKT3VuRlJiZHY5OThaV25Ma2V3TWtrM00xeU45VzJJUERp?oc=5",
-          "src": "levelup.com"
+          "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNN0taZ0pkVTM2SEZuTkZGR2doSjk0cldSTzlUU1JMUG4tWFU2V3dVeXY1ckVPM3dyWWFxRnhaMlZBRGhWTEl6c2E4NTk4aExWZWt5QnIxRXc2YnBoNmdzTXlhdkVWZkNINnlQRTdJbzVEbnozZVpjZE14NmlYX2xWSWRBM213RDBfb2lJ?oc=5",
+          "src": "shattered.io"
         }
       ]
     },
@@ -104,22 +104,22 @@
       "name": "Tennis",
       "items": [
         {
-          "t": "“An incredible player”: Mouratoglou answers those who doubt Tsitsipas",
+          "t": "How Carlos Alcaraz can match Novak Djokovic and Rafael Nadal record at the Australian Open",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXQ1ZzQ1Sk9zNElYZDIyMElQeTRmZGVWb05vbzhrNXNOUW5pMnhMZDFsNl9lZXRKU3loUjVqbjE1WG56QXhpa1g2YVc3UkpXTkd3cGZZenNEZDFPRzNsclZjbHhpRmJHWTZ1MF9MX2V4eDVkQ3RkaTkycUFXMy1WSC1OeE1zc0IySnd4RFVCOEY4VGNad0RBcTA4cGNXTHVWU1lhZGxPZ3FnOTMxRHYtWg?oc=5",
-          "src": "Tennis Majors"
+          "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUlV5SkE0Sko0Q29lMDR6b2JYRkY3My1lMEhsSGdmOEV6TWNJMFlFWVcweDQxQVVVUXBjSV93TldwNENzUkYzWklSU2dWblZoZzJyQUVvZXVWMG1IQk15Z1EtNlcwODBpZmt6ajFIZDExdUtCSEd1SHRoS2NabjgxQ0F1alJXaG9vaVhsZHJzWFJLMW1fMEE?oc=5",
+          "src": "Yahoo Sports"
         },
         {
-          "t": "Argentine tennis in 2026: A year of widening horizons",
+          "t": "ATP Brisbane: Zverev, Medvedev, Fritz, De Minaur top seeds; 4 Frenchmen",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNklEMk50SVk1YS1qTHBOekFic3pvaFZzZWpza2VEZUxSZjFtRDNyTTRYR1U3MGZjMG1kY3BSUGVyY3FxUWNlQjdoY05FMk42a25ERmtBQmllSnB3RWw0UjAzRzUzSWMwNHh3VTlYYjRZempBUTRxVGN0NEM2cW5zY3ZFMS16YUFTMVFxYkhnY09QNk1CNEY0ZWVFcFNZM0xJTTd1RlU3bU5Pdw?oc=5",
-          "src": "Buenos Aires Herald"
+          "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb18yblNaeGQ3ZFJfQzlHSFI5UXpjbkcwaXo4Vmxpdk5jRnBkUTQydjZ5R1J1Sk9Hdmpka1FfNThtUFBLT1lLcUg2NUdIS3N1VGh4RGoxTnRvWGlGRElfSzFPenpvaGxmckxLVkl3dmNUcUtQYVlqd0ZkNkZwWThpNUd1b1VnZ1c4eF9xN3J0LUE?oc=5",
+          "src": "TennisTemple"
         },
         {
-          "t": "225 straight weeks in the top 3: Alcaraz catches Edberg, with Nadal next in line",
+          "t": "The lowest-seeded Australian Open champion of the century",
           "s": "",
-          "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQS3VuRUV2LWNKTWdwQnViZERtUkRwS1IyN3NLU1N2R25BTS1QY3ptSVRQbUlSMWgyRVJVOUQyVklyMFRaUkpmems5UHlnRmNaU3ZjanR2VnZkYWZKQ3BKZ2JDVURJRHhMNmI0VEoxdHlobUNwZVRqbHdqNUxBZ2pCbDlvSlNnOTVkRVhUZ1BMWGFoZVhQRXlmYzV3c01SNDJkM2pCbkQ5alV4UDZXT1NibFpUaVJJRUZRRWRCeVREMTQ?oc=5",
-          "src": "Tennis Majors"
+          "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFU4SGdVRGlJak9ZQVFiVkVhM2tlb3BhajlTM3dUa1lKX3VNZXBNSWd1TmgzZVREZUQ3TXRQT3lGbVo3cnU1bjBBRzRmVEVDWTQzN0JYOWlVUjYtVjZtOTlpVnI3OHpYdXpRMDNrTjRZOUg5S2lxU2xVMktBOHQwMFpzLVZubmxrVnZxd1VfQzNDUmpXUk9VTE5n?oc=5",
+          "src": "Yahoo Sports"
         }
       ]
     }
@@ -142,28 +142,28 @@
     {
       "show": "Hard Fork",
       "by": "The New York Times",
-      "ep": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+      "ep": "2026 Was Unpredictable. 2027 Will Be Impossible.",
       "why": "A weekly rundown of the biggest AI and tech news.",
       "u": "https://www.nytimes.com/column/hard-fork"
     },
     {
       "show": "Freakonomics Radio",
       "by": "Freakonomics",
-      "ep": "“We’ve Got to Figure Out How to Live Together”",
+      "ep": "Whose \"Messiah\" Is It Anyway? (Update)",
       "why": "The hidden side of everything, from an economist's angle.",
       "u": "https://freakonomics.com"
     }
   ],
   "trivia": {
-    "q": "Who created both Super Mario and The Legend of Zelda?",
+    "q": "A 'bear market' usually means prices have fallen how far from a recent high?",
     "o": [
-      "Hideo Kojima",
-      "Shigeru Miyamoto",
-      "Satoru Iwata",
-      "Gunpei Yokoi"
+      "5%",
+      "10%",
+      "20%",
+      "50%"
     ],
-    "a": 1,
-    "x": "Shigeru Miyamoto created both series at Nintendo in the 1980s."
+    "a": 2,
+    "x": "A drop of 10% is a correction; 20% or more is a bear market."
   },
-  "fact": "Jacob Bernoulli discovered the number e (about 2.718) in 1683 while studying compound interest."
+  "fact": "Argentina has used five national currencies since 1881: the peso moneda nacional, peso ley, peso argentino, austral and today's peso."
 }
